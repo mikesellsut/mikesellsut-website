@@ -1,0 +1,70 @@
+{
+  "intro": "Skyline Mountain Resort and Legacy Mountain sit on the same mountain above Fairview. Figures come from the HOA's own pages, the Skyline Rules & Regulations manual, and current listing remarks. Anything marked UNVERIFIED should be confirmed with the HOA or the CC&Rs before relying on it.",
+  "visit_note": "On November 27, 2026, a visit to a Skyline property found power, no water at the property, and that propane and a septic system could be added. That matches some upper parcels that have a fill station only.",
+  "columns": ["Skyline Mountain Resort", "Legacy Mountain"],
+  "rows": [
+    {
+      "topic": "Dues",
+      "rental_rule": false,
+      "skyline": "$60 per month per parcel (stated in several current listings, including 2140172 and 2156123). $500 membership transfer fee for a new member ($50 if already an owner) per the Rules manual.",
+      "legacy": "$300 per year per parcel (HOA Quick Reference Guide), plus a $25 per month water standby fee to Legacy Sweetwater on every parcel, connected or not."
+    },
+    {
+      "topic": "What dues cover",
+      "rental_rule": false,
+      "skyline": "Membership use of the resort: 9-hole golf, pool, tennis and pickleball, clubhouse, playground, pavilion, RV park, and rental cabins; the gate system; road maintenance and plowing of the full-time area; trash (listings mark trash as paid). Itemized budget UNVERIFIED.",
+      "legacy": "Itemized coverage is not published on the guide. UNVERIFIED (roads, gate, and common ground are assumed). Legacy owners may use Skyline's golf, pool, cabins, RV park, pavilion, and burn pile for a fee."
+    },
+    {
+      "topic": "Water",
+      "rental_rule": false,
+      "skyline": "Connections and monthly fees are handled by Skyline Mountain Special Services District (SMSSD, 435-469-1661). Fees are not published. UNVERIFIED. Individual wells are not allowed (county water-source protection). Some upper parcels have no water at the property and use a fill station only (for example listing 2163234), matching the November 27 visit.",
+      "legacy": "Culinary water to all parcels through Legacy Sweetwater (801-787-1081). A meter connection fee is required, plus $25 per month standby. Culinary use only. No outside watering."
+    },
+    {
+      "topic": "Roads and snow",
+      "rental_rule": false,
+      "skyline": "Only the full-time area is plowed (by a contractor). Upper roads are not plowed, though they may be groomed. Past the snow gates on Juniper Dr and Birch Creek Dr, only tracked over-snow vehicles are allowed. Owners may not plow or maintain the roads themselves.",
+      "legacy": "The gate closes for winter when road conditions are bad, generally November to May. Upper parking is for snow vehicles, and lower parking is for cars."
+    },
+    {
+      "topic": "Building rules",
+      "rental_rule": false,
+      "skyline": "All cabin plans, structures, excavation, and driveways need Architectural Committee approval plus Sanpete County permits. A minimum cabin size was not found. UNVERIFIED.",
+      "legacy": "Cabin-only community. Architectural Committee approval is required before any work, and the county will not permit without it. A cabin must be 1,800 square feet or more above ground, with approved exterior materials. No sheds or containers without a cabin. Outbuildings must match the cabin. The Sensitive Land zone means a stricter fire and building code."
+    },
+    {
+      "topic": "RV and camping",
+      "rental_rule": false,
+      "skyline": "Resort RV park: $45 to $62 per night. Winter long-term spots are $650 per month (utilities included). RV or camping on a parcel without a cabin is not addressed in the Rules manual. UNVERIFIED. Several listings advertise RV hookups or pads.",
+      "legacy": "Trailers only with a cabin. After a cabin building permit, a trailer may be used for up to 3 years during construction. After completion, guest trailers are limited to 30 days per year. No camping on a parcel without a cabin."
+    },
+    {
+      "topic": "Short-term rentals",
+      "rental_rule": true,
+      "skyline": "Listing 2156123 states that rentals are not allowed in Skyline Mountain Resort. That statement is not confirmed in the CC&Rs. UNVERIFIED.",
+      "legacy": "The zoning field on several Legacy listings reads that short-term rental is allowed. The HOA guide is silent. UNVERIFIED."
+    },
+    {
+      "topic": "Gate and access",
+      "rental_rule": false,
+      "skyline": "Gated. Two free gate cards per member. Extra cards are $8. Phone gate access is $130 one time. Contractor cards require a $100 deposit and last 90 days.",
+      "legacy": "Gated. Skyline controls the entry gates and the dumpster card keys used by Legacy owners. The gate closes for the winter season."
+    },
+    {
+      "topic": "Other",
+      "rental_rule": false,
+      "skyline": "No firearm discharge within 1 mile of a cabin, which effectively means no hunting. ATVs are allowed on resort roads with ID plates, at 25 mph.",
+      "legacy": "No hunting. Fines for non-compliance. Wireless internet options are available."
+    }
+  ],
+  "sources": [
+    {"label": "Legacy Mountain HOA Quick Reference Guide", "href": "https://www.legacymountainhoa.com/quick-reference-guide/"},
+    {"label": "Legacy Mountain HOA, about the community", "href": "https://www.legacymountainhoa.com/about-us/"},
+    {"label": "Skyline Mountain Resort Rules and Regulations", "href": "https://www.stewartres.com/SkylineMtnResort/Rules_and_Regulations.pdf"},
+    {"label": "Skyline Mountain Resort", "href": "https://skylinemountainresort.com/new-page"},
+    {"label": "Public listing 2156123", "href": "https://www.utahrealestate.com/2156123"},
+    {"label": "Public listing 2140172", "href": "https://www.utahrealestate.com/2140172"},
+    {"label": "Public listing 2163234", "href": "https://www.utahrealestate.com/2163234"}
+  ]
+}

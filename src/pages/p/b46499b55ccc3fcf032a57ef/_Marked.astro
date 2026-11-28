@@ -1,0 +1,17 @@
+---
+interface Props {
+  text: string;
+}
+const { text } = Astro.props;
+const parts = text.split(/(UNVERIFIED)/g);
+---
+
+{parts.map((part) =>
+  part === "UNVERIFIED" ? (
+    <strong class="mx-0.5 inline-block rounded bg-gold/40 px-1.5 py-0.5 align-baseline text-[11px] font-bold uppercase tracking-wide text-navy">
+      UNVERIFIED
+    </strong>
+  ) : (
+    part
+  )
+)}
