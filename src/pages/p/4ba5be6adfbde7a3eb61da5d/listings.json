@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-04",
   "timezone": "America/Denver",
-  "count": 59,
+  "count": 60,
   "criteria": "Utah recreational / ranch land, about 40+ acres, about $400,000–$4,500,000. Farm and agricultural operations are excluded. Pines and water are preferred.",
   "contact": {
     "name": "Mike Price",
@@ -2326,6 +2326,48 @@
       "featured": false,
       "sort_priority": 1,
       "courtesy_brokerage": "ERA Brokers Consolidated (Ogden)"
+    },
+    {
+      "hrg_code": "HRG-71",
+      "name": "Wolf Creek Ranch Lot (178 acres) with pond and waterfall",
+      "area": "Wolf Creek Ranch, Heber Valley area",
+      "county": "Wasatch County",
+      "acres": 178.0,
+      "price": 4200000,
+      "price_per_acre": 23596,
+      "tier": "Strong",
+      "water_note": "Sits above a swimming and fishing pond with a cascading waterfall. Private Provo River fishing access by easement and trout ponds are available to ranch owners.",
+      "has_water": true,
+      "forest_note": "Aspen groves and mature trees, with ranch access to the adjoining Uinta National Forest (about 2.2 million acres) and 60+ miles of ranch trails.",
+      "short_description": "178 acres in gated Wolf Creek Ranch with a 600 sq ft heated guest studio with fireplace and hot tub, an 1880s homestead cabin, built driveway and utilities, and a 10-acre building envelope for a main home. Mount Timpanogos and Wasatch Range views.",
+      "buildings": "yes",
+      "hero_photo": "HRG-71_01.jpg",
+      "photos": [
+        "HRG-71_01.jpg",
+        "HRG-71_02.jpg",
+        "HRG-71_03.jpg",
+        "HRG-71_04.jpg",
+        "HRG-71_05.jpg",
+        "HRG-71_06.jpg",
+        "HRG-71_07.jpg",
+        "HRG-71_08.jpg",
+        "HRG-71_09.jpg",
+        "HRG-71_10.jpg",
+        "HRG-71_11.jpg",
+        "HRG-71_12.jpg",
+        "HRG-71_13.jpg",
+        "HRG-71_14.jpg",
+        "HRG-71_15.jpg",
+        "HRG-71_16.jpg",
+        "HRG-71_17.jpg",
+        "HRG-71_18.jpg",
+        "HRG-71_19.jpg",
+        "HRG-71_20.jpg"
+      ],
+      "badge": "NEW",
+      "featured": false,
+      "sort_priority": 1,
+      "courtesy_brokerage": "Summit Sotheby's International Realty"
     }
   ]
 }
