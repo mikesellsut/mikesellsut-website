@@ -43,6 +43,7 @@ const sellerPricePost = post.slug === "water-shares-vs-well-permits-central-utah
 const stripMarkdown = (text: string) =>
   text
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1") // links -> link text
+    .replace(/<[^>]+>/g, "") // raw HTML kept so apostrophes stay literal
     .replace(/[*_`]/g, "")
     .replace(/\s+/g, " ")
     .trim();

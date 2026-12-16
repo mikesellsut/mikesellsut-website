@@ -10,6 +10,16 @@ published: true
 
 Buying land in rural Central Utah comes down to four things that determine whether a parcel is actually usable for what you want: zoning, water, septic, and access. Get any one of these wrong, and you can end up owning a beautiful piece of ground that you cannot build on, cannot get water to, or cannot legally reach.
 
+<aside class="not-prose my-8 rounded-md border-l-4 border-gold bg-white px-5 py-4 shadow-sm" aria-label="Quick answer">
+  <p class="font-heading tracking-wider text-sm text-gold mb-2">Quick answer</p>
+  <p class="text-navy/90 leading-relaxed m-0">Before you buy land in Central Utah, check four things: water, legal access, septic and zoning. A well permit is not a water right, and a road you can see isn't always a recorded easement. A perc test tells you whether the soil can handle a septic system. Get those answers before you fall in love with the view.</p>
+  <div class="mt-4 flex flex-wrap gap-3">
+    <a href="/land/" class="inline-block px-6 py-3 bg-gold text-white font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">Browse land</a>
+    <a href="/tools/land-checklist/" class="inline-block px-6 py-3 border-2 border-navy text-navy font-heading tracking-wider text-sm rounded-md hover:bg-navy hover:text-white transition-colors duration-200">Get the free Rural Land Checklist</a>
+  </div>
+  <p class="mt-4 font-semibold text-navy m-0">Mike Price · REALTOR®, Heritage Realty Group, LLC · 435-660-0401</p>
+</aside>
+
 I have worked with [land buyers and sellers across Central Utah](/land) for over 20 years — as both a REALTOR® and a certified appraiser — and I have seen every one of these issues catch buyers off guard. Here's what each one means in practice, and what I check before recommending any land purchase.
 
 ## Zoning
@@ -134,6 +144,9 @@ Before I recommend any land purchase to a client, I verify:
 This is not an exhaustive list, but it covers the issues that catch the most buyers off guard. For a deeper dive into all the factors that affect land prices and the buying process, see my complete guide to [buying and selling land in Central Utah](/land).
 
 ## Frequently Asked Questions
+
+### What should I check before buying land in Central Utah?
+<p>Before you buy land in Central Utah, check four things: water, legal access, septic and zoning. A well permit is not a water right, and a road you can see isn't always a recorded easement. A perc test tells you whether the soil can handle a septic system. Get those answers before you fall in love with the view.</p>
 
 ### Do I need to test for water before buying land in Utah?
 Yes, strongly recommended. Confirm documented water rights and, if there's an existing well, its flow rate and condition before purchasing — don't assume water availability from the land's appearance or location. A parcel without confirmed water can be unbuildable or far more expensive to develop.
