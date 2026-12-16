@@ -10,7 +10,18 @@ published: true
 
 If you spend money pouring concrete, framing, and wiring a 40x60 detached shop or barn in Juab, Sanpete, Millard, or Sevier County, it will almost never add dollar-for-dollar construction cost to your home's sale price—even though a good shop makes a rural property sell much faster and for tens of thousands of dollars more than a similar place without one. When you list a country property, what buyers will pay (and what a lender's appraiser can support) comes from closed sales of properties with similar outbuildings, not the contractor's invoice.
 
-I work both sides of this math every week: I help rural homeowners price and sell properties across Central Utah as a REALTOR® with Heritage Realty Group, and I have appraised homes, cabins, and acreage in these counties since July 2005 as an active Certified Residential Appraiser with MK Appraisals. With the November 2, 2026 Fannie Mae and Freddie Mac UAD 3.6 appraisal report overhaul putting outbuildings under a much brighter spotlight, here is how shops, barns, and animal setups actually affect your sale price—and how to prep yours before a buyer or appraiser walks the property.
+Here is how that plays out on a country place in Juab, Sanpete, Millard, or Sevier County, from the shop and the barn to the land around them.
+
+<aside class="not-prose my-8 rounded-md border-l-4 border-gold bg-white px-5 py-4 shadow-sm" aria-label="Quick answer">
+  <p class="font-heading tracking-wider text-sm text-gold mb-2">Quick answer</p>
+  <p class="text-navy/90 leading-relaxed m-0">A good shop or barn helps a country place sell, but it rarely adds its full build cost to the sale price. Buyers pay what similar places with shops have actually sold for. Online estimates mostly count house square footage, so they often miss the shop, the barn and the land entirely.</p>
+  <div class="mt-4">
+    <a href="/tools/home-price/" class="inline-block px-6 py-3 bg-gold text-white font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">What could your land or home sell for?</a>
+    <p class="mt-3 text-sm text-navy/70 leading-relaxed m-0">Mike Price has spent over two decades working in Central Utah real estate.</p>
+    <p class="mt-2 text-sm text-navy/70 leading-relaxed m-0">This is a real estate agent's market analysis of likely sale price. It is not an appraisal.</p>
+    <p class="mt-2 font-semibold text-navy m-0">Mike Price · REALTOR®, Heritage Realty Group, LLC · 435-660-0401</p>
+  </div>
+</aside>
 
 ## Cost vs. Sale Price: How Much Does a Shop Add to a House Price in Utah?
 
@@ -46,6 +57,8 @@ A barn, stable, or corral setup only brings top dollar when a buyer can legally 
 
 ## What Changes Under the Nov 2, 2026 UAD 3.6 Appraisal Outbuilding Rules?
 
+I work both sides of this math every week: I help rural homeowners price and sell properties across Central Utah as a REALTOR® with Heritage Realty Group, and I have appraised homes, cabins, and acreage in these counties since July 2005 as an active Certified Residential Appraiser with MK Appraisals. With the November 2, 2026 Fannie Mae and Freddie Mac UAD 3.6 appraisal report overhaul putting outbuildings under a much brighter spotlight, here is how shops, barns, and animal setups actually affect your sale price—and how to prep yours before a buyer or appraiser walks the property.
+
 If you are selling or buying a property with a shop, barn, or ADU on a conventional loan, you need to know about the **UAD 3.6 appraisal outbuilding rules in Utah**.
 
 Fannie Mae and Freddie Mac require the redesigned UAD 3.6 Uniform Residential Appraisal Report starting **Nov 2, 2026**; some lenders have a temporary exception (through May 19, 2027), and the old 2.6 forms are fully retired by **June 28, 2027**. As I covered in my [full Central Utah UAD 3.6 appraisal guide](/blog/uad-3-6-new-appraisal-report-central-utah/), the way an appraiser arrives at value stays the same, but how your outbuildings get measured, photographed, and reported changes dramatically:
@@ -68,6 +81,9 @@ When I list a rural property in Juab, Sanpete, Millard, or Sevier County, we don
 
 ## Frequently Asked Questions
 
+### Does a shop or barn add to what my home will sell for in Central Utah?
+A good shop or barn helps a country place sell, but it rarely adds its full build cost to the sale price. Buyers pay what similar places with shops have actually sold for. Online estimates mostly count house square footage, so they often miss the shop, the barn and the land entirely.
+
 ### How much does a detached shop add to a house's sale price in Central Utah?
 A detached shop rarely adds 100% of its new construction cost dollar-for-dollar, but in Juab, Sanpete, Millard, and Sevier Counties it regularly adds tens of thousands of dollars to the sale price and helps the property sell much faster. The exact amount depends on the shop's size, concrete slab, door height, power/heat, permits, and what local buyers recently paid for comparable properties with similar shops.
 
@@ -79,5 +95,7 @@ Starting November 2, 2026 (with temporary exceptions for some lenders until May 
 
 ### Do I need to have my barn and shed open for the home appraiser?
 Yes. Make sure every shop, barn, shed, and outbuilding is unlatched and accessible on appraisal day so the appraiser can measure the structure and take the required interior and exterior photos without a delay or re-inspection fee.
+
+<!-- faq-end -->
 
 *Mike Price, REALTOR®, Heritage Realty Group · Certified Residential Appraiser, MK Appraisals (active since July 2005) · 2026 UTCAP President-Elect. Mailing address: P.O. Box 431, Spring City, UT 84662. A comparative market analysis or pre-listing price opinion as a REALTOR® is not a formal certified appraisal; if you need an appraisal, that is a separate, paid assignment.*

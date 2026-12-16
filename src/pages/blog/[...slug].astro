@@ -51,12 +51,10 @@ let faqSchema: Record<string, unknown> | null = null;
 const faqSectionMatch = post.body.match(/##\s+Frequently Asked Questions\r?\n([\s\S]*?)(?:\r?\n##\s|$)/i);
 if (faqSectionMatch) {
   let faqBody = faqSectionMatch[1];
-  // Keep the closing CTA and sign-off out of the last answer so JSON-LD
-  // matches the visible questions on this post only.
-  if (sellerPricePost) {
-    const endMarker = faqBody.indexOf("<!-- faq-end -->");
-    if (endMarker !== -1) faqBody = faqBody.slice(0, endMarker);
-  }
+  // Keep a closing sign-off or CTA out of the last answer so JSON-LD
+  // matches the visible questions.
+  const endMarker = faqBody.indexOf("<!-- faq-end -->");
+  if (endMarker !== -1) faqBody = faqBody.slice(0, endMarker);
   const faqItems: { question: string; answer: string }[] = [];
   const qaBlocks = faqBody.split(/\r?\n###\s+/).slice(1);
   for (const block of qaBlocks) {
