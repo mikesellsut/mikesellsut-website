@@ -32,9 +32,13 @@ const related = allPosts
 const shareUrl = `https://mikesellsut.com/blog/${post.slug}`;
 const shareText = encodeURIComponent(post.data.title);
 
-// This post links to the seller price tool, so the shared agent schema on
-// this page only drops the appraiser credential. Other posts are unchanged.
-const sellerPricePost = post.slug === "water-shares-vs-well-permits-central-utah";
+// These posts link to the seller price tool, so the shared agent schema on
+// those pages only drops the appraiser credential. Other posts are unchanged.
+const sellerPricePosts = new Set([
+  "water-shares-vs-well-permits-central-utah",
+  "selling-land-acreage-central-utah",
+]);
+const sellerPricePost = sellerPricePosts.has(post.slug);
 
 // Extract a "## Frequently Asked Questions" section (if present) from the
 // raw markdown body and emit it as FAQPage JSON-LD, same schema shape as
