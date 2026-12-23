@@ -9,15 +9,19 @@ import { imageAlt } from "../../data/siteImages";
 const faqs = [
   {
     question: "What is the real estate market like in Ephraim, Utah?",
-    answer: "Ephraim is one of the more active markets in Sanpete County. Inventory is typically tight — especially under $350K — and well-priced homes move fast. Snow College keeps the town younger than most rural Utah communities, which supports steady rental demand and broader buyer interest. If you are relocating from the Wasatch Front, Ephraim offers genuinely affordable single-family homes with small-town character that is hard to find elsewhere in Utah at this price point.",
+    answer: "Ephraim is one of the more active markets in Sanpete County. Inventory is typically tight, and well-priced homes move fast. Snow College keeps the town younger than most rural Utah communities, which supports steady rental demand and broader buyer interest. If you are relocating from the Wasatch Front, Ephraim offers single-family homes with small-town character that is hard to find elsewhere in Utah. Overpriced listings still sit — this is not a market where any number works.",
   },
   {
     question: "Can I use a USDA loan to buy a home in Ephraim?",
     answer: "Yes. Ephraim qualifies for USDA Rural Development financing, which offers zero down payment for buyers who meet income and property requirements. It is one of the most underused tools for Wasatch Front buyers who assume they need a large down payment to buy here. FHA and conventional loans also work well for most homes in town. I can connect you with lenders who handle rural Utah transactions routinely — not every lender is set up for it.",
   },
   {
+    question: "What should I know about wells, septic, and acreage around Ephraim?",
+    answer: "Many properties in and around Ephraim are on well and septic rather than city utilities. That is normal for this area, but a well test and septic inspection tell you what you are actually buying. Acreage also needs a water check: a domestic well right usually covers the house and a small yard, while pasture or hay ground needs irrigation company shares. Two similar-looking parcels can sell for very different prices once water is verified. Read my water shares vs. well permits guide before you waive those inspections.",
+  },
+  {
     question: "What should I know about buying near Snow College?",
-    answer: "Snow College is a two-year institution with a stable enrollment, which creates consistent rental demand in Ephraim. If you are buying as a primary residence, that demand is mostly a background fact — it does not dramatically change the buying process. If you are buying as an investment or considering future rental income, it is worth factoring in. Zoning and rental regulations vary; I can help you understand what applies to a specific property before you make an offer.",
+    answer: "Snow College is a two-year institution with a stable enrollment, which creates consistent rental demand in Ephraim. If you are buying as a primary residence, that demand is mostly a background fact — it does not dramatically change the buying process. If you are buying as an investment or considering future rental income, it is worth factoring in. Zoning and rental regulations vary; I can help you understand what applies to a specific property before you make an offer. Ephraim is a relocation market more than a daily Wasatch Front commute.",
   },
 ];
 
@@ -71,7 +75,7 @@ const agentSchema = {
   ],
   memberOf: {
     "@type": "Organization",
-    name: "Heritage Realty Group LLC",
+    name: "Heritage Realty Group, LLC",
   },
   sameAs: [
     "https://www.instagram.com/mikesellsut",
@@ -124,24 +128,32 @@ const agentSchema = {
   <article class="py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
     <div class="max-w-3xl mx-auto">
 
+      <p class="font-body text-sm text-navy/60 mb-6">Last reviewed: December 2026</p>
+
       <div class="mb-10 p-6 bg-white border-2 border-gold/40 rounded-lg">
         <p class="font-heading text-sm uppercase tracking-wider text-gold mb-2">Market Snapshot</p>
-        <p class="font-body text-navy/80 leading-relaxed">One of Sanpete County's most active markets. Inventory tight under $350K. Snow College creates steady rental demand. USDA zero-down financing available for qualified buyers.</p>
+        <p class="font-body text-navy/80 leading-relaxed">One of Sanpete County's most active markets. Inventory is typically tight. Snow College creates steady rental demand. USDA zero-down financing available for qualified buyers.</p>
       </div>
 
       <div class="prose prose-lg max-w-none prose-headings:font-heading prose-headings:uppercase prose-headings:tracking-wide prose-headings:text-navy prose-p:text-navy/80 prose-p:leading-relaxed prose-a:text-gold prose-a:no-underline hover:prose-a:underline prose-strong:text-navy prose-li:text-navy/80">
 
+        <h2>Local Market Analysis</h2>
+        <p>Ephraim's housing stock is a mix of older in-town homes, some newer construction, and acreage on the edges of town with shops, pasture, or a few extra lots of ground. Snow College keeps buyer and renter interest steadier than in quieter Sanpete towns. In-town homes usually compare on condition, layout, and proximity to campus and Main Street. Acreage compares on water, outbuildings, and whether the parcel is on city utilities or well and septic.</p>
+        <p>This is a relocation and small-town market, not a daily Wasatch Front commute. Ephraim Canyon gives practical access to the Wasatch Plateau, which is why some buyers look at valley homes and <a href="/cabins/">mountain cabins</a> in the same trip. For land, start with my <a href="/land/">land and acreage guide</a> and <a href="/blog/water-shares-vs-well-permits-central-utah/">water shares vs. well permits</a> before you price pasture the same as a dry lot.</p>
+
         <h2>Who Buys in Ephraim</h2>
-        <p>Three buyer types show up here most often. Wasatch Front relocators — families and remote workers priced out of Utah County and Salt Lake — who want space, affordability, and a quieter pace. Investors drawn by Snow College rental demand. And rural lifestyle buyers who want a town base with easy access to the Wasatch Plateau and surrounding public land.</p>
-        <p>If you are coming from the Front, the price difference is real. Homes that would cost $500K–$700K in Provo sell for $250K–$350K in Ephraim, often with a bigger lot, outbuildings, or an acre of ground.</p>
+        <p>Three buyer types show up here most often. Wasatch Front relocators — families and remote workers who want space and a quieter pace. Investors drawn by Snow College rental demand. And rural lifestyle buyers who want a town base with easy access to the Wasatch Plateau and surrounding public land.</p>
+        <p>If you are coming from the Front, the practical difference is more house, a bigger lot, and often an outbuilding or some ground — compared against Ephraim sales, not against a Provo listing with the same bedroom count.</p>
 
         <h2>What to Know Before You Buy</h2>
-        <p>Inventory moves fast at the lower end. Being financially ready before you start touring — pre-approval in hand, financing questions answered — is the difference between getting the house and watching someone else close on it.</p>
+        <p>Inventory moves fast when a home is priced to the local sales. Being financially ready before you start touring — pre-approval in hand, financing questions answered — is the difference between getting the house and watching someone else close on it.</p>
         <p>Many properties in and around Ephraim are on well and septic rather than city utilities. That is normal for this area and not a problem, but you should understand what a well test and septic inspection tell you before you waive them. I walk every property I represent and will flag anything worth knowing early.</p>
         <p>I can also give you an honest read on whether a price is defensible before you make an offer — which matters in a market with limited comps.</p>
 
         <h2>Selling in Ephraim</h2>
-        <p>Well-priced homes in good condition are moving. Overpriced listings sit — and in a small town, a stale listing gets noticed. Accurate pricing from day one is the most important thing you can do as a seller. I walk every listing before recommending a number, and I'll tell you straight what the market will support and what it won't.</p>
+        <p>Well-priced homes in good condition are moving. Overpriced listings sit — and in a small town, a stale listing gets noticed. Accurate pricing from day one is the most important thing you can do as a seller. I walk every listing before recommending a number, and I'll tell you straight what the market will support and what it won't. See my <a href="/selling/">selling in Central Utah</a> page for the full process.</p>
+        <p>Mike Price has spent over two decades working in Central Utah real estate. This is a real estate agent's market analysis of likely sale price. It is not an appraisal.</p>
+        <p>Mike Price · REALTOR®, Heritage Realty Group, LLC · 435-660-0401. Licensed in Utah.</p>
 
       </div>
     </div>
@@ -156,10 +168,11 @@ const agentSchema = {
       <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
         {[
           { href: "/areas/sanpete-county", label: "Sanpete County Guide" },
-          { href: "/selling", label: "Selling in Central Utah" },
+          { href: "/selling/", label: "Selling in Central Utah" },
           { href: "/buying-rural", label: "Buying Rural Property" },
-          { href: "/land", label: "Land & Acreage" },
-          { href: "/cabins", label: "Cabins & Mountain Property" },
+          { href: "/land/", label: "Land & Acreage" },
+          { href: "/cabins/", label: "Cabins & Mountain Property" },
+          { href: "/blog/water-shares-vs-well-permits-central-utah/", label: "Water Shares vs. Wells" },
           { href: "/areas", label: "All Areas" },
         ].map(({ href, label }) => (
           <a
@@ -180,7 +193,7 @@ const agentSchema = {
     <div class="max-w-3xl mx-auto" data-animate>
       <ContactForm
         heading="Buying or Selling in Ephraim?"
-        subheading="Reach out and I'll give you straight answers about what's available and what your property is worth."
+        subheading="Reach out and I'll give you straight answers about what's available and what your property is likely to sell for."
       />
     </div>
   </section>

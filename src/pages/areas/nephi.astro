@@ -16,8 +16,12 @@ const faqs = [
     answer: "It depends on the specific address. USDA Rural Development loans (zero down payment for qualified buyers) are generally available in Mona, Levan, and outlying parts of Juab County. Nephi's more populated core may or may not qualify — eligibility is set by census tract, not just town name. I check this property by property before my buyers get attached to a financing plan that may not work. FHA and conventional loans are the more common path for most Nephi purchases.",
   },
   {
-    question: "What types of property are available in Nephi?",
-    answer: "Nephi has a mix of existing single-family homes, active new construction in several subdivisions, and some acreage on the edges of town. Inventory is tighter than in Sanpete or Millard, partly because demand is higher and partly because less land is available this close to the freeway. Mona and Levan — smaller communities about 10 to 20 minutes out — offer more of the rural land and acreage options if that is what you are after.",
+    question: "What is the difference between an in-town Nephi lot and acreage toward Mona or Levan?",
+    answer: "In-town Nephi homes are usually on city water and sewer, with smaller lots and a more conventional inspection and financing path. Acreage toward Mona, Levan, and the valley edges is a different purchase: well and septic, irrigation company shares or a domestic well right, shops, and pasture all change what the property can sell for. Two parcels that look similar from the road can price far apart once water is verified. Read my guide on water shares vs. well permits in Central Utah before you assume a five-acre listing can water the pasture.",
+  },
+  {
+    question: "How does the I-15 commute affect buying or selling in Nephi?",
+    answer: "The commute is the reason Nephi behaves differently from the rest of Central Utah. Buyers who still need to reach Utah County regularly will pay for freeway access, which is why well-priced homes move faster here than in Sanpete or Millard. Sellers should still price from recent Nephi and Juab County sales, not from Utah County asking prices. I walk every listing before I recommend a number, and I can tell a buyer whether a specific commute and property actually fit.",
   },
 ];
 
@@ -71,7 +75,7 @@ const agentSchema = {
   ],
   memberOf: {
     "@type": "Organization",
-    name: "Heritage Realty Group LLC",
+    name: "Heritage Realty Group, LLC",
   },
   sameAs: [
     "https://www.instagram.com/mikesellsut",
@@ -102,7 +106,7 @@ const agentSchema = {
         Nephi, Utah Real Estate
       </h1>
       <p class="font-body text-lg md:text-xl text-white/80 max-w-3xl mx-auto">
-        The most commute-friendly market in Central Utah — I-15 access, Mt. Nebo views, and home prices a fraction of what you would pay 45 minutes north.
+        The most commute-friendly market in Central Utah — I-15 access, Mt. Nebo views, and more house and land than most Wasatch Front buyers can find closer in.
       </p>
     </div>
   </section>
@@ -124,6 +128,8 @@ const agentSchema = {
   <article class="py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
     <div class="max-w-3xl mx-auto">
 
+      <p class="font-body text-sm text-navy/60 mb-6">Last reviewed: December 2026</p>
+
       <div class="mb-10 p-6 bg-white border-2 border-gold/40 rounded-lg">
         <p class="font-heading text-sm uppercase tracking-wider text-gold mb-2">Market Snapshot</p>
         <p class="font-body text-navy/80 leading-relaxed">Most competitive market in my territory. Well-priced homes draw multiple offers. I-15 access puts Provo 45 min away, SLC just over an hour. New construction active. USDA eligibility address-specific — confirm before assuming.</p>
@@ -131,17 +137,24 @@ const agentSchema = {
 
       <div class="prose prose-lg max-w-none prose-headings:font-heading prose-headings:uppercase prose-headings:tracking-wide prose-headings:text-navy prose-p:text-navy/80 prose-p:leading-relaxed prose-a:text-gold prose-a:no-underline hover:prose-a:underline prose-strong:text-navy prose-li:text-navy/80">
 
+        <h2>Local Market Analysis</h2>
+        <p>Nephi is a small-city market sitting on a freeway, which is unusual in Central Utah. Housing stock runs from older in-town homes and newer subdivisions to acreage on the valley edges and toward Mona and Levan. In town, city utilities and a conventional lot keep the comparison set closer to a suburban sale. Outside town, the sale is about land: well and septic, irrigation shares, a shop or barn, and whether the pasture actually has water.</p>
+        <p>The buyer pool is pulled by the I-15 commute and by people who want Mt. Nebo and a quieter town without giving up regular trips north. That demand is real, and it still does not make every listing interchangeable. Condition, lot size, outbuildings, and water decide the price. Automated estimates miss those rural details. If you are comparing a town lot with acreage, start with my <a href="/land/">land and acreage guide</a> and the <a href="/blog/water-shares-vs-well-permits-central-utah/">water shares vs. well permits</a> article before you treat the two as the same product.</p>
+
         <h2>Who Buys in Nephi</h2>
-        <p>Most buyers here are coming from the Wasatch Front — Utah County in particular. They are priced out of Provo, Orem, or Lehi, still need to get there regularly, and Nephi is the only community in my territory that makes that commute realistic on a daily or near-daily basis. Some are remote workers who need to be in the office a couple of times a week. Some are retirees or families making a permanent move south in exchange for significantly lower housing costs.</p>
-        <p>The price difference is real. Homes that sell for $500K–$700K in Utah County regularly trade in the $300K–$450K range in Nephi, often with larger lots and no HOA. For buyers who can handle the drive, the math is hard to argue with.</p>
+        <p>Most buyers here are coming from the Wasatch Front — Utah County in particular. They still need to get there regularly, and Nephi is the only community in my territory that makes that commute realistic on a daily or near-daily basis. Some are remote workers who need to be in the office a couple of times a week. Some are retirees or families making a permanent move south in exchange for more space and a smaller town.</p>
+        <p>For buyers who can handle the drive, Nephi often offers a larger lot, fewer HOA constraints, and a different pace than Utah County. The right comparison is a specific Nephi or Juab County sale, not a Front Range listing that happens to have the same bedroom count.</p>
 
         <h2>What to Know Before You Buy</h2>
         <p>Nephi moves faster than any other town I cover. Being pre-approved — not just pre-qualified — before you start looking is not optional here. Multiple-offer situations happen on well-priced properties, and being ready to write a clean offer quickly is what separates buyers who get the house from buyers who watch someone else close on it.</p>
         <p>New construction is active in several subdivisions around town. Builders typically have preferred-lender arrangements; those programs are worth comparing against outside financing rather than accepting by default. I can help you evaluate what a builder is actually offering versus what the open market provides.</p>
+        <p>If the search includes a canyon or mountain property rather than a town home, use my <a href="/cabins/">cabins and mountain property guide</a>. Access, water, and seasonality change the financing conversation.</p>
         <p>Mike Price has spent over two decades working in Central Utah real estate. I can give you a straight read on whether any property — new or existing — is priced fairly before you commit to it.</p>
 
         <h2>Selling in Nephi</h2>
         <p>Demand is real, but overpricing still costs you. A property that sits in Nephi — even for two or three weeks — starts to generate questions from buyers who assume something is wrong. Pricing accurately from day one, based on what comparable properties have actually sold for, consistently produces better results than starting high and dropping later. I walk every listing before I recommend a number.</p>
+        <p>If you are thinking about listing, start with my <a href="/selling/">selling in Central Utah</a> page. Mike Price has spent over two decades working in Central Utah real estate. This is a real estate agent's market analysis of likely sale price. It is not an appraisal.</p>
+        <p>Mike Price · REALTOR®, Heritage Realty Group, LLC · 435-660-0401. Licensed in Utah.</p>
 
       </div>
     </div>
@@ -156,10 +169,11 @@ const agentSchema = {
       <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
         {[
           { href: "/areas/juab-county", label: "Juab County Guide" },
-          { href: "/selling", label: "Selling in Central Utah" },
+          { href: "/selling/", label: "Selling in Central Utah" },
           { href: "/buying-rural", label: "Buying Rural Property" },
-          { href: "/land", label: "Land & Acreage" },
-          { href: "/cabins", label: "Cabins & Mountain Property" },
+          { href: "/land/", label: "Land & Acreage" },
+          { href: "/cabins/", label: "Cabins & Mountain Property" },
+          { href: "/blog/water-shares-vs-well-permits-central-utah/", label: "Water Shares vs. Wells" },
           { href: "/areas", label: "All Areas" },
         ].map(({ href, label }) => (
           <a
@@ -180,7 +194,7 @@ const agentSchema = {
     <div class="max-w-3xl mx-auto" data-animate>
       <ContactForm
         heading="Buying or Selling in Nephi?"
-        subheading="Reach out and I'll give you straight answers about what's available and what your property is worth."
+        subheading="Reach out and I'll give you straight answers about what's available and what your property is likely to sell for."
       />
     </div>
   </section>
