@@ -19,42 +19,43 @@ const relatedPosts = relatedSlugs
 
 const faqs = [
   {
-    question: "What is the difference between a cabin and a second home for financing purposes?",
-    answer: "It depends on how the lender classifies the property. A second home typically qualifies for a conventional mortgage with terms similar to a primary residence — slightly higher rates and usually at least 10% down. An investment property or a cabin that does not meet a lender's second-home criteria may require 20-25% down and higher rates. Classification depends on factors like distance from your primary residence, whether you rent it out, and the property's condition. I work with lenders who understand mountain property and can help you find the right financing structure.",
+    question: "What should I check before buying a mountain cabin in Central Utah?",
+    answer:
+      "Before you buy a mountain cabin in Central Utah, check winter road access and snow plowing, culinary water (well, water shares, spring, or cistern) and septic, power and whether the cabin is on-grid or off-grid, whether a lender will finance that specific property, and county zoning plus any HOA short-term rental rules. Those five items decide how you can use the cabin, what it costs to own, and what it can sell for later.",
   },
   {
-    question: "Are mountain cabins accessible year-round?",
-    answer: "Some are and some are not. Properties along Skyline Drive and in the higher elevations are typically seasonal access — the roads close in winter and may not reopen until late May or June. Properties at lower elevations or along main canyons may be accessible year-round with a capable vehicle. Access is one of the most important things to understand before you buy, and it significantly affects both price and insurance. I will make sure you know exactly what you are getting.",
+    question: "Are Skyline Drive and Fish Lake cabins accessible year-round?",
+    answer:
+      "Most high-elevation Skyline Drive and Fish Lake cabin roads are seasonal. They often close in late fall and may not reopen until late May or June, depending on snowpack. Some lower canyon-mouth and highway-corridor properties stay reachable year-round if the county maintains and plows the road. Confirm who plows, whether access is county-maintained or HOA/private, and whether winter use is snowmobile-only before you write an offer.",
   },
   {
-    question: "How does seasonal access affect what a cabin sells for?",
-    answer: "Significantly. A cabin that is accessible only four to five months a year will generally sell for less than a comparable property with year-round access — sometimes substantially less. Seasonal access limits how you can use the property, affects your ability to insure it during the off-season, and narrows the buyer pool when it is time to sell. These are important trade-offs to understand going in.",
+    question: "How do wells, cisterns, and septic work at a Central Utah mountain cabin?",
+    answer:
+      "Many mountain cabins use a private well, a spring, hauled water in a cistern, or a seasonal association system rather than town culinary water. Septic systems at elevation can have different soil, freeze, and setback issues than valley systems. Get the water source, well or cistern records, and a septic inspection in writing. For how water shares differ from a domestic well permit, see the water shares vs. well permits guide.",
   },
   {
-    question: "What should I know about well water and utilities at a mountain cabin?",
-    answer: "Many mountain cabins rely on private wells, springs, or hauled water. Electricity may come from the grid or from solar and generator systems. Cell service and internet may be limited or nonexistent. Septic systems at elevation can have different requirements than those in the valley. None of these are deal-killers, but you need to understand the specific utility situation of any cabin property before you buy. I will walk you through every detail.",
+    question: "Can I finance a seasonal or off-grid cabin in Central Utah?",
+    answer:
+      "Sometimes. A cabin that meets a lender's second-home standards — documented access, heat, plumbing, power, and a structure that can be occupied — may qualify for conventional financing. Seasonal-only access, undocumented wells, hauled water, or off-grid power often push the deal to cash, a portfolio lender, or seller financing. USDA and FHA loans are for primary residences, not vacation cabins. Talk to a lender who has closed mountain property in this area before you count on a loan.",
   },
   {
-    question: "Can I rent out my cabin as a short-term vacation rental?",
-    answer: "It depends on the county regulations and any HOA or lease restrictions that apply to the property. Some areas of Central Utah allow short-term rentals with a business license. Others restrict or prohibit them. The rules can vary even between neighboring counties. I will help you understand what is and is not allowed for the specific property and location you are considering.",
-  },
-  {
-    question: "What kind of insurance does a mountain cabin need?",
-    answer: "Mountain properties may require specialized insurance. Wildfire risk, distance from a fire station, seasonal access, and construction type all affect your coverage options and premiums. Some standard homeowner policies will not cover a cabin, particularly a seasonal one. I recommend getting insurance quotes early in the buying process so you understand the cost before you commit.",
+    question: "Can I rent out a Central Utah cabin on Airbnb or VRBO?",
+    answer:
+      "Only if county zoning and any HOA or CC&R rules allow it. Short-term rental rules differ across Sanpete, Sevier, and Juab counties, and some cabin associations prohibit nightly rentals even when the county would allow them. Verify both the county rules and the recorded CC&Rs before you count on Airbnb income. If rental use is the main plan, tell your lender — that can change how the loan is classified.",
   },
 ];
 ---
 
 <BaseLayout
   title="Recreational Cabins & Mountain Property"
-  description="Buy or sell mountain cabins and recreational property in Central Utah — Skyline Drive, Fishlake, and Nebo Loop. Access, financing, and pricing expertise."
+  description="Buy or sell mountain cabins and recreational property in Central Utah — Skyline Drive, Fish Lake, and Nebo Loop. Winter access, wells, septic, financing, and rental rules."
 >
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
     "@type": "Service",
     "name": "Central Utah Cabin & Mountain Property Services",
     "provider": {
-      "@type": "RealEstateAgent",
+      "@type": "Person",
       "name": "Mike Price",
       "url": "https://mikesellsut.com"
     },
@@ -74,14 +75,33 @@ const faqs = [
         Recreational Cabins & Mountain Property
       </h1>
       <p class="font-body text-lg md:text-xl text-white/80 max-w-3xl mx-auto">
-        Skyline Drive, Fishlake, Nebo Loop, and the mountain areas of Central Utah — cabins, recreation lots, and seasonal properties.
+        Skyline Drive, Fish Lake, Nebo Loop, and the mountain areas of Central Utah — cabins, recreation lots, and seasonal properties.
       </p>
     </div>
   </section>
   <div class="h-1 bg-gold"></div>
 
+  <!-- Direct answer / overview -->
+  <section class="py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto">
+      <p class="font-body text-sm text-navy/60 mb-6">Last reviewed: December 2026</p>
+      <aside class="rounded-md border-l-4 border-gold bg-white px-5 py-5 shadow-sm" aria-label="Direct answer">
+        <p class="font-heading tracking-wider text-sm text-gold mb-2">Direct answer</p>
+        <h2 class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-4">
+          What to check before buying a Central Utah mountain cabin
+        </h2>
+        <p class="font-body text-navy/90 leading-relaxed mb-4">
+          Before you buy a mountain cabin in Central Utah — whether that is a Skyline Drive cabin above Sanpete County, a Fish Lake cabin in Sevier County, or a Juab County place near Nebo Loop — check five things in writing: winter road access and who plows, culinary water and septic, power and whether the cabin is off-grid, how the property can actually be financed, and county plus HOA short-term rental rules. A pretty listing photo does not answer any of those questions.
+        </p>
+        <p class="font-body text-navy/80 leading-relaxed mb-0">
+          I am Mike Price, a REALTOR® with Heritage Realty Group, LLC. Licensed in Utah. I help buyers and sellers with cabins, land, and rural property across Sanpete, Sevier, Juab, and Millard counties. Mailing address: P.O. Box 431, Spring City, UT 84662.
+        </p>
+      </aside>
+    </div>
+  </section>
+
   <!-- Why Mountain Property Is Different -->
-  <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
+  <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white">
     <div class="max-w-4xl mx-auto">
       <h2 class="font-heading text-3xl md:text-4xl text-navy uppercase tracking-wide mb-4">
         Mountain Property Is a Different Kind of Real Estate
@@ -96,7 +116,7 @@ const faqs = [
           Access is often the first question. Can you reach the property year-round, or is the road closed from November through May? If seasonal, how does that affect your use, your insurance, and what the property will sell for?
         </p>
         <p>
-          Then there is water — many mountain cabins rely on wells, springs, or hauled water rather than a municipal supply. Power may come from the grid or from solar and generators. Cell service and internet may be limited. None of these are necessarily problems, but they are details you need to understand before you commit.
+          Then there is water — many mountain cabins rely on wells, springs, cisterns, or hauled water rather than a municipal supply. Power may come from the grid or from solar and generators. Cell service and internet may be limited. None of these are necessarily problems, but they are details you need to understand before you commit.
         </p>
         <p>
           Pricing is another challenge. Mountain cabins are unique — different elevations, different access, different improvements, different views. Comparable sales may be limited or spread across different mountain areas. Pricing a cabin accurately requires local knowledge of recent sales, not just a quick comparable search.
@@ -105,8 +125,128 @@ const faqs = [
     </div>
   </section>
 
-  <!-- Mountain Areas -->
+  <!-- Winter access -->
+  <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="font-heading text-3xl text-navy uppercase tracking-wide mb-4">
+        Winter Access and Snow Removal
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-8"></div>
+      <div class="space-y-5 font-body text-navy/80 leading-relaxed">
+        <p>
+          Winter access is the first practical question on almost every Central Utah cabin. A county-maintained road that is plowed through the winter is a different property from a seasonal forest road that closes after the first heavy snow, and both are different from a snowmobile-only trail once the gate is locked.
+        </p>
+        <p>
+          Ask, in writing, whether the road is year-round county-maintained, seasonally maintained, or private. If it is private or HOA, find out who plows, when plowing starts in spring, what the annual road assessment is, and whether you can legally reach the cabin in January. Some Skyline Drive and Fish Lake cabin areas are summer-and-fall properties. Plan your use, insurance, and winterization around that fact.
+        </p>
+        <p>
+          Access also changes price. A cabin you can drive to in February generally sells for more than a similar cabin that is snowed in until late May or June. I verify the road status before I recommend a property, not after you have fallen for the view.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wells, water, septic -->
   <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="font-heading text-3xl text-navy uppercase tracking-wide mb-4">
+        Wells, Water Shares, Cisterns, and Septic
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-8"></div>
+      <div class="space-y-5 font-body text-navy/80 leading-relaxed">
+        <p>
+          Culinary water at a mountain cabin is rarely as simple as a town hookup. The property may have a private well, a spring, hauled water stored in a cistern, or a seasonal association system that is shut off in winter. Irrigation water shares, if any, are a separate asset from household water. Confirm what actually conveys, and do not assume a listing that says "well" or "water" has been checked against state and county records.
+        </p>
+        <p>
+          Septic matters just as much. Elevation, shallow soils, freeze risk, and setbacks from a well or cistern can all change whether a system is usable, expandable, or due for replacement. Order a septic inspection, and if the lot is vacant, confirm with Central Utah Public Health Department whether a system can be permitted at all.
+        </p>
+        <p>
+          For the difference between irrigation shares, a state water right, and a domestic well permit, read <a href="/blog/water-shares-vs-well-permits-central-utah/" class="text-gold font-semibold hover:underline">water shares vs. well permits in Central Utah</a>. For vacant cabin lots and raw mountain ground, use the <a href="/tools/land-checklist/" class="text-gold font-semibold hover:underline">rural land checklist</a> and my <a href="/land/" class="text-gold font-semibold hover:underline">land and acreage</a> guide.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Power / off-grid -->
+  <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="font-heading text-3xl text-navy uppercase tracking-wide mb-4">
+        Power and Off-Grid Utilities
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-8"></div>
+      <div class="space-y-5 font-body text-navy/80 leading-relaxed">
+        <p>
+          Some Central Utah cabins have grid power. Others run on solar, a generator, propane, or a mix of those systems. "Has solar" is not enough. Ask what the system actually powers, whether there is battery storage, how the well pump runs, and what happens in a cloudy January week if the road is closed.
+        </p>
+        <p>
+          Cell service and internet are property-specific. Check them standing at the cabin, not from a coverage map of the nearest town. Off-grid and limited-utility cabins can be exactly what a buyer wants, but they change insurance, maintenance, and financing. Document the systems before you write an offer.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Financing -->
+  <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="font-heading text-3xl text-navy uppercase tracking-wide mb-4">
+        Cabin Financing: Conventional, Seasonal, Off-Grid, and Cash
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-8"></div>
+      <div class="space-y-5 font-body text-navy/80 leading-relaxed">
+        <p>
+          Cabin financing is not the same as a primary-residence mortgage. Conventional loans are the usual path for a second home that meets lender standards for access, heat, plumbing, and power. USDA and FHA loans do not apply to vacation cabins, even when the surrounding county is USDA-eligible for a primary home.
+        </p>
+        <p>
+          Seasonal-access cabins, hauled-water cabins, and off-grid cabins often fall outside standard conventional guidelines. In those cases the realistic options are cash, a portfolio loan held by a local bank, or seller financing. I do not quote rates here — your lender sets those — but I will tell you early if a specific cabin looks like a cash or portfolio property. For a fuller breakdown, see <a href="/blog/financing-cabin-second-home-utah/" class="text-gold font-semibold hover:underline">financing a cabin or second home in Utah</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STR / HOA -->
+  <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="font-heading text-3xl text-navy uppercase tracking-wide mb-4">
+        Short-Term Rentals, County Zoning, and HOA Rules
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-8"></div>
+      <div class="space-y-5 font-body text-navy/80 leading-relaxed">
+        <p>
+          Do not count on Airbnb or VRBO income until you have verified the rules for that parcel. Sanpete, Sevier, and Juab counties each set their own zoning and business-license requirements, and those rules can differ from one canyon to the next. A cabin association or HOA can also prohibit nightly rentals in the CC&Rs even when the county would allow them.
+        </p>
+        <p>
+          Confirm the current zoning, any conditional-use or license requirement, occupancy limits, and the recorded CC&Rs before you write an offer. If rental income is part of the purchase plan, tell your lender up front. Heavy rental use can change how the loan is classified.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fish Lake vs Skyline -->
+  <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="font-heading text-3xl text-navy uppercase tracking-wide mb-4">
+        Fish Lake vs. Skyline Drive and the Sanpete Plateau
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-8"></div>
+      <div class="space-y-5 font-body text-navy/80 leading-relaxed">
+        <p>
+          Buyers searching for Utah cabins in Central Utah usually end up comparing two mountain corridors. They are both genuine cabin country, and they are not interchangeable.
+        </p>
+        <p>
+          <strong>Skyline Drive and the Sanpete Plateau</strong> sit above Fairview, Mt. Pleasant, Ephraim, and Manti. Elevations commonly run from about 8,000 to over 10,000 feet. The draw is hunting, ATV and UTV trails, aspen country, and high-plateau views. Most true Skyline Drive cabin areas are seasonal. Canyon approaches from Sanpete towns can have longer seasons at lower elevation, but the plateau itself is a summer-and-fall market for most buyers.
+        </p>
+        <p>
+          <strong>Fish Lake and Fishlake National Forest</strong> sit east of Richfield and south of Salina, with Fish Lake itself around 8,800 feet. The draw is fishing, forest recreation, and easier highway access from I-70 through Salina. Higher Fish Lake cabin areas are still typically seasonal. Some lower properties along the main highway corridor may be reachable year-round with the right vehicle and conditions. Eagle Point Resort adds a winter ski option on the Sevier County side that Skyline Drive does not have in the same way.
+        </p>
+        <p>
+          Juab County's Nebo Loop is a third option for buyers who want Wasatch Front proximity with a wilder mountain feel. For a corridor-by-corridor breakdown of access points, read <a href="/blog/best-areas-mountain-cabins-skyline-fishlake/" class="text-gold font-semibold hover:underline">best areas for mountain cabins near Skyline Drive and Fishlake</a>. If you are buying from out of state, start with the <a href="/blog/buying-mountain-cabin-central-utah-out-of-state-guide/" class="text-gold font-semibold hover:underline">out-of-state mountain cabin buying guide</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mountain Areas -->
+  <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
     <div class="max-w-4xl mx-auto">
       <h2 class="font-heading text-3xl text-navy uppercase tracking-wide mb-4">
         Mountain Areas I Serve
@@ -122,9 +262,9 @@ const faqs = [
         </div>
 
         <div>
-          <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-3">Fishlake Area</h3>
+          <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-3">Fish Lake Area</h3>
           <p class="font-body text-navy/80 leading-relaxed">
-            The Fishlake area, located east of Richfield and south of Salina, sits at around 8,800 feet elevation. Fish Lake itself is one of Utah's best fisheries, and the surrounding area offers cabin properties ranging from small recreational lots to established homes. Access is typically seasonal, though some lower-elevation properties along the main highway corridor may be accessible year-round with the right vehicle and conditions.
+            The Fish Lake area, located east of Richfield and south of Salina, sits at around 8,800 feet elevation. Fish Lake itself is one of Utah's best fisheries, and the surrounding Fishlake National Forest offers cabin properties ranging from small recreational lots to established homes. Access is typically seasonal, though some lower-elevation properties along the main highway corridor may be accessible year-round with the right vehicle and conditions.
           </p>
         </div>
 
@@ -146,7 +286,7 @@ const faqs = [
   </section>
 
   <!-- What to Know Before You Buy -->
-  <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
+  <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white">
     <div class="max-w-4xl mx-auto">
       <h2 class="font-heading text-3xl text-navy uppercase tracking-wide mb-4">
         What to Know Before You Buy a Cabin
@@ -154,40 +294,40 @@ const faqs = [
       <div class="w-16 h-1 bg-gold mb-8"></div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div class="p-6 bg-white rounded-lg border border-navy/5">
+        <div class="p-6 bg-cream rounded-lg border border-navy/5">
           <h3 class="font-heading text-lg text-navy uppercase tracking-wide mb-3">Access & Roads</h3>
           <p class="font-body text-sm text-navy/70 leading-relaxed">
-            Understand whether access is year-round or seasonal, who maintains the road, and what kind of vehicle you need. This is the single biggest factor in both usability and resale price.
+            Understand whether access is year-round or seasonal, who maintains and plows the road, and what kind of vehicle you need. This is the single biggest factor in both usability and resale price.
           </p>
         </div>
-        <div class="p-6 bg-white rounded-lg border border-navy/5">
+        <div class="p-6 bg-cream rounded-lg border border-navy/5">
           <h3 class="font-heading text-lg text-navy uppercase tracking-wide mb-3">Water & Utilities</h3>
           <p class="font-body text-sm text-navy/70 leading-relaxed">
-            Well, spring, hauled water, or community system? Grid power or off-grid? Cell coverage and internet? These details define your day-to-day experience at the cabin.
+            Well, spring, cistern, hauled water, or community system? Grid power or off-grid? Cell coverage and internet? These details define your day-to-day experience at the cabin.
           </p>
         </div>
-        <div class="p-6 bg-white rounded-lg border border-navy/5">
+        <div class="p-6 bg-cream rounded-lg border border-navy/5">
           <h3 class="font-heading text-lg text-navy uppercase tracking-wide mb-3">Insurance & Wildfire</h3>
           <p class="font-body text-sm text-navy/70 leading-relaxed">
             Mountain properties may have wildfire risk that affects insurance availability and cost. Distance from a fire station and access limitations factor into coverage. Get quotes early.
           </p>
         </div>
-        <div class="p-6 bg-white rounded-lg border border-navy/5">
+        <div class="p-6 bg-cream rounded-lg border border-navy/5">
           <h3 class="font-heading text-lg text-navy uppercase tracking-wide mb-3">Financing</h3>
           <p class="font-body text-sm text-navy/70 leading-relaxed">
-            Cabin financing depends on how the lender classifies the property — second home, investment, or recreational. Down payment and rate vary significantly based on classification.
+            Cabin financing depends on how the lender classifies the property — second home, investment, or recreational — and whether access and utilities meet conventional guidelines.
           </p>
         </div>
-        <div class="p-6 bg-white rounded-lg border border-navy/5">
+        <div class="p-6 bg-cream rounded-lg border border-navy/5">
           <h3 class="font-heading text-lg text-navy uppercase tracking-wide mb-3">Winterization</h3>
           <p class="font-body text-sm text-navy/70 leading-relaxed">
             Seasonal cabins need to be properly winterized each fall — draining water lines, protecting the structure from snow load, and securing against animals. Know what is involved before you buy.
           </p>
         </div>
-        <div class="p-6 bg-white rounded-lg border border-navy/5">
+        <div class="p-6 bg-cream rounded-lg border border-navy/5">
           <h3 class="font-heading text-lg text-navy uppercase tracking-wide mb-3">Rental Potential</h3>
           <p class="font-body text-sm text-navy/70 leading-relaxed">
-            Short-term rental rules vary by county. If rental income is part of your plan, verify the regulations before you buy — not all areas allow it.
+            Short-term rental rules vary by county and by HOA. If rental income is part of your plan, verify zoning and CC&Rs before you buy.
           </p>
         </div>
       </div>
@@ -195,7 +335,7 @@ const faqs = [
   </section>
 
   <!-- Selling a Cabin -->
-  <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white">
+  <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
     <div class="max-w-4xl mx-auto">
       <h2 class="font-heading text-3xl text-navy uppercase tracking-wide mb-4">
         Selling a Mountain Cabin
@@ -213,7 +353,7 @@ const faqs = [
           I will walk your property, assess its access, utilities, condition, and improvements, and give you an honest assessment of where it fits in the current market. Then I will market it to the right audience — people actively searching for mountain property in Central Utah.
         </p>
         <p>
-          Learn more about my <a href="/selling" class="text-gold font-semibold hover:underline">approach to selling property</a> in Central Utah, or if you are looking at <a href="/land" class="text-gold font-semibold hover:underline">raw land and acreage</a> rather than an existing cabin, I have a dedicated guide for land buyers and sellers. For rural homes with acreage in the valley, see my <a href="/buying-rural" class="text-gold font-semibold hover:underline">buying rural property</a> page, my guide to <a href="/blog/water-shares-vs-well-permits-central-utah/" class="text-gold font-semibold hover:underline">water shares vs. well permits</a>, and my breakdown of <a href="/blog/detached-shop-barn-outbuilding-sale-price-central-utah/" class="text-gold font-semibold hover:underline">how shops and outbuildings affect sale price</a>.
+          Learn more about my <a href="/selling/" class="text-gold font-semibold hover:underline">approach to selling property</a> in Central Utah, or if you are looking at <a href="/land/" class="text-gold font-semibold hover:underline">raw land and acreage</a> rather than an existing cabin, I have a dedicated guide for land buyers and sellers. For rural homes with acreage in the valley, see my <a href="/buying-rural/" class="text-gold font-semibold hover:underline">buying rural property</a> page, my guide to <a href="/blog/water-shares-vs-well-permits-central-utah/" class="text-gold font-semibold hover:underline">water shares vs. well permits</a>, and my breakdown of <a href="/blog/detached-shop-barn-outbuilding-sale-price-central-utah/" class="text-gold font-semibold hover:underline">how shops and outbuildings affect sale price</a>.
         </p>
       </div>
     </div>
@@ -229,7 +369,7 @@ const faqs = [
         Whether you are looking to buy a cabin, sell one you own, or just explore what is available in the mountains of Central Utah — reach out. I will give you straight answers and local expertise you can trust.
       </p>
       <a
-        href="/contact"
+        href="/contact/"
         class="inline-block px-8 py-4 bg-gold text-white font-heading uppercase tracking-wider text-lg rounded-md hover:brightness-110 hover:scale-[1.02] transition-all duration-200 shadow-lg"
       >
         Talk to Mike About Cabins
