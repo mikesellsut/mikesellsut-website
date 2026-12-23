@@ -19,6 +19,10 @@ const faqs = [
     question: "Does USDA financing work in Manti?",
     answer: "Manti generally qualifies for USDA Rural Development loans, which means 0% down for eligible buyers on eligible properties. The catch: older homes sometimes carry condition issues that USDA's minimum property standards won't pass — things like deferred maintenance, roof condition, or outdated systems. I check address-specific eligibility and flag any obvious condition concerns before you get attached to a listing, so you're not finding out at appraisal.",
   },
+  {
+    question: "How do in-town Manti homes compare with acreage and canyon property nearby?",
+    answer: "In-town Manti is mostly older housing on city services, priced from a thin set of county-seat sales. Acreage outside town and property toward the canyons is a different product: well and septic, irrigation shares, shops, and access all move the price. Manti is a relocation market, not a daily Wasatch Front commute. If you are looking at land or a mountain place, read my land guide, cabins guide, and water shares vs. well permits article before you compare those parcels with a downtown house.",
+  },
 ];
 
 const agentSchema = {
@@ -69,7 +73,7 @@ const agentSchema = {
     "Millard County real estate",
     "Juab County real estate",
   ],
-  memberOf: { "@type": "Organization", name: "Heritage Realty Group LLC" },
+  memberOf: { "@type": "Organization", name: "Heritage Realty Group, LLC" },
   sameAs: [
     "https://www.instagram.com/mikesellsut",
     "https://www.facebook.com/profile.php?id=61577587227657",
@@ -118,6 +122,7 @@ const agentSchema = {
 
   <article class="py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
     <div class="max-w-3xl mx-auto">
+      <p class="font-body text-sm text-navy/60 mb-6">Last reviewed: December 2026</p>
       <div class="mb-10 p-6 bg-white border-2 border-gold/40 rounded-lg">
         <p class="font-heading text-sm uppercase tracking-wider text-gold mb-2">Market Snapshot</p>
         <p class="font-body text-navy/80 leading-relaxed">
@@ -125,9 +130,17 @@ const agentSchema = {
         </p>
       </div>
       <div class="prose prose-lg max-w-none prose-headings:font-heading prose-headings:uppercase prose-headings:tracking-wide prose-headings:text-navy prose-p:text-navy/80 prose-p:leading-relaxed prose-a:text-gold prose-a:no-underline hover:prose-a:underline prose-strong:text-navy prose-li:text-navy/80">
+        <h2>Local Market Analysis</h2>
+        <p>
+          Manti's market is defined by thin inventory and older housing stock. Pioneer-era and mid-century homes make up much of what comes available, so condition, systems, and inspection findings move price more than they would in a newer subdivision town. Comparable sales are limited. A restored home and a project home are not the same listing, even if the bedroom count matches.
+        </p>
+        <p>
+          Outside the city core, buyers look at acreage, shops, and canyon access toward the Wasatch Plateau. Those properties need a water and access review, not just a square-footage comparison. Use my <a href="/land/">land and acreage</a> and <a href="/cabins/">cabins</a> guides, and read <a href="/blog/water-shares-vs-well-permits-central-utah/">water shares vs. well permits</a> before you treat rural Manti ground like an in-town lot. Manti is a place people move to, not a daily Salt Lake commute.
+        </p>
+
         <h2>Who Buys in Manti</h2>
         <p>
-          Manti attracts buyers who want a specific thing: the county seat's services and community stability, a historic small-town setting, and the character of pioneer-era architecture. Some come for the Manti Utah Temple and the roots the area carries for many Utah families. Others are looking for the most affordable entry point into Sanpete County with access to county government and basic services already in place.
+          Manti attracts buyers who want a specific thing: the county seat's services and community stability, a historic small-town setting, and the character of pioneer-era architecture. Some come for the Manti Utah Temple and the roots the area carries for many Utah families. Others are looking for an entry point into Sanpete County with access to county government and basic services already in place.
         </p>
         <p>
           It is not a market for buyers who need a wide selection or want to take their time deciding. Inventory is thin, and the housing stock is older. The buyers who fit Manti best are patient, realistic about condition, and not expecting a turnkey home at a turnkey price.
@@ -149,7 +162,13 @@ const agentSchema = {
           Manti's thin comparable sales pool makes pricing harder than in higher-volume markets. There simply aren't as many recent sales to work from, which means condition and presentation carry more weight than in a deep-inventory market. A well-maintained home that photographs well will find a buyer. A home that needs work needs to be priced for it — buyers here are not paying Ephraim prices for Manti condition.
         </p>
         <p>
-          I price listings from recent sales in this county. That keeps the list price closer to what a buyer's lender will look at — which is where deals fall apart.
+          I price listings from recent sales in this county. That keeps the list price closer to what a buyer's lender will look at — which is where deals fall apart. See my <a href="/selling/">selling in Central Utah</a> page if you are preparing to list.
+        </p>
+        <p>
+          Mike Price has spent over two decades working in Central Utah real estate. This is a real estate agent's market analysis of likely sale price. It is not an appraisal.
+        </p>
+        <p>
+          Mike Price · REALTOR®, Heritage Realty Group, LLC · 435-660-0401. Licensed in Utah.
         </p>
       </div>
     </div>
@@ -163,10 +182,11 @@ const agentSchema = {
       <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
         {[
           { href: "/areas/sanpete-county", label: "Sanpete County Guide" },
-          { href: "/selling", label: "Selling in Central Utah" },
+          { href: "/selling/", label: "Selling in Central Utah" },
           { href: "/buying-rural", label: "Buying Rural Property" },
-          { href: "/land", label: "Land & Acreage" },
-          { href: "/cabins", label: "Cabins & Mountain Property" },
+          { href: "/land/", label: "Land & Acreage" },
+          { href: "/cabins/", label: "Cabins & Mountain Property" },
+          { href: "/blog/water-shares-vs-well-permits-central-utah/", label: "Water Shares vs. Wells" },
           { href: "/areas", label: "All Areas" },
         ].map(({ href, label }) => (
           <a href={href} class="block p-4 bg-white rounded-lg border-2 border-navy/10 hover:border-gold transition-colors text-center font-heading text-sm text-navy uppercase tracking-wide">
@@ -183,7 +203,7 @@ const agentSchema = {
     <div class="max-w-3xl mx-auto" data-animate>
       <ContactForm
         heading="Buying or Selling in Manti?"
-        subheading="Reach out and I'll give you straight answers about what's available and what your property is worth."
+        subheading="Reach out and I'll give you straight answers about what's available and what your property is likely to sell for."
       />
     </div>
   </section>

@@ -9,15 +9,19 @@ import { imageAlt } from "../../data/siteImages";
 const faqs = [
   {
     question: "What is the housing market like in Mt. Pleasant, Utah?",
-    answer: "Mt. Pleasant is one of the more active communities in Sanpete County and has seen the most new construction activity of the county's towns. That means you'll find a wider range of home ages and conditions than in older communities like Manti or Spring City. Prices have been rising with demand from Wasatch Front buyers, but remain well below what comparable homes would cost in Utah County or Salt Lake. Well-priced homes in good condition are selling within 30 to 90 days. Overpriced properties sit.",
+    answer: "Mt. Pleasant is one of the more active communities in Sanpete County and has seen the most new construction activity of the county's towns. That means you'll find a wider range of home ages and conditions than in older communities like Manti or Spring City. Demand from Wasatch Front buyers is real, and well-priced homes in good condition still move. Overpriced properties sit. I price from recent Mt. Pleasant and Sanpete County sales, not from Wasatch Front asking prices.",
   },
   {
     question: "What types of property are available in Mt. Pleasant?",
     answer: "Mt. Pleasant has a healthy mix of existing single-family homes, newer construction, and some acreage lots on the outskirts. You will find properties ranging from town lots with city utilities to small acreage with well and septic on the edges of town. If you want a home with room to spread out — a shop, a pasture, or a few acres — the areas just outside the city limits offer that without going too far from services.",
   },
   {
+    question: "What should I know about water and wells in and around Mt. Pleasant?",
+    answer: "Properties within Mt. Pleasant city limits are generally on city water and sewer. Properties on the outskirts are more likely to have private well and septic, and some foothill or canyon parcels use hauled water or a seasonal system. A domestic well right usually covers the house and a small yard; pasture needs irrigation shares. Verify water before you go under contract. My guide on water shares vs. well permits in Central Utah covers the checks that change price.",
+  },
+  {
     question: "How does pricing in Mt. Pleasant compare to the Wasatch Front?",
-    answer: "The difference is substantial. Homes that would sell for $500K or more in Provo or Orem regularly trade in the $250K–$380K range in Mt. Pleasant, often with larger lots or outbuildings included. For remote workers and families willing to commute occasionally, the price difference is hard to argue with. Mike Price has spent over two decades working in Central Utah real estate. I can give you an honest read on whether a specific property is priced fairly before you make an offer.",
+    answer: "Mt. Pleasant is a relocation market more than a daily Salt Lake commute. Buyers who can work remotely, or who only need to reach the Front occasionally, often find more house, a larger lot, or an outbuilding than they would closer in. The right comparison is recent Mt. Pleasant sales with similar condition, water, and acreage. Mike Price has spent over two decades working in Central Utah real estate. I can give you an honest read on whether a specific property is priced fairly before you make an offer.",
   },
 ];
 
@@ -71,7 +75,7 @@ const agentSchema = {
   ],
   memberOf: {
     "@type": "Organization",
-    name: "Heritage Realty Group LLC",
+    name: "Heritage Realty Group, LLC",
   },
   sameAs: [
     "https://www.instagram.com/mikesellsut",
@@ -102,7 +106,7 @@ const agentSchema = {
         Mt. Pleasant, Utah Real Estate
       </h1>
       <p class="font-body text-lg md:text-xl text-white/80 max-w-3xl mx-auto">
-        Sanpete County's most active new construction market — affordable homes, a growing downtown, and prices well below the Wasatch Front.
+        Sanpete County's most active new construction market — a growing downtown, acreage on the edges of town, and a quieter alternative to Ephraim.
       </p>
     </div>
   </section>
@@ -124,6 +128,8 @@ const agentSchema = {
   <article class="py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
     <div class="max-w-3xl mx-auto">
 
+      <p class="font-body text-sm text-navy/60 mb-6">Last reviewed: December 2026</p>
+
       <div class="mb-10 p-6 bg-white border-2 border-gold/40 rounded-lg">
         <p class="font-heading text-sm uppercase tracking-wider text-gold mb-2">Market Snapshot</p>
         <p class="font-body text-navy/80 leading-relaxed">Most new construction activity in Sanpete County. Strong demand from Wasatch Front relocators. Homes, acreage lots, and small-acreage parcels available. USDA financing eligible.</p>
@@ -131,8 +137,12 @@ const agentSchema = {
 
       <div class="prose prose-lg max-w-none prose-headings:font-heading prose-headings:uppercase prose-headings:tracking-wide prose-headings:text-navy prose-p:text-navy/80 prose-p:leading-relaxed prose-a:text-gold prose-a:no-underline hover:prose-a:underline prose-strong:text-navy prose-li:text-navy/80">
 
+        <h2>Local Market Analysis</h2>
+        <p>Mt. Pleasant has more new construction than the rest of Sanpete County, so buyers can compare a newer in-town home with an older house or a small-acreage parcel on the outskirts. Those are different products. City utilities and a town lot keep financing and inspection closer to a conventional sale. Acreage brings well and septic, irrigation water, shops, and pasture into the price.</p>
+        <p>The town sits with canyon access east toward the Wasatch Plateau, which is why some buyers look at a valley home and a <a href="/cabins/">mountain cabin</a> together. For ground outside town, start with my <a href="/land/">land and acreage guide</a> and <a href="/blog/water-shares-vs-well-permits-central-utah/">water shares vs. well permits</a>. Mt. Pleasant works for relocators and remote workers; it is not a daily Wasatch Front commute the way Nephi is.</p>
+
         <h2>Who Buys in Mt. Pleasant</h2>
-        <p>Mt. Pleasant draws Wasatch Front buyers — remote workers, growing families, and retirees — who want more house and more land for less money. It is also popular with buyers who want a true town experience: a downtown, schools, and services, without Ephraim's Snow College dynamics or Manti's historic district constraints.</p>
+        <p>Mt. Pleasant draws Wasatch Front buyers — remote workers, growing families, and retirees — who want more house and more land. It is also popular with buyers who want a true town experience: a downtown, schools, and services, without Ephraim's Snow College dynamics or Manti's historic district constraints.</p>
         <p>The new construction activity makes it a reasonable option for buyers who want something move-in ready without older-home maintenance concerns, which is less common elsewhere in Sanpete County.</p>
 
         <h2>What to Know Before You Buy</h2>
@@ -141,7 +151,9 @@ const agentSchema = {
         <p>Mike Price has spent over two decades working in Central Utah real estate. Before you make an offer, I can give you an honest read on whether the price is defensible in the current market.</p>
 
         <h2>Selling in Mt. Pleasant</h2>
-        <p>Demand is real, but buyers are paying attention to condition and price. Homes that are priced accurately and show well are moving. Overpriced listings accumulate days on market, and in a small community, that stigma is hard to shake. I walk every listing before recommending a number and give you a straight assessment of where your property fits.</p>
+        <p>Demand is real, but buyers are paying attention to condition and price. Homes that are priced accurately and show well are moving. Overpriced listings accumulate days on market, and in a small community, that stigma is hard to shake. I walk every listing before recommending a number and give you a straight assessment of where your property fits. See my <a href="/selling/">selling in Central Utah</a> page for the full process.</p>
+        <p>Mike Price has spent over two decades working in Central Utah real estate. This is a real estate agent's market analysis of likely sale price. It is not an appraisal.</p>
+        <p>Mike Price · REALTOR®, Heritage Realty Group, LLC · 435-660-0401. Licensed in Utah.</p>
 
       </div>
     </div>
@@ -156,10 +168,11 @@ const agentSchema = {
       <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
         {[
           { href: "/areas/sanpete-county", label: "Sanpete County Guide" },
-          { href: "/selling", label: "Selling in Central Utah" },
+          { href: "/selling/", label: "Selling in Central Utah" },
           { href: "/buying-rural", label: "Buying Rural Property" },
-          { href: "/land", label: "Land & Acreage" },
-          { href: "/cabins", label: "Cabins & Mountain Property" },
+          { href: "/land/", label: "Land & Acreage" },
+          { href: "/cabins/", label: "Cabins & Mountain Property" },
+          { href: "/blog/water-shares-vs-well-permits-central-utah/", label: "Water Shares vs. Wells" },
           { href: "/areas", label: "All Areas" },
         ].map(({ href, label }) => (
           <a
@@ -180,7 +193,7 @@ const agentSchema = {
     <div class="max-w-3xl mx-auto" data-animate>
       <ContactForm
         heading="Buying or Selling in Mt. Pleasant?"
-        subheading="Reach out and I'll give you straight answers about what's available and what your property is worth."
+        subheading="Reach out and I'll give you straight answers about what's available and what your property is likely to sell for."
       />
     </div>
   </section>

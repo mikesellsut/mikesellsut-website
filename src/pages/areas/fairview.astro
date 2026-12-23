@@ -1,0 +1,201 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ContactForm from "../../components/ContactForm.astro";
+import FAQAccordion from "../../components/FAQAccordion.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import ForSaleBlock from "../../components/ForSaleBlock.astro";
+import { imageAlt } from "../../data/siteImages";
+
+const faqs = [
+  {
+    question: "What is the real estate market like in Fairview, Utah?",
+    answer: "Fairview is a small north-valley market with two different products under one town name. In town you will find older homes, some newer builds, and small farms or horse property on the valley floor. Up Fairview Canyon and in the surrounding foothills, a Fairview address can mean a cabin or recreational lot with very different access, water, and seasonality. Inventory is limited. Well-priced properties that match what a buyer can actually use will move; listings that ignore condition, water, or access sit.",
+  },
+  {
+    question: "What should I know about water, wells, and irrigation in Fairview?",
+    answer: "In-town Fairview homes are generally on the city culinary system, and many residences also have secondary irrigation. Outside the city service area, buyers need to verify a well, a spring, hauled water, or a private association system. A domestic well right usually covers the house, a small yard, and a few animals — not full pasture irrigation. Canyon and foothill parcels sometimes rely on cisterns. Read my water shares vs. well permits guide and confirm water in writing before you go under contract.",
+  },
+  {
+    question: "How is buying in town different from buying acreage or a cabin near Fairview Canyon?",
+    answer: "An in-town Fairview home is a small-town residential purchase: city services, a conventional inspection, and a comparison set of local house sales. Acreage on the valley floor adds shops, pasture, and irrigation water. A cabin or lot up Fairview Canyon is a recreation purchase: road maintenance, winter access, water source, and whether the property can be used year-round. Those canyon properties belong with my cabins guide, not with an in-town house comparison.",
+  },
+  {
+    question: "Is Fairview a practical place to live if I still need to reach the Wasatch Front?",
+    answer: "Fairview sits at the north end of Sanpete Valley, where US-89 meets SR-31 at the mouth of Fairview Canyon. That makes it closer to the north valley exit than Manti or Ephraim, but it is still a relocation or remote-work market for most buyers, not a daily Salt Lake commute like Nephi. The pull here is mountain access: Fairview Canyon is a primary route toward Skyline Drive and the Wasatch Plateau. I can tell you whether a specific property and drive actually fit how you live.",
+  },
+];
+
+const agentSchema = {
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  name: "Mike Price",
+  description: "Central & rural Utah REALTOR® serving Fairview and Sanpete County. Service area: Juab, Sanpete, Millard & Sevier Counties.",
+  url: "https://mikesellsut.com",
+  image: "https://mikesellsut.com/images/site/mike-headshot.jpg",
+  telephone: "+14356600401",
+  email: "mikesellsut@gmail.com",
+  address: {
+    "@type": "PostalAddress",
+    postOfficeBoxNumber: "431",
+    addressLocality: "Spring City",
+    addressRegion: "UT",
+    postalCode: "84662",
+    addressCountry: "US",
+  },
+  areaServed: [
+    { "@type": "City", name: "Fairview, Utah" },
+    { "@type": "AdministrativeArea", name: "Sanpete County, Utah" },
+    { "@type": "AdministrativeArea", name: "Sevier County, Utah" },
+    { "@type": "AdministrativeArea", name: "Millard County, Utah" },
+    { "@type": "AdministrativeArea", name: "Juab County, Utah" },
+  ],
+  hasCredential: [
+    {
+      "@type": "EducationalOccupationalCredential",
+      credentialCategory: "license",
+      name: "Utah Real Estate Agent License",
+      recognizedBy: { "@type": "Organization", name: "Utah Division of Real Estate" },
+    },
+  ],
+  knowsAbout: [
+    "Residential real estate",
+    "Land and rural property",
+    "Cabin and mountain properties",
+    "Rural property pricing",
+    "Water rights in Utah",
+    "Agricultural land",
+    "Manufactured homes (HUD code) and modular homes",
+    "Conventional financing",
+    "FHA financing",
+    "USDA Rural Development loans",
+    "Sanpete County real estate",
+    "Sevier County real estate",
+    "Millard County real estate",
+    "Juab County real estate",
+  ],
+  memberOf: {
+    "@type": "Organization",
+    name: "Heritage Realty Group, LLC",
+  },
+  sameAs: [
+    "https://www.instagram.com/mikesellsut",
+    "https://www.facebook.com/profile.php?id=61577587227657",
+  ],
+};
+---
+
+<BaseLayout
+  suppressAgentSchema={true}
+  title="Fairview UT Real Estate — Homes, Land & Skyline Drive Access"
+  description="Mike Price helps buyers and sellers in Fairview, Utah. Local REALTOR® with Sanpete County knowledge — in-town homes, acreage, Fairview Canyon cabins, water, and straight talk on price."
+>
+  <script type="application/ld+json" set:html={JSON.stringify(agentSchema)} />
+
+  <Breadcrumbs items={[
+    { name: "Home", url: "/" },
+    { name: "Areas", url: "/areas" },
+    { name: "Sanpete County", url: "/areas/sanpete-county" },
+    { name: "Fairview" },
+  ]} />
+
+  <!-- Hero -->
+  <section class="bg-navy py-16 md:py-20 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-5xl mx-auto text-center">
+      <p class="font-body text-gold text-sm uppercase tracking-widest mb-3">Sanpete County · Central Utah</p>
+      <h1 class="font-heading text-4xl md:text-5xl text-white uppercase tracking-wide mb-4">
+        Fairview, Utah Real Estate
+      </h1>
+      <p class="font-body text-lg md:text-xl text-white/80 max-w-3xl mx-auto">
+        The north end of the Sanpete Valley — a small town at the mouth of Fairview Canyon, with valley homes, acreage, and the most direct local access toward Skyline Drive.
+      </p>
+    </div>
+  </section>
+  <div class="h-1 bg-gold"></div>
+
+  <div class="w-full h-64 md:h-96 overflow-hidden">
+    <img
+      src="/images/areas/sanpete-fairview-main-street.jpg"
+      alt={imageAlt("/images/areas/sanpete-fairview-main-street.jpg", "")}
+      width="1920"
+      height="1440"
+      class="w-full h-full object-cover"
+      loading="eager"
+      decoding="async"
+    />
+  </div>
+
+  <!-- Intro -->
+  <article class="py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto">
+
+      <p class="font-body text-sm text-navy/60 mb-6">Last reviewed: December 2026</p>
+
+      <div class="mb-10 p-6 bg-white border-2 border-gold/40 rounded-lg">
+        <p class="font-heading text-sm uppercase tracking-wider text-gold mb-2">Market Snapshot</p>
+        <p class="font-body text-navy/80 leading-relaxed">Small north-valley market with two halves: in-town homes on city services, and canyon or foothill property where access and water decide the price. Fairview Canyon is a primary route toward Skyline Drive. USDA financing is generally available for qualifying primary residences; confirm the specific address and property type.</p>
+      </div>
+
+      <div class="prose prose-lg max-w-none prose-headings:font-heading prose-headings:uppercase prose-headings:tracking-wide prose-headings:text-navy prose-p:text-navy/80 prose-p:leading-relaxed prose-a:text-gold prose-a:no-underline hover:prose-a:underline prose-strong:text-navy prose-li:text-navy/80">
+
+        <h2>Local Market Analysis</h2>
+        <p>Fairview sits where US-89 meets SR-31, at the north end of Sanpete Valley and the mouth of Fairview Canyon. The in-town housing stock is typical of a small Sanpete community: older homes, some later ramblers, a few newer builds, and horse property or small farms on the valley floor. City culinary water serves town, and secondary irrigation is available to many residences. That is a different purchase from a parcel outside the city service area.</p>
+        <p>The Fairview name also covers canyon and foothill property. Those listings can mean a cabin or recreational lot with gravel or seasonal access, a well, hauled water, or a cistern. Skyline Drive itself is a summer route; SR-31 through Fairview Canyon is the year-round paved climb toward the plateau. Price follows access, water, and whether the property can be used as a primary residence. Start with my <a href="/land/">land and acreage guide</a>, <a href="/cabins/">cabins and mountain property guide</a>, and <a href="/blog/water-shares-vs-well-permits-central-utah/">water shares vs. well permits</a> before you compare a canyon lot with a Main Street house.</p>
+
+        <h2>Who Buys in Fairview</h2>
+        <p>Fairview draws mountain-oriented buyers who still want a real town: people who hunt, ride, or spend summers on the Wasatch Plateau and want to be close to Fairview Canyon. It also draws rural lifestyle buyers looking for acreage, a shop, or a quieter north-valley home without Ephraim's college-town pace. Some remote workers land here because the town is small and the recreation is close.</p>
+        <p>It is not a market for buyers who need a wide selection of turnkey homes, or who need a daily Wasatch Front commute. Inventory is limited, and a Fairview mailing address can hide a very different property than the one they pictured.</p>
+
+        <h2>What to Know Before You Buy</h2>
+        <p>Confirm whether the property is inside Fairview City services or outside them. In town, the questions are condition, lot, and irrigation. Outside town, the questions are legal access, road maintenance, well or hauled water, septic, and whether a lender will treat the property as a year-round residence.</p>
+        <p>USDA Rural Development financing can work for qualifying primary residences in this part of Sanpete County. Canyon cabins and second homes usually need conventional or cash financing, with a larger down payment. I check the specific property before a buyer builds a plan around a loan that may not fit.</p>
+        <p>Mike Price has spent over two decades working in Central Utah real estate. I can give you a straight read on whether a Fairview property is priced fairly before you commit to it.</p>
+
+        <h2>Selling in Fairview</h2>
+        <p>Fairview sales are thin, so pricing from the wrong comparison set is the usual mistake. An in-town home should not be priced like a canyon cabin, and a dry acreage parcel should not be priced like irrigated ground. I walk every listing, verify water and access, and recommend a number from the sales that actually compare. See my <a href="/selling/">selling in Central Utah</a> page for the full process.</p>
+        <p>Mike Price has spent over two decades working in Central Utah real estate. This is a real estate agent's market analysis of likely sale price. It is not an appraisal.</p>
+        <p>Mike Price · REALTOR®, Heritage Realty Group, LLC · 435-660-0401. Licensed in Utah.</p>
+
+      </div>
+    </div>
+  </article>
+
+  <ForSaleBlock />
+
+  <!-- Internal links -->
+  <section class="py-10 px-4 sm:px-6 lg:px-8 bg-cream">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl text-navy uppercase tracking-wide mb-6">Related Guides</h2>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+        {[
+          { href: "/areas/sanpete-county", label: "Sanpete County Guide" },
+          { href: "/selling/", label: "Selling in Central Utah" },
+          { href: "/buying-rural", label: "Buying Rural Property" },
+          { href: "/land/", label: "Land & Acreage" },
+          { href: "/cabins/", label: "Cabins & Mountain Property" },
+          { href: "/blog/water-shares-vs-well-permits-central-utah/", label: "Water Shares vs. Wells" },
+          { href: "/areas/mt-pleasant", label: "Mt. Pleasant Real Estate" },
+          { href: "/areas", label: "All Areas" },
+        ].map(({ href, label }) => (
+          <a
+            href={href}
+            class="block p-4 bg-white rounded-lg border-2 border-navy/10 hover:border-gold transition-colors text-center font-heading text-sm text-navy uppercase tracking-wide"
+          >
+            {label}
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <FAQAccordion items={faqs} heading="Fairview Real Estate — Common Questions" />
+
+  <!-- CTA -->
+  <section class="py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto" data-animate>
+      <ContactForm
+        heading="Buying or Selling in Fairview?"
+        subheading="Reach out and I'll give you straight answers about what's available and what your property is likely to sell for."
+      />
+    </div>
+  </section>
+</BaseLayout>

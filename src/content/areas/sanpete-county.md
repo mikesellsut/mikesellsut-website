@@ -56,11 +56,12 @@ Ready to see what's actually available in Sanpete County right now, or want a st
 
 ## Town Pages
 
-I have dedicated guides for two of the county's most active towns:
+I have dedicated guides for the county's most active towns:
 
 - [Ephraim Real Estate](/areas/ephraim) — Snow College, USDA financing, affordable homes
 - [Mt. Pleasant Real Estate](/areas/mt-pleasant) — new construction, Wasatch Front relocators, acreage lots
 - [Manti Real Estate](/areas/manti) — county seat, historic temple town, low inventory
 - [Spring City Real Estate](/areas/spring-city) — historic pioneer homes, arts community, low inventory
+- [Fairview Real Estate](/areas/fairview) — north valley, Fairview Canyon, Skyline Drive access, land and cabins
 
-Other towns I work in regularly: Fairview, Moroni, and Gunnison. No separate pages yet — reach out and I'll give you the same local knowledge for any of them.
+Other towns I work in regularly: Moroni and Gunnison. No separate pages yet — reach out and I'll give you the same local knowledge for either of them.
