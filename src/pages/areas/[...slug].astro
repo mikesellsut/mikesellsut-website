@@ -2,7 +2,6 @@
 import { imageAlt } from "../../data/siteImages";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ContactForm from "../../components/ContactForm.astro";
-import FAQAccordion from "../../components/FAQAccordion.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import { getCollection } from "astro:content";
 
@@ -20,6 +19,42 @@ const { Content } = await area.render();
 // Other counties, for cross-linking (helps both users and AI crawlers understand the full territory)
 const allAreas = await getCollection("areas");
 const others = allAreas.filter((a) => a.slug !== area.slug);
+
+const stripMarkdown = (text: string) =>
+  text
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/<[^>]+>/g, "")
+    .replace(/[*_`]/g, "")
+    .replace(/'/g, "\u2019")
+    .replace(/\s+/g, " ")
+    .trim();
+
+let faqSchema: Record<string, unknown> | null = null;
+const faqSectionMatch = area.body.match(/##\s+Frequently Asked Questions\r?\n([\s\S]*?)(?:\r?\n##\s|$)/i);
+if (faqSectionMatch) {
+  let faqBody = faqSectionMatch[1];
+  const endMarker = faqBody.indexOf("<!-- faq-end -->");
+  if (endMarker !== -1) faqBody = faqBody.slice(0, endMarker);
+  const faqItems: { question: string; answer: string }[] = [];
+  const qaBlocks = faqBody.split(/\r?\n###\s+/).slice(1);
+  for (const block of qaBlocks) {
+    const [firstLine, ...rest] = block.split("\n");
+    const question = stripMarkdown(firstLine);
+    const answer = stripMarkdown(rest.join(" "));
+    if (question && answer) faqItems.push({ question, answer });
+  }
+  if (faqItems.length > 0) {
+    faqSchema = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: faqItems.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: { "@type": "Answer", text: item.answer },
+      })),
+    };
+  }
+}
 ---
 
 <BaseLayout
@@ -27,6 +62,7 @@ const others = allAreas.filter((a) => a.slug !== area.slug);
   description={area.data.description}
   image={area.data.photo}
 >
+  {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
   <Breadcrumbs items={[
     { name: "Home", url: "/" },
     { name: "Areas", url: "/areas" },

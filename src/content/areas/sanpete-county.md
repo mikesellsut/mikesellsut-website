@@ -38,6 +38,23 @@ I work in conventional, FHA, USDA, manufactured home, and land financing — her
 
 **Ephraim** is home to Snow College, which keeps the town younger and creates steady rental demand — a factor worth knowing if you're weighing a future exit or rental strategy. **Manti** carries historic character and some of the county's most distinctive older homes. **Spring City** is a designated historic district with strict preservation guidelines on some properties — worth knowing before you fall in love with a fixer-upper there. **Mt. Pleasant** has the most active new construction. **Fairview, Moroni, and Gunnison** are where you'll find the most land and the most room to negotiate.
 
+## Land & Rural Buying in Sanpete County
+
+Sanpete land splits into valley acreage and high-country recreation ground. Fairview, Moroni, and Gunnison are where most of the open acreage sits. Above Fairview, Mt. Pleasant, Ephraim, and Manti, Skyline Drive and the Wasatch Plateau are cabin and recreation country. Most true Skyline Drive roads are seasonal, often closed from late fall until late May or June. SR-31 through Fairview Canyon is the year-round paved climb toward the plateau. Confirm whether a road is county-maintained, private, or gated, and whether you can actually drive it in January.
+
+Water is the next file to open. Irrigation company shares around Ephraim, Manti, Mt. Pleasant, Spring City, Fountain Green, Moroni, and Gunnison are personal property and do not ride along with the deed. A domestic well permit covers household use, a small yard, and a limited stock allocation — not full pasture. Some gated cabin communities above Fountain Green, Mt. Pleasant, or Fairview use hauled water in a cistern. Read [water shares vs. well permits in Central Utah](/blog/water-shares-vs-well-permits-central-utah/) before you treat two similar-looking parcels as the same product.
+
+Land-use checks here start with the county or city zone, minimum lot size, and whether the intended use is allowed. Spring City's historic district can add preservation limits on some properties. Vacant ground still needs septic perc, legal access, and a water source the health department will accept. For the broader buyer and seller picture, use the [Central Utah land hub](/land/). If you are listing acreage, the [selling land or acreage guide](/blog/selling-land-acreage-central-utah/) covers parcel records, water, zoning, and winter access.
+
+## Current Listings in Sanpete County
+
+Two active listings on this site sit in Sanpete County:
+
+- [Off-grid cabin on 10 gated acres near Fountain Green](/listings/#holiday-oaks-cabin) — Holiday Oaks Estates, 3 bedrooms, 1 bath, solar with generator backup, owned water tank, and septic.
+- [5 acres above 9,000 feet near Fairview](/listings/#gooseberry-canyon-land) — two contiguous parcels in gated Gooseberry Canyon Estates, with primarily summer access.
+
+See [all current listings](/listings/) for the rest of the Central Utah inventory I have posted.
+
 ## Frequently Asked Questions
 
 ### Is Sanpete County a good place to buy land in Utah?
@@ -52,6 +69,8 @@ Ephraim and Manti are roughly 90 minutes to two hours from Salt Lake City, depen
 ### Are manufactured homes allowed in Sanpete County?
 Yes. HUD-code manufactured homes are common throughout the county, particularly in Gunnison and Moroni, and require a permanent foundation on land you own for mortgage financing (while modular homes are built to the same code as site-built stick homes and follow standard home rules).
 
+<!-- faq-end -->
+
 Ready to see what's actually available in Sanpete County right now, or want a straight answer on whether a property you found qualifies for USDA financing? Reach out — that's exactly the kind of question I answer every week.
 
 ## Town Pages
@@ -65,3 +84,5 @@ I have dedicated guides for the county's most active towns:
 - [Fairview Real Estate](/areas/fairview) — north valley, Fairview Canyon, Skyline Drive access, land and cabins
 
 Other towns I work in regularly: Moroni and Gunnison. No separate pages yet — reach out and I'll give you the same local knowledge for either of them.
+
+Last reviewed: December 2026

@@ -58,7 +58,7 @@ Fillmore is a small town with big character. The Territorial Statehouse State Pa
 Delta, to the west, serves as the agricultural heartbeat of the county. The farming economy here is strong, and the wide desert landscapes offer a sense of space and freedom that's hard to find elsewhere. Nearby attractions like Meadow Hot Springs (a hidden gem of natural thermal pools) and the Great Basin landscape create a unique living environment.
 
 Property in Millard County is some of the most affordable in the state, making it an excellent option for first-time buyers, investors, or anyone looking for land. Whether you want a home in town or acreage outside city limits, the options are plentiful.`,
-    highlights: "Some of the most affordable property in Utah | Utah's original territorial capital (Fillmore) | Meadow Hot Springs and natural attractions | Strong agricultural economy | Excellent value for land buyers and investors",
+    highlights: "Some of the most affordable property in Utah | Utah's original territorial capital (Fillmore) | Meadow Hot Springs and natural attractions | Strong agricultural economy | Affordable land for buyers and investors",
   },
   {
     id: "juab",
@@ -77,7 +77,7 @@ Dominated by the towering Mt. Nebo — the highest peak in the Wasatch Range at 
 Nephi has been growing steadily as families priced out of Utah County discover its affordability and quality of life. The town has good schools, essential services, a welcoming community, and home prices that are a fraction of what you'd pay 45 minutes up the freeway. Mona and Levan are even smaller communities that offer true rural living with incredible mountain backdrops.
 
 Yuba State Park, with its reservoir and recreational opportunities, adds another dimension to outdoor life in Juab County. Fishing, boating, hiking, and hunting are all within easy reach.`,
-    highlights: "45 minutes to Provo, just over an hour to SLC | Mt. Nebo — tallest peak in the Wasatch Range | Yuba State Park for boating and fishing | Rapidly growing due to affordability | Strong value compared to Utah County prices",
+    highlights: "45 minutes to Provo, just over an hour to SLC | Mt. Nebo — tallest peak in the Wasatch Range | Yuba State Park for boating and fishing | Rapidly growing due to affordability | Lower prices compared to Utah County",
   },
 ];
 
@@ -113,9 +113,24 @@ const collectionSchema = {
       <p class="font-body text-lg md:text-xl text-white/80 max-w-3xl mx-auto mb-4">
         I serve Central &amp; rural Utah — Juab, Sanpete, Millard, and Sevier Counties.
       </p>
+      <p class="font-body text-base text-white/80 max-w-3xl mx-auto">
+        Shopping acreage? Start with <a href="/land/" class="text-gold font-semibold hover:underline">Central Utah land and acreage</a>.
+        Ready to tour what is posted now? See <a href="/listings/" class="text-gold font-semibold hover:underline">current listings</a>.
+      </p>
     </div>
   </section>
   <div class="h-1 bg-gold"></div>
+
+  <section class="py-10 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto text-center">
+      <p class="font-body text-navy/80 leading-relaxed">
+        Each county below has its own towns, inventory, and land questions. For water, zoning, and access across all four counties, use the
+        <a href="/land/" class="text-gold font-semibold hover:underline">land and acreage hub</a>.
+        For cabins, homes, and parcels I currently have listed, go to
+        <a href="/listings/" class="text-gold font-semibold hover:underline">current listings</a>.
+      </p>
+    </div>
+  </section>
 
   <!-- County Sections -->
   {counties.map((county, i) => (
