@@ -29,6 +29,22 @@ If you're being priced out of Utah County but still need to get there regularly,
 
 **Nephi** sits right off I-15, dominated by Mt. Nebo — the tallest peak in the Wasatch Range at 11,928 feet — and the Nebo Loop Scenic Byway. Home prices here have risen significantly over the past several years but remain a fraction of Utah County pricing. **Mona** and **Levan** are smaller, quieter, and far more limited on inventory, but offer real rural living with mountain views and easy access to Yuba State Park for fishing and boating.
 
+## Land & Rural Buying in Juab County
+
+Juab County land is tighter than Sanpete, Sevier, or Millard because this is the commute county. What does come up is often around Mona and Levan, and it tends to move quickly. Nephi itself sits on I-15, which is why daily access to Provo and Salt Lake City drives demand. The Nebo Loop Scenic Byway is a mountain corridor, not a substitute for a plowed county road. Some lower Nebo properties have longer access seasons than high Skyline Drive, but you still need to confirm who maintains the road and whether winter use is realistic.
+
+On the water side, Nephi, Mona, and Levan pasture ground is commonly served by irrigation company shares. Those shares are stock in a mutual company, not part of the warranty deed. A domestic well right, if one exists, is a separate Utah Division of Water Rights record. In Juab County you generally cannot drill a new domestic well just because you own the dirt — you need an approved underground water right, a licensed driller, and county health rules that allow the well and septic layout. The [water shares vs. well permits guide](/blog/water-shares-vs-well-permits-central-utah/) walks through those checks.
+
+Before you buy, confirm whether the parcel is inside Nephi city services or on county ground toward Mona or Levan. USDA eligibility depends on the specific address, and Nephi's more populated core may not qualify. Zoning, legal access, and septic perc still decide whether acreage can actually be built on. Start with the [Central Utah land hub](/land/) for the four-county picture, and use [selling land or acreage in Central Utah](/blog/selling-land-acreage-central-utah/) if you are preparing a Juab parcel for market.
+
+## Current Listings in Juab County
+
+One active listing on this site sits in Juab County:
+
+- [Brick rambler on 1.13 acres in Mona](/listings/#mona-brick-rambler) — 2006 all-brick home with 7 bedrooms, 4.5 baths, 4,118 sq ft, Mt. Nebo views, and I-15 access toward Nephi and Utah County.
+
+See [all current listings](/listings/) for other Central Utah properties I have posted.
+
 ## Frequently Asked Questions
 
 ### How far is Nephi from Provo and Salt Lake City?
@@ -43,6 +59,8 @@ Land is more limited in Juab than in the other three counties simply due to prox
 ### Does USDA financing work in Juab County?
 USDA loans are generally available in Mona, Levan, and outlying areas, though Nephi's more populated core may not qualify depending on the specific address — I check this property-by-property.
 
+<!-- faq-end -->
+
 If your main constraint is "I still have to get to Utah County," Juab is very likely where your search should start. I can tell you honestly whether a specific commute or price point is realistic before you spend a weekend touring homes.
 
 ## Town Pages
@@ -52,3 +70,5 @@ I have a dedicated guide for the county's main market:
 - [Nephi Real Estate](/areas/nephi) — I-15 access, competitive market, new construction, Wasatch Front commuters
 
 Other towns I work in regularly: Mona and Levan. No separate pages yet — reach out and I'll give you the same local knowledge for either of them.
+
+Last reviewed: December 2026

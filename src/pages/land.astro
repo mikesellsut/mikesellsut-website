@@ -5,12 +5,61 @@ import ToolsCallout from "../components/ToolsCallout.astro";
 import FAQAccordion from "../components/FAQAccordion.astro";
 import BlogCard from "../components/BlogCard.astro";
 import { getCollection } from "astro:content";
+import { listings, isSold } from "../data/listings";
 
 const relatedSlugs = [
   "water-shares-vs-well-permits-central-utah",
   "how-to-buy-land-rural-utah-zoning-wells-septic",
   "buying-acreage-homesteading-central-utah",
 ];
+
+const countyLandLinks = [
+  {
+    href: "/areas/sanpete-county/",
+    name: "Sanpete County",
+    focus: "Valley acreage around Fairview, Moroni, and Gunnison, plus canyon and Skyline Drive recreation ground.",
+  },
+  {
+    href: "/areas/juab-county/",
+    name: "Juab County",
+    focus: "Scarcer acreage near Mona and Levan, with I-15 access through Nephi and Nebo Loop mountain property.",
+  },
+  {
+    href: "/areas/sevier-county/",
+    name: "Sevier County",
+    focus: "Recreation and acreage near Fishlake, the I-70/US-89 corridor, Salina, and Aurora.",
+  },
+  {
+    href: "/areas/millard-county/",
+    name: "Millard County",
+    focus: "Agricultural land around Delta and Fillmore, with more acreage available than the other three counties.",
+  },
+];
+
+const priceFormatter = new Intl.NumberFormat("en-US", {
+  style: "currency",
+  currency: "USD",
+  maximumFractionDigits: 0,
+});
+
+const formatAcres = (acres: number) =>
+  `${acres.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} acres`;
+
+const landListingIds = ["holiday-oaks-cabin", "gooseberry-canyon-land"];
+const featuredLandListings = landListingIds
+  .map((id) => listings.find((listing) => listing.id === id))
+  .filter((listing): listing is NonNullable<typeof listing> => listing != null && !isSold(listing))
+  .map((listing) => ({
+    ...listing,
+    priceText: listing.price != null ? priceFormatter.format(listing.price) : null,
+    facts: [
+      listing.beds != null ? `${listing.beds} bd` : null,
+      listing.baths != null ? `${listing.baths} ba` : null,
+      listing.sqft != null ? `${listing.sqft.toLocaleString("en-US")} sq ft` : null,
+      listing.acres != null ? formatAcres(listing.acres) : null,
+    ].filter((fact): fact is string => fact !== null),
+    location: listing.subdivision ? `${listing.subdivision} · ${listing.town}, UT` : `${listing.town}, UT`,
+  }));
 
 const allPosts = await getCollection("blog");
 const relatedPosts = relatedSlugs
@@ -79,6 +128,98 @@ const faqs = [
     </div>
   </section>
   <div class="h-1 bg-gold"></div>
+
+  <p class="font-body text-sm text-navy/60 text-center pt-8 px-4">Last reviewed: December 2026</p>
+
+  <!-- County land hub -->
+  <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="font-heading text-3xl md:text-4xl text-navy uppercase tracking-wide mb-4 text-center">
+        Explore Central Utah Land by County
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-6 mx-auto"></div>
+      <p class="font-body text-navy/80 leading-relaxed max-w-3xl mx-auto text-center mb-10">
+        Land in Juab, Sanpete, Millard, and Sevier Counties does not trade as one market. Start with the
+        <a href="/areas/" class="text-gold font-semibold hover:underline">Central Utah areas I serve</a>,
+        then open the county guide that matches the ground you are considering.
+      </p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {countyLandLinks.map((county) => (
+          <a
+            href={county.href}
+            class="block p-6 bg-white rounded-lg border-2 border-navy/10 hover:border-gold transition-colors shadow-sm"
+          >
+            <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-2">{county.name}</h3>
+            <p class="font-body text-sm text-navy/70 leading-relaxed">{county.focus}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Current land and cabin listings -->
+  <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-heading text-3xl md:text-4xl text-navy uppercase tracking-wide mb-4 text-center">
+        Current Land and Cabin Listings
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-6 mx-auto"></div>
+      <p class="font-body text-navy/80 leading-relaxed max-w-3xl mx-auto text-center mb-10">
+        These are the land and cabin listings currently posted on this site. Full photos, facts, and contact details live on
+        <a href="/listings/" class="text-gold font-semibold hover:underline">current listings</a>.
+      </p>
+      {featuredLandListings.length === 0 ? (
+        <p class="font-body text-navy/80 text-center">
+          No land or cabin listings are posted here right now.
+          <a href="/listings/" class="text-gold font-semibold hover:underline">See current listings</a>
+          or <a href="/contact/" class="text-gold font-semibold hover:underline">ask Mike</a> what is coming to market.
+        </p>
+      ) : (
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          {featuredLandListings.map((listing) => (
+            <article class="bg-cream rounded-lg overflow-hidden shadow-md border border-navy/5 flex flex-col">
+              <div class="p-6 md:p-8 flex flex-col flex-1">
+                <p class="font-heading text-sm text-gold uppercase tracking-wider font-semibold mb-2">
+                  {listing.type} · {listing.town}
+                </p>
+                <h3 class="font-heading text-2xl text-navy uppercase tracking-wide mb-3">
+                  {listing.title}
+                </h3>
+                {listing.priceText && (
+                  <p class="font-display text-3xl text-navy mb-3">{listing.priceText}</p>
+                )}
+                {listing.facts.length > 0 && (
+                  <ul class="flex flex-wrap gap-2 mb-3">
+                    {listing.facts.map((fact) => (
+                      <li class="px-3 py-1 bg-white border border-navy/10 rounded-md font-body text-sm text-navy font-semibold">
+                        {fact}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                <p class="font-body text-sm text-navy/60 mb-4">{listing.location}</p>
+                <p class="font-body text-navy/80 leading-relaxed mb-6">{listing.blurb}</p>
+                <div class="mt-auto">
+                  <a
+                    href={`/listings/#${listing.id}`}
+                    class="inline-block px-6 py-3 bg-gold text-white font-heading uppercase tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md"
+                  >
+                    View this listing
+                  </a>
+                  <p class="mt-4 font-body text-xs text-navy/50">
+                    {listing.mlsNumber ? `MLS #${listing.mlsNumber} · ` : ""}Listed with Heritage Realty Group, LLC
+                  </p>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      )}
+      <p class="mt-8 text-center">
+        <a href="/listings/" class="text-gold font-semibold hover:underline">See all current listings</a>
+      </p>
+    </div>
+  </section>
 
   <!-- Why Land Is Different -->
   <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
