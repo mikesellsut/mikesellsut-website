@@ -33,15 +33,16 @@ const schema = {
   url: "https://mikesellsut.com/tools/cabin-cost/",
   applicationCategory: "FinanceApplication",
   operatingSystem: "Any",
-  description: "Estimate the monthly payment plus rough well, septic and power costs for a cabin or land in Central Utah.",
+  description: "Estimate monthly payment, taxes, and insurance plus well, septic, and power for a Central Utah cabin or land. Replace rough numbers with real bids.",
   offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
   provider: { "@type": "RealEstateAgent", name: "Mike Price", url: "https://mikesellsut.com" },
 };
 ---
 
 <BaseLayout
-  title="Cabin & Land Cost Calculator: Payment, Well, Septic & Power"
-  description="Estimate the monthly payment plus well, septic and power costs for a cabin or land in Central Utah. Rough numbers, straight answers."
+  title="Central Utah Cabin & Land Cost: Payment, Well, Septic"
+  description="Estimate monthly payment, taxes, and insurance plus well, septic, and power for a Central Utah cabin or land. Replace rough numbers with real bids."
+  exactTitle={true}
 >
   <script type="application/ld+json" set:html={JSON.stringify(schema)} />
 
@@ -60,6 +61,24 @@ const schema = {
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
     <Breadcrumbs items={[{ name: "Home", url: "/" }, { name: "Tools", url: "/tools/" }, { name: "Cabin & Land Cost Calculator" }]} />
   </div>
+
+  <section class="px-4 sm:px-6 lg:px-8 pt-2 pb-2">
+    <div class="max-w-4xl mx-auto">
+      <p class="font-body text-sm text-navy/60 mb-6">Last reviewed: December 2026</p>
+      <aside class="rounded-md border-l-4 border-gold bg-white px-5 py-5 shadow-sm" aria-label="Direct answer">
+        <p class="font-heading tracking-wider text-sm text-gold mb-2">Direct answer</p>
+        <h2 class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-4">
+          What it costs to budget for a Central Utah cabin or land
+        </h2>
+        <p class="font-body text-navy/90 leading-relaxed mb-4">
+          For a Central Utah cabin or land, budget the monthly payment plus well, septic, and power if they are not already there. Rough starting points here: about $70,000 for a new well, about $15,000 for conventional septic, and $5,000–$7,000 for power. Replace those with real bids. Taxes and insurance are extra until you enter them.
+        </p>
+        <p class="font-body text-navy/80 leading-relaxed mb-0">
+          Mike Price, REALTOR® with Heritage Realty Group, LLC. Licensed in Utah. P.O. Box 431, Spring City, UT 84662.
+        </p>
+      </aside>
+    </div>
+  </section>
 
   <section class="px-4 sm:px-6 lg:px-8 pb-12 pt-4">
     <div class="msut-tool max-w-6xl mx-auto cc-layout" id="cc-tool">
@@ -254,7 +273,7 @@ const schema = {
 
   <section class="py-12 px-4 sm:px-6 lg:px-8">
     <div class="max-w-3xl mx-auto text-center font-body text-navy/80">
-      <p>Next: <a class="text-gold font-semibold hover:underline" href="/tools/land-checklist/">rural land checklist</a> · <a class="text-gold font-semibold hover:underline" href="/blog/financing-cabin-second-home-utah/">financing a cabin or second home</a> · <a class="text-gold font-semibold hover:underline" href="/tools/">all tools</a></p>
+      <p>Next: <a class="text-gold font-semibold hover:underline" href="/cabins/">Central Utah cabins</a> · <a class="text-gold font-semibold hover:underline" href="/blog/buying-mountain-cabin-central-utah-out-of-state-guide/">out-of-state cabin buying guide</a> · <a class="text-gold font-semibold hover:underline" href="/tools/land-checklist/">rural land checklist</a> · <a class="text-gold font-semibold hover:underline" href="/blog/financing-cabin-second-home-utah/">financing a cabin or second home</a> · <a class="text-gold font-semibold hover:underline" href="/tools/">all tools</a></p>
     </div>
   </section>
 </BaseLayout>
