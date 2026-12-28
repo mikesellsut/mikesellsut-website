@@ -26,6 +26,13 @@ const formattedDate = formatPostDate(post.data.date);
 const allPosts = await getCollection("blog");
 const related = allPosts
   .filter((p) => p.data.published && new Date(p.data.date) <= new Date() && p.data.category === post.data.category && p.slug !== post.slug)
+  // This seller piece cannot carry appraiser or MK Appraisals language,
+  // including in related-post cards. Other posts keep the same related list.
+  .filter((p) => {
+    if (post.slug !== "what-to-fix-before-listing-rural-home") return true;
+    const haystack = `${p.slug} ${p.data.title} ${p.data.excerpt}`.toLowerCase();
+    return !haystack.includes("appraiser") && !haystack.includes("mk appraisals");
+  })
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
   .slice(0, 3);
 
@@ -37,6 +44,7 @@ const shareText = encodeURIComponent(post.data.title);
 const sellerPricePosts = new Set([
   "water-shares-vs-well-permits-central-utah",
   "selling-land-acreage-central-utah",
+  "what-to-fix-before-listing-rural-home",
 ]);
 const sellerPricePost = sellerPricePosts.has(post.slug);
 

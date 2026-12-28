@@ -10,6 +10,14 @@ published: true
 
 Most pre-listing advice is written for a suburban tract home — fresh paint, staged furniture, curb appeal for a lawn. Some of that still applies here, but a lot of it doesn't, and following generic advice can mean spending money on the wrong things while missing what actually matters to a buyer looking at a rural or small-town property in Central Utah. Here's a more realistic list.
 
+<aside class="not-prose my-8 rounded-md border-l-4 border-gold bg-white px-5 py-4 shadow-sm" aria-label="Quick answer">
+  <p class="font-heading tracking-wider text-sm text-gold mb-2">Quick answer</p>
+  <p class="font-semibold text-navy leading-relaxed mb-2">Should I fix my septic, well, or roof before selling my home in Central Utah?</p>
+  <p class="text-navy/90 leading-relaxed m-0">Before listing a rural home in Central Utah, focus on what affects loan approval first: septic condition and pump date, well flow rate and water quality, and remaining roof life. Knowing those facts ahead of time prevents mid-contract surprises. Most cosmetic remodels and suburban staging rarely pay back the same way on rural property.</p>
+</aside>
+
+I sell rural and small-town homes across Central Utah as a REALTOR® with Heritage Realty Group, LLC. Licensed in Utah. Mike Price has spent over two decades working in Central Utah real estate. When I walk a property before listing, I start with the systems a buyer's lender will actually check: septic, well, and roof.
+
 ## Fix First: Anything That Affects a Loan
 
 The single most common reason a rural sale falls apart after an accepted offer is something the buyer's lender won't approve — not something the buyer personally objected to. Before you list, it's worth knowing the condition of:
@@ -45,7 +53,7 @@ I'd rather see a seller put money into a septic pump-and-inspection than a kitch
 
 ## Outbuildings and Land: Clean, Don't Renovate
 
-If you have a shop, barn, or other outbuilding, the highest-value thing you can do before listing is simply clear it out and make sure it's accessible and dry. Buyers evaluating a shop want to see the space and assess it themselves — a full renovation isn't expected or necessary, but a cluttered, inaccessible building undersells what you actually have.
+If you have a shop, barn, or other outbuilding, the most useful thing you can do before listing is simply clear it out and make sure it's accessible and dry. Buyers evaluating a shop want to see the space and assess it themselves — a full renovation isn't expected or necessary, but a cluttered, inaccessible building undersells what you actually have.
 
 The same goes for acreage generally: mowed and accessible reads as cared-for; overgrown reads as neglected, even if nothing is actually wrong with the land itself.
 
@@ -57,16 +65,34 @@ If you want the fuller pricing picture alongside this prep checklist, see [how t
 
 I walk every property I list in person before giving pricing or prep advice — not a generic checklist applied from a distance. If you're getting ready to [sell in Central Utah](/selling), [reach out](/contact) and I'll tell you specifically what's worth doing on your property and what isn't.
 
+<div class="not-prose my-10">
+  <a href="/tools/home-price/" class="inline-block px-6 py-3 bg-gold text-white font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">What could your land or home sell for?</a>
+  <p class="mt-3 text-sm text-navy/70 leading-relaxed m-0">Mike Price has spent over two decades working in Central Utah real estate.</p>
+  <p class="mt-2 text-sm text-navy/70 leading-relaxed m-0">This is a real estate agent's market analysis of likely sale price. It is not an appraisal.</p>
+  <p class="mt-2 font-semibold text-navy m-0">Mike Price · REALTOR®, Heritage Realty Group, LLC · Licensed in Utah · 435-660-0401</p>
+  <p class="mt-2 text-sm text-navy/70 leading-relaxed m-0">P.O. Box 431, Spring City, UT 84662</p>
+</div>
+
 ## Frequently Asked Questions
 
 ### Do I need to fix everything before listing a rural home?
 No. Focus on anything that could affect a buyer's loan approval — septic, well, roof, structural issues — and visible items a buyer would notice on a walkthrough. Most cosmetic suburban staging advice isn't worth the money in this market.
 
 ### Should I get a septic inspection before listing?
-It's not required, but it's one of the most valuable things you can do. Septic issues are one of the most common reasons a rural sale falls apart mid-contract, and knowing the condition ahead of time lets you address it or price accordingly instead of being surprised later.
+It's not required, but it's one of the most useful things you can do. Septic issues are one of the most common reasons a rural sale falls apart mid-contract, and knowing the condition ahead of time lets you address it or price accordingly instead of being surprised later.
+
+### Do I need a well test before selling in Central Utah?
+It's not required, but flow rate and water quality affect rural lender approval. Testing before listing prevents mid-contract surprises, and knowing the results ahead of time lets you address an issue or price the property accordingly.
+
+### Should I replace my roof before listing a rural home?
+Not always. Lenders look closely at remaining roof life. Knowing the roof's condition upfront helps you decide whether to repair, replace, or price the property accordingly rather than guessing.
 
 ### Is it worth remodeling a kitchen or bathroom before selling a rural property?
 Usually not. These rarely return their full cost at sale, and buyers looking at rural and small-town property are typically more focused on land, water, outbuildings, and system condition than cosmetic finishes.
 
 ### What should I do with a cluttered shop or barn before listing?
 Clear it out and make sure it's accessible and dry. Buyers want to evaluate the space themselves — a full renovation isn't necessary, but clutter makes it hard for them to picture how they'd use it.
+
+<!-- faq-end -->
+
+<p class="not-prose text-sm text-navy/60">Last reviewed: December 2026</p>
