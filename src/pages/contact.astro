@@ -23,7 +23,9 @@ import ContactForm from "../components/ContactForm.astro";
     <div class="max-w-7xl mx-auto">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
         <!-- Contact Form -->
-        <div data-animate>
+        <div class="relative scroll-mt-24 md:scroll-mt-28" data-animate>
+          <span id="buyer" class="absolute -top-24 md:-top-28 left-0 h-0 w-0 overflow-hidden" aria-hidden="true"></span>
+          <span id="seller" class="absolute -top-24 md:-top-28 left-0 h-0 w-0 overflow-hidden" aria-hidden="true"></span>
           <ContactForm
             heading="Send Me a Message"
             subheading="Fill out the form below and I'll get back to you as soon as possible."
@@ -127,4 +129,25 @@ import ContactForm from "../components/ContactForm.astro";
       </div>
     </div>
   </section>
+  <script is:inline>
+    (function () {
+      function applyContactIntent() {
+        var hash = (window.location.hash || "").replace(/^#/, "").toLowerCase();
+        var interest = hash === "buyer" ? "buying" : hash === "seller" ? "selling" : "";
+        if (!interest) return;
+        var select = document.getElementById("contact-interest");
+        if (select) select.value = interest;
+        var target = document.getElementById(hash);
+        if (target && typeof target.scrollIntoView === "function") {
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", applyContactIntent);
+      } else {
+        applyContactIntent();
+      }
+      window.addEventListener("hashchange", applyContactIntent);
+    })();
+  </script>
 </BaseLayout>
