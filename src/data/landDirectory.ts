@@ -109,12 +109,26 @@ export function matchesCountyFilter(entry: LandDirectoryEntry, filter: string): 
   return countyTokens(entry.county).some((token) => token.includes(filter));
 }
 
+export function displayCounty(county: string): string {
+  return county
+    .replace(/\s*\([^)]*(?:needs verification|per own site|listed by Sanpete County)[^)]*\)/gi, "")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+}
+
 export function displayNotes(notes: string): string {
   return notes
     .replace(/Utah County \(Mapleton, Springville, Spanish Fork, Provo\)/g, "Utah County")
     .replace(/\b(Santaquin|Payson|Spanish Fork|Salem)\b/g, "")
+    .replace(/[^.]*\b(?:needs verification|fetched page|command-line fetch|browser-style fetch|as of fetch|own website not verified|not copied here|Google review stars|cut off in the state PDF|Street address not shown)[^.]*\.?/gi, "")
     .replace(/\s{2,}/g, " ")
+    .replace(/\s+\./g, ".")
     .trim();
+}
+
+export function sameUrl(a: string, b: string): boolean {
+  const normalize = (value: string) => value.replace(/\/+$/, "").toLowerCase();
+  return Boolean(a) && Boolean(b) && normalize(a) === normalize(b);
 }
 
 export function firstTelephone(phone: string): string | undefined {

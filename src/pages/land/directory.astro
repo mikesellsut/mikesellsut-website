@@ -1,15 +1,13 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import LandDirectoryCard from "../../components/LandDirectoryCard.astro";
 import {
   landDirectory,
   sectionAGroups,
   sectionBGroups,
   sectionCEntries,
-  displayNotes,
   firstTelephone,
-  formatVerifiedDate,
-  matchesCountyFilter,
 } from "../../data/landDirectory";
 
 const pageTitle = "Central Utah Land Directory: County Offices, Water, Septic and Local Pros";
@@ -73,7 +71,7 @@ const linkClass = "text-navy font-semibold underline decoration-gold underline-o
   <div class="py-10 px-4 sm:px-6 lg:px-8 overflow-x-hidden">
     <div class="max-w-5xl mx-auto">
       <p class="font-body text-sm text-navy/70 mb-4">
-        Last verified: December 29, 2026. Each listing also shows the date that office or business was last checked.
+        Directory entries last verified December 2026. Each listing also shows the date that office or business was last checked.
         <a href="/contact/" class={linkClass}>Report a correction or request removal</a>
       </p>
       <p class="font-body text-navy/80 leading-relaxed mb-6">
@@ -82,7 +80,8 @@ const linkClass = "text-navy font-semibold underline decoration-gold underline-o
       </p>
 
       <div class="mb-8">
-        <p class="font-heading text-sm uppercase tracking-wider text-navy mb-3">Filter by county</p>
+        <p class="font-heading text-sm uppercase tracking-wider text-navy mb-2">Filter by county</p>
+        <p class="font-body text-sm text-navy/70 mb-3">County filters also include statewide and multi-county resources.</p>
         <div class="flex flex-wrap gap-2" role="group" aria-label="Filter directory by county">
           {filters.map((filter) => (
             <button
@@ -113,31 +112,7 @@ const linkClass = "text-navy font-semibold underline decoration-gold underline-o
             <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-4">{group.title}</h3>
             <div class="grid grid-cols-1 gap-4">
               {group.entries.map((entry) => (
-                <article
-                  class="directory-card bg-white rounded-lg border border-navy/10 p-5 shadow-sm"
-                  data-county={entry.county}
-                  data-statewide={matchesCountyFilter(entry, "statewide") ? "true" : "false"}
-                >
-                  <h4 class="font-heading text-lg text-navy uppercase tracking-wide mb-2 break-words">{entry.name}</h4>
-                  <p class="font-body text-sm text-navy/70 mb-3">{entry.category} · {entry.county}</p>
-                  {entry.phone && (
-                    <p class="font-body text-navy mb-2 break-words">
-                      Phone: <a href={`tel:${entry.phone.replace(/[^\d+]/g, "").slice(0, 11)}`} class={linkClass}>{entry.phone}</a>
-                    </p>
-                  )}
-                  {entry.website && (
-                    <p class="font-body text-navy mb-2">
-                      Website: <a href={entry.website} class={linkClass} target="_blank" rel="noopener noreferrer">{entry.website}</a>
-                    </p>
-                  )}
-                  {displayNotes(entry.notes) && (
-                    <p class="font-body text-sm text-navy/80 leading-relaxed mb-3 break-words">{displayNotes(entry.notes)}</p>
-                  )}
-                  <p class="font-body text-xs text-navy/60 break-words">
-                    Last verified: {formatVerifiedDate(entry.last_verified)}.
-                    Source: <a href={entry.source_url} class={linkClass} target="_blank" rel="noopener noreferrer">{entry.source_url}</a>
-                  </p>
-                </article>
+                <LandDirectoryCard entry={entry} />
               ))}
             </div>
           </div>
@@ -157,31 +132,7 @@ const linkClass = "text-navy font-semibold underline decoration-gold underline-o
             <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-4">{group.title}</h3>
             <div class="grid grid-cols-1 gap-4">
               {group.entries.map((entry) => (
-                <article
-                  class="directory-card bg-white rounded-lg border border-navy/10 p-5 shadow-sm"
-                  data-county={entry.county}
-                  data-statewide={matchesCountyFilter(entry, "statewide") ? "true" : "false"}
-                >
-                  <h4 class="font-heading text-lg text-navy uppercase tracking-wide mb-2 break-words">{entry.name}</h4>
-                  <p class="font-body text-sm text-navy/70 mb-3">{entry.category} · {entry.county}</p>
-                  {entry.phone && (
-                    <p class="font-body text-navy mb-2 break-words">
-                      Phone: <span class="break-words">{entry.phone}</span>
-                    </p>
-                  )}
-                  {entry.website && (
-                    <p class="font-body text-navy mb-2">
-                      Website: <a href={entry.website} class={linkClass} target="_blank" rel="noopener noreferrer">{entry.website}</a>
-                    </p>
-                  )}
-                  {displayNotes(entry.notes) && (
-                    <p class="font-body text-sm text-navy/80 leading-relaxed mb-3 break-words">{displayNotes(entry.notes)}</p>
-                  )}
-                  <p class="font-body text-xs text-navy/60 break-words">
-                    Last verified: {formatVerifiedDate(entry.last_verified)}.
-                    Source: <a href={entry.source_url} class={linkClass} target="_blank" rel="noopener noreferrer">{entry.source_url}</a>
-                  </p>
-                </article>
+                <LandDirectoryCard entry={entry} />
               ))}
             </div>
           </div>
@@ -198,29 +149,7 @@ const linkClass = "text-navy font-semibold underline decoration-gold underline-o
         </p>
         <div class="grid grid-cols-1 gap-4 directory-group" data-group="license-lookups">
           {sectionCEntries.map((entry) => (
-            <article
-              class="directory-card bg-white rounded-lg border border-navy/10 p-5 shadow-sm"
-              data-county={entry.county}
-              data-statewide={matchesCountyFilter(entry, "statewide") ? "true" : "false"}
-            >
-              <h3 class="font-heading text-lg text-navy uppercase tracking-wide mb-2 break-words">{entry.name}</h3>
-              <p class="font-body text-sm text-navy/70 mb-3">{entry.category} · {entry.county}</p>
-              {entry.phone && (
-                <p class="font-body text-navy mb-2 break-words">Phone: {entry.phone}</p>
-              )}
-              {entry.website && (
-                <p class="font-body text-navy mb-2">
-                  Website: <a href={entry.website} class={linkClass} target="_blank" rel="noopener noreferrer">{entry.website}</a>
-                </p>
-              )}
-              {displayNotes(entry.notes) && (
-                <p class="font-body text-sm text-navy/80 leading-relaxed mb-3 break-words">{displayNotes(entry.notes)}</p>
-              )}
-              <p class="font-body text-xs text-navy/60 break-words">
-                Last verified: {formatVerifiedDate(entry.last_verified)}.
-                Source: <a href={entry.source_url} class={linkClass} target="_blank" rel="noopener noreferrer">{entry.source_url}</a>
-              </p>
-            </article>
+            <LandDirectoryCard entry={entry} headingLevel="h3" />
           ))}
         </div>
       </section>
