@@ -1,0 +1,328 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import FAQAccordion from "../../components/FAQAccordion.astro";
+import ContactForm from "../../components/ContactForm.astro";
+
+const pageTitle = "Buying Land in Central Utah: Water, Septic, Power, Access and Permits";
+const pageDescription =
+  "A county-by-county guide to buying land in Sanpete, Juab, Sevier, and Millard Counties: water rights, septic, power, legal access, and building permits.";
+
+const faqs = [
+  {
+    question: "Can I build on any piece of land I buy in Central Utah?",
+    answer:
+      "No. You need water you have the right to use, a septic approval from the health department or a sewer connection, a legal way in, and a permit from the county or town. Check all of them before you close.",
+  },
+  {
+    question: "Do I need a water right to drill a well in Utah?",
+    answer:
+      "Yes. The state says you must own a water right to use water, and a licensed driller can't drill until the State Engineer gives permission. Plan on several months for the application.",
+  },
+  {
+    question: "Who approves a septic system in Sanpete, Juab, Sevier, or Millard County?",
+    answer: "The Central Utah Public Health Department.",
+  },
+  {
+    question: "Can a property use a holding tank instead of a septic system?",
+    answer:
+      "Only in narrow cases under Utah's rule, with the health department's written approval and an annual operating permit. Ask for the permit history.",
+  },
+  {
+    question: "What is the difference between a water right and irrigation shares?",
+    answer:
+      'A water right is a legal right recorded with the state. Shares are ownership in an irrigation company. They transfer in different ways. See <a href="/blog/water-shares-vs-well-permits-central-utah/">this post</a>.',
+  },
+];
+
+const toc = [
+  { href: "#check-first", label: "What to check first" },
+  { href: "#water", label: "Water rights and wells" },
+  { href: "#septic", label: "Septic approval" },
+  { href: "#power", label: "Power and off-grid" },
+  { href: "#access", label: "Legal access" },
+  { href: "#zoning", label: "Zoning and permits by county" },
+  { href: "#who-to-call", label: "Who to call, county by county" },
+  { href: "#directory", label: "Local directory" },
+  { href: "#faq", label: "FAQ" },
+];
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: "Buying Land in Central Utah: Water, Septic, Power, Access and Permits, County by County",
+  description: pageDescription,
+  dateModified: "2026-12-29",
+  author: {
+    "@type": "Person",
+    name: "Mike Price",
+    url: "https://mikesellsut.com/about/",
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "Heritage Realty Group, LLC",
+    url: "https://mikesellsut.com",
+  },
+  mainEntityOfPage: {
+    "@type": "WebPage",
+    "@id": "https://mikesellsut.com/land/guide/",
+  },
+};
+
+const linkClass = "text-navy font-semibold underline decoration-gold underline-offset-2 hover:text-gold break-words";
+---
+
+<BaseLayout title={pageTitle} description={pageDescription} type="article" omitAppraiserSchema={true}>
+  <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+
+  <Breadcrumbs
+    items={[
+      { name: "Home", url: "/" },
+      { name: "Land", url: "/land/" },
+      { name: "Buying Guide" },
+    ]}
+  />
+
+  <section class="bg-navy py-14 md:py-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto text-center">
+      <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl text-white uppercase tracking-wide mb-4">
+        Buying Land in Central Utah
+      </h1>
+      <p class="font-body text-lg text-white/85 max-w-3xl mx-auto">
+        Water, septic, power, access and permits, county by county for Sanpete, Juab, Sevier, and Millard.
+      </p>
+    </div>
+  </section>
+  <div class="h-1 bg-gold"></div>
+
+  <article class="py-12 lg:py-16 px-4 sm:px-6 lg:px-8 overflow-x-hidden">
+    <div class="max-w-3xl mx-auto">
+      <p class="font-body text-sm text-navy/70 mb-6">
+        Last verified: December 29, 2026.
+        <a href="/contact/" class={linkClass}>Report a correction</a>
+      </p>
+
+      <p class="font-body text-lg text-navy/80 leading-relaxed mb-6">
+        <strong class="text-navy">Quick answer:</strong> Before you fall for the view, check five things on the property: water, septic, power, legal access, and what the county will let you build. Each one has a real office behind it, and in Central Utah the answers change from county to county. Below is what each office does, who to call, and where buyers get tripped up.
+      </p>
+
+      <p class="font-body text-navy/80 leading-relaxed mb-6">
+        I sell rural homes, cabins, and land across Sanpete, Juab, Sevier, and Millard Counties as a REALTOR® with Heritage Realty Group, LLC, and I am licensed in Utah. Mike Price has spent over two decades working in Central Utah real estate. Here is how I walk a buyer through land.
+      </p>
+
+      <blockquote class="border-l-4 border-gold bg-white p-4 mb-8 font-body text-navy/80 leading-relaxed">
+        Offices, rules, and fees change. Everything here was checked against the agency's own website. Confirm with the office before you rely on it. I am not an attorney, an engineer, or a septic designer.
+      </blockquote>
+
+      <nav aria-label="Guide contents" class="mb-12 p-5 bg-white rounded-lg border border-navy/10">
+        <h2 class="font-heading text-lg text-navy uppercase tracking-wide mb-3">On this page</h2>
+        <ol class="list-decimal pl-5 space-y-2 font-body text-navy/80">
+          {toc.map((item) => (
+            <li>
+              <a href={item.href} class={linkClass}>{item.label}</a>
+            </li>
+          ))}
+        </ol>
+      </nav>
+
+      <section id="check-first" class="scroll-mt-24 mb-12">
+        <h2 class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-4">
+          What should I check first when buying land in Central Utah?
+        </h2>
+        <div class="w-16 h-1 bg-gold mb-6"></div>
+        <p class="font-body text-navy/80 leading-relaxed mb-4">
+          Do them in this order. Each one can end the plan, so don't pay for a survey before you know the water works.
+        </p>
+        <ol class="list-decimal pl-5 space-y-2 font-body text-navy/80 leading-relaxed mb-4">
+          <li><strong class="text-navy">Water.</strong> Is there a water right you can use, or can one be bought and changed to the property?</li>
+          <li><strong class="text-navy">Septic.</strong> Will the soil pass with the health department, and what kind of system will it take?</li>
+          <li><strong class="text-navy">Power.</strong> Is the line at the road, or is the property a long way from it?</li>
+          <li><strong class="text-navy">Access.</strong> Is there recorded, legal access, or just a track people have always used?</li>
+          <li><strong class="text-navy">Zoning and permits.</strong> What is the zone, and who issues the building permit: the county or the town?</li>
+        </ol>
+        <p class="font-body text-navy/80 leading-relaxed">
+          My <a href="/tools/land-checklist/" class={linkClass}>Rural Land Checklist</a> walks through the same list. The <a href="/tools/cabin-cost/" class={linkClass}>cabin and land cost calculator</a> helps you build a budget around the answers.
+        </p>
+      </section>
+
+      <section id="water" class="scroll-mt-24 mb-12">
+        <h2 class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-4">
+          How do water rights and wells work for a rural property in Utah?
+        </h2>
+        <div class="w-16 h-1 bg-gold mb-6"></div>
+        <p class="font-body text-navy/80 leading-relaxed mb-4">
+          <strong class="text-navy">You need a water right before you can drill a well.</strong> The Utah Division of Water Rights says you must own a water right to divert and use water in the state. Licensed drillers can't drill until the State Engineer gives permission.
+        </p>
+        <p class="font-body text-navy/80 leading-relaxed mb-3">Here is how it plays out:</p>
+        <ul class="list-disc pl-5 space-y-3 font-body text-navy/80 leading-relaxed mb-4">
+          <li><strong class="text-navy">Open, restricted, or closed.</strong> The state classifies areas as open, restricted, or closed to new water rights. In an area that is open, you can apply for new water. In a closed area, you have to buy all or part of an existing right and file a change application to move it to your use.</li>
+          <li><strong class="text-navy">It takes months.</strong> Both routes need public notice and a decision. The state says to allow several months.</li>
+          <li><strong class="text-navy">A "rush letter" is not a water right.</strong> In some cases the state can give provisional authority to start drilling right away. A rush letter does not include permission to use the water.</li>
+          <li><strong class="text-navy">Shallow wells count now.</strong> Since 2022 the state regulates wells of any depth. A shallow well still needs a valid water right first, and it has to be built by a licensed driller or a licensed shallow water well constructor. The start card issued with the water right is the permit to construct.</li>
+          <li><strong class="text-navy">Water rights are real property.</strong> They are bought and sold by deed. The deed gets recorded in the county, and then a Report of Water Right Conveyance is filed with the state. The state's own record of ownership is not the official title record, so a title company needs to look at it.</li>
+          <li><strong class="text-navy">Use it or lose it.</strong> A water right that goes unused for seven years can be forfeited. Ask for proof it has been used.</li>
+        </ul>
+        <p class="font-body text-navy/80 leading-relaxed mb-4">
+          Water shares in an irrigation company are a different animal. Shares transfer on the company's books, not just the deed. I wrote that up here: <a href="/blog/water-shares-vs-well-permits-central-utah/" class={linkClass}>Water Shares vs. Domestic Well Permits in Central Utah</a>.
+        </p>
+        <p class="font-body text-navy/80 leading-relaxed">
+          You can look up a water right for free on the state's <a href="https://www.waterrights.utah.gov/wrinfo/query.asp" class={linkClass} target="_blank" rel="noopener noreferrer">water right search</a>. The state's <a href="https://www.waterrights.utah.gov/cgi-bin/drilview.exe" class={linkClass} target="_blank" rel="noopener noreferrer">licensed well driller list</a> shows who is currently licensed.
+        </p>
+      </section>
+
+      <section id="septic" class="scroll-mt-24 mb-12">
+        <h2 class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-4">
+          How do I get septic approved on land with no sewer?
+        </h2>
+        <div class="w-16 h-1 bg-gold mb-6"></div>
+        <p class="font-body text-navy/80 leading-relaxed mb-4">
+          <strong class="text-navy">The local health department decides.</strong> Utah's onsite wastewater rule (R317-4) is run by the local health department, and no part of a septic system can be built until a construction permit is issued.
+        </p>
+        <ul class="list-disc pl-5 space-y-3 font-body text-navy/80 leading-relaxed mb-6">
+          <li><strong class="text-navy">Soil first.</strong> The rule requires at least one soil exploration pit, and the health department can also require a percolation test. A state-certified professional does the soil work and the design. Level 1 is soil evaluation. Level 2 designs conventional systems. Level 3 handles alternative systems.</li>
+          <li><strong class="text-navy">Bedrooms drive the size.</strong> The rule sizes a system by bedrooms: a minimum of 300 gallons per day for one or two bedrooms, and 150 more for each added bedroom. The rule counts a den, study, or sleeping loft as a bedroom, and an unfinished basement counts as at least one more. Plan the house with that in mind.</li>
+          <li><strong class="text-navy">Wells and septic have to stay apart.</strong> The health department wants to know where any well is within 200 feet of the proposed system.</li>
+          <li><strong class="text-navy">Counties in Central Utah Public Health Department:</strong> Juab, Millard, Sanpete, Sevier (plus Piute and Wayne). Their 2026 permit packet lists fees of $600 for a conventional system, $900 for an alternative system, and $200 for a repair or replacement. It says review usually takes a couple of days once everything is submitted.</li>
+        </ul>
+
+        <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-3">
+          What about a property with no septic at all, where waste is hauled out?
+        </h3>
+        <p class="font-body text-navy/80 leading-relaxed mb-3">
+          Be careful. Utah's rule allows a wastewater holding tank only in narrow cases.
+        </p>
+        <ul class="list-disc pl-5 space-y-2 font-body text-navy/80 leading-relaxed mb-4">
+          <li>where an existing system has failed and a replacement isn't practical,</li>
+          <li>as a temporary system, one year at most, for a new dwelling until a sewer connection is made,</li>
+          <li>as a temporary system, one year at most, for construction sites and similar uses, or</li>
+          <li>in other essential or unusual cases where both the state and the local health department agree.</li>
+        </ul>
+        <p class="font-body text-navy/80 leading-relaxed mb-4">
+          The health department has to approve it in writing before it is installed, and it runs under an annual operating permit. The rule says a holding tank can't be permitted in a new housing subdivision, except on properties recorded and approved for holding tanks before May 21, 1984. The underground tank has to be at least 1,000 gallons, and the owner has to keep records of who hauled it and when.
+        </p>
+        <p class="font-body text-navy/80 leading-relaxed">
+          If you are looking at a property that says "holding tank" or "vault," get the permit history from the health department before you write an offer.
+        </p>
+      </section>
+
+      <section id="power" class="scroll-mt-24 mb-12">
+        <h2 class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-4">
+          What about power and off-grid options?
+        </h2>
+        <div class="w-16 h-1 bg-gold mb-6"></div>
+        <p class="font-body text-navy/80 leading-relaxed mb-4">
+          <strong class="text-navy">Find out who serves the property and how far the line is.</strong> Rocky Mountain Power's new-service process starts with an online application or its New Construction Hotline at 1-800-469-3981. The local office contacts you within two business days. You will need the house site staked, some basic load information, and a site plan.
+        </p>
+        <ul class="list-disc pl-5 space-y-3 font-body text-navy/80 leading-relaxed">
+          <li><strong class="text-navy">Cabins and second homes are treated differently.</strong> Rocky Mountain Power's Regulation 12 says remote, seasonal, and recreational residential service is built under a written contract, with a contract minimum billing that runs at least five years and no more than fifteen.</li>
+          <li><strong class="text-navy">Not every property is in Rocky Mountain Power territory.</strong> Garkane Energy is a co-op with a new-service application on its website, and some towns run their own electric department. Nephi City, for one, lists an Electric Superintendent. Ask the property's owner or the county who serves it, then call that provider.</li>
+          <li><strong class="text-navy">Solar and off-grid.</strong> Some installers in the region do off-grid and battery systems. I list a few in the <a href="/land/directory/" class={linkClass}>directory</a> with a plain "not an endorsement" label. Ask the county building department what permits and inspections apply to a solar or battery system.</li>
+        </ul>
+      </section>
+
+      <section id="access" class="scroll-mt-24 mb-12">
+        <h2 class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-4">
+          What does legal access mean, and why does it matter?
+        </h2>
+        <div class="w-16 h-1 bg-gold mb-6"></div>
+        <p class="font-body text-navy/80 leading-relaxed mb-4">
+          <strong class="text-navy">A road you can drive is not the same as a road you have a right to use.</strong> Lenders, title companies, and building departments care about the difference.
+        </p>
+        <ul class="list-disc pl-5 space-y-3 font-body text-navy/80 leading-relaxed">
+          <li>Utah law says a road becomes a public highway when it has been continuously used as a public thoroughfare for 10 years, and seasonal use can count. The person claiming it carries the burden of proving it. That is a legal question. If a property depends on a road like that, talk to a title company or an attorney.</li>
+          <li>Look for <strong class="text-navy">recorded easements and plats</strong> at the county recorder. The directory has the recorder in each county.</li>
+          <li>Sanpete County posts a <strong class="text-navy">Public Access Roads Map</strong> with its zoning materials. Ask the county road department whether a road is a county road before you count on it.</li>
+          <li>If the property touches a state highway, UDOT is involved. Confirm driveway access with UDOT before you count on a state-highway entrance.</li>
+        </ul>
+      </section>
+
+      <section id="zoning" class="scroll-mt-24 mb-12">
+        <h2 class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-4">
+          What do zoning and building permits look like in each county?
+        </h2>
+        <div class="w-16 h-1 bg-gold mb-6"></div>
+        <p class="font-body text-navy/80 leading-relaxed mb-4">
+          Short version: you need a permit for nearly everything you build for people to live in, and inside a town you get the town's zoning approval first.
+        </p>
+        <ul class="list-disc pl-5 space-y-3 font-body text-navy/80 leading-relaxed">
+          <li><strong class="text-navy">Sanpete County:</strong> Building Department and Planning & Zoning share the county building in Manti. The county says most construction needs a permit, and work started without one can add an investigation fee equal to the permit fee. Inside city limits, you get city zoning approval first. The county also has a Wildland Urban Interface map and an agricultural use exemption that needs Planning & Zoning approval before construction, and covers only structures used exclusively for agriculture. Always check with Sanpete County Planning & Zoning for any active building moratoria or subdivision restrictions before you buy. Check the current status.</li>
+          <li><strong class="text-navy">Juab County:</strong> Planning and Zoning permits and inspects construction in the county, from the courthouse in Nephi. The county posts forms for a building permit, owner-builder, water release, "pledge for building permit," waste water permit application, and subdivision feasibility review. Read each one before you buy.</li>
+          <li><strong class="text-navy">Sevier County:</strong> Building, Planning and Zoning is in Richfield. The county's permit page uses the same investigation-fee language and says that inside towns, you get the town's zoning permit first.</li>
+          <li><strong class="text-navy">Millard County:</strong> Building Inspection and Planning & Zoning share an office in Delta. The county's slogan on its permit page is "call first, then build." It quotes the state rule that a structure used solely for agriculture and not for people is exempt from the state construction code, with plumbing, electrical, and mechanical permits possibly still required.</li>
+        </ul>
+      </section>
+
+      <section id="who-to-call" class="scroll-mt-24 mb-12">
+        <h2 class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-4">
+          County by county: who to call
+        </h2>
+        <div class="w-16 h-1 bg-gold mb-6"></div>
+
+        <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-3">Sanpete County</h3>
+        <ul class="list-disc pl-5 space-y-2 font-body text-navy/80 leading-relaxed mb-6">
+          <li><strong class="text-navy">Water:</strong> Utah Division of Water Rights, Richfield regional office, 435-896-2557. The state says the Sanpitch River area (Area 65) is closed to new surface appropriations (since 1946) and to new groundwater appropriations (since 1997), so new development generally means buying and changing an existing right. Irrigation diversion duty is listed at 3 acre-feet per acre.</li>
+          <li><strong class="text-navy">Septic:</strong> Central Utah Public Health Department, Manti office, 435-835-2231.</li>
+          <li><strong class="text-navy">Permits:</strong> Sanpete County Planning & Zoning, 435-835-2115, and Building, 435-835-2113. Town zoning numbers are in the directory. Always check with Sanpete County Planning & Zoning for any active building moratoria or subdivision restrictions before you buy.</li>
+        </ul>
+
+        <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-3">Juab County</h3>
+        <ul class="list-disc pl-5 space-y-2 font-body text-navy/80 leading-relaxed mb-6">
+          <li><strong class="text-navy">Water:</strong> Juab crosses more than one state water area. Northern Juab (Goshen and Northern Juab valleys, Area 53) is listed as fully appropriated and is run from the Salt Lake office. Other parts fall under the Sevier River areas run from Richfield. Check the parcel on the state's map or ask the regional office before you assume.</li>
+          <li><strong class="text-navy">Septic:</strong> Central Utah Public Health Department, Nephi office, 435-623-0696.</li>
+          <li><strong class="text-navy">Permits:</strong> Juab County Planning and Zoning, 435-623-3400. Nephi City has its own planning, zoning and building staff.</li>
+          <li><strong class="text-navy">Watch for:</strong> Irrigation company shares. Nephi Irrigation Company is listed by the city at 435-623-7237.</li>
+        </ul>
+
+        <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-3">Sevier County</h3>
+        <ul class="list-disc pl-5 space-y-2 font-body text-navy/80 leading-relaxed mb-6">
+          <li><strong class="text-navy">Water:</strong> Richfield regional office, 435-896-2557. Central Sevier River (Area 63) is under the same Sevier River Basin closure language. A part of the Sevier Desert (Range 8 West and 9 West) remains open to small domestic well filings: one family, up to 0.1 acre of lawn or garden, up to five head of cattle or the equivalent, and up to 1.0 acre-foot per year. Check the exact location with the state.</li>
+          <li><strong class="text-navy">Septic:</strong> Central Utah Public Health Department, Richfield office, 435-896-5451.</li>
+          <li><strong class="text-navy">Permits:</strong> Sevier County Building / Planning / Zoning, 435-893-0420. Glenwood, Monroe, Sigurd, and Richfield use their own zoning permit first.</li>
+        </ul>
+
+        <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-3">Millard County</h3>
+        <ul class="list-disc pl-5 space-y-2 font-body text-navy/80 leading-relaxed">
+          <li><strong class="text-navy">Water:</strong> Richfield regional office, 435-896-2557. The state says Pahvant Valley (Area 67) has been closed to new groundwater appropriations since February 20, 2003, so water there means acquiring an existing right.</li>
+          <li><strong class="text-navy">Septic:</strong> Central Utah Public Health Department has offices in Delta (435-864-3612) and Fillmore (435-743-5723). Call to confirm which one handles your address.</li>
+          <li><strong class="text-navy">Permits:</strong> Millard County Building Inspection and Planning & Zoning, Delta, 435-864-1400.</li>
+        </ul>
+      </section>
+
+      <section id="directory" class="scroll-mt-24 mb-12">
+        <h2 class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-4">
+          Who do I call? The local directory
+        </h2>
+        <div class="w-16 h-1 bg-gold mb-6"></div>
+        <p class="font-body text-navy/80 leading-relaxed mb-6">
+          I put the county offices, health departments, and state water rights offices in one place, along with a short starter list of well drillers, septic designers, surveyors, solar installers, and title companies that serve these counties. See the <a href="/land/directory/" class={linkClass}>Central Utah land directory</a>. The private businesses are a starting point drawn from state license lists and the companies' own websites. They are not endorsements, I have not worked with all of them, and you should always check a license before you hire.
+        </p>
+        <a
+          href="/land/directory/"
+          class="inline-block px-6 py-3 bg-gold text-navy font-heading uppercase tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md"
+        >
+          Browse the 4-County Land Directory
+        </a>
+      </section>
+
+      <p class="font-body text-navy/80 leading-relaxed mb-4">
+        If you are weighing a specific property, call or text me at <a href="tel:4356600401" class={linkClass}>435-660-0401</a> or use the <a href="/contact/" class={linkClass}>contact page</a>. I will tell you what I would check first.
+      </p>
+      <p class="font-body text-navy font-semibold">Mike Price</p>
+      <p class="font-body text-navy/80">Heritage Realty Group, LLC · Licensed in Utah</p>
+      <p class="font-body text-navy/80 mb-2">P.O. Box 431, Spring City, UT 84662</p>
+    </div>
+  </article>
+
+  <div id="faq">
+    <FAQAccordion items={faqs} heading="Land Buying FAQ" />
+  </div>
+
+  <section class="py-16 lg:py-20 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto">
+      <ContactForm
+        heading="Ask About a Specific Property"
+        subheading="Tell me the county and what you want to do with the land. I will tell you what I would check first."
+      />
+    </div>
+  </section>
+</BaseLayout>
