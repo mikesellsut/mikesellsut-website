@@ -1,0 +1,616 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import FAQAccordion from "../components/FAQAccordion.astro";
+import {
+  DATA_AS_OF,
+  DATA_SOURCE,
+  combined,
+  seasonalShift,
+  monthlyTrend,
+  counties,
+  formatPrice,
+  formatPct,
+  formatMonths,
+} from "../data/marketReport2026";
+
+const pageTitle = "Central Utah Real Estate Market Report (Q4 / Year-End 2026)";
+const pageDescription =
+  "Q4 and year-end 2026 Central Utah single-family market report for Sanpete, Juab, Sevier, and Millard Counties. Data through December 29, 2026 from UtahRealEstate.com / UREMLS.";
+
+const aeoAnswer =
+  "Central Utah is in a buyer's market right now. Around September–October 2026 the four-county market shifted from a spring/summer seller-leaning pace into buyer's-market territory, with 6.0 to 7.9 months of supply, 331 active single-family homes sitting a median 109 days, and 50.4% of Q4 closings taking a price cut before selling.";
+
+const faqs = [
+  {
+    question: "Is Central Utah a buyer's market or a seller's market right now?",
+    answer:
+      "As of December 29, 2026, the combined Sanpete, Juab, Sevier, and Millard single-family market is in buyer's-market territory. Months of supply are 6.0 at the 12-month sales pace and 7.9 at the Q4 sales pace. There are 331 active listings sitting a median 109 days, and 50.4% of Q4 closings took a price cut before selling. The shift from a spring/summer seller-leaning pace showed up around September–October 2026.",
+  },
+  {
+    question: "How much do homes sell for in Sanpete, Juab, Sevier, and Millard Counties?",
+    answer:
+      "Through December 29, 2026, median sold prices for single-family homes were Sanpete County $413,500 (248 sales), Juab County $475,000 (113 sales), Sevier County $346,162 (217 sales), and Millard County $310,000 (81 sales). The four-county combined median sold price was $388,900 across 659 sales. Site-built and modular homes, which are built to site-built code, are also reported separately from HUD-code manufactured homes: Sanpete $421,500 (232 sales), Juab $480,000 (109 sales), Sevier $355,000 (195 sales), and Millard $329,500 (71 sales).",
+  },
+  {
+    question: "Why are active list prices higher than median sold prices right now?",
+    answer:
+      "The four-county median active list price is $469,000, while the 2026 median sold price is $388,900. Active listings include homes that have not sold, and those 331 listings have a median 109 days on market. In 2026, 42.9% of closed sales took a price cut before closing, and that share was 50.4% in Q4. Asking prices on unsold homes are not the same as the prices buyers actually paid.",
+  },
+  {
+    question: "How often is this Central Utah market report updated?",
+    answer:
+      "This page is the Q4 / Year-End 2026 report. It uses UtahRealEstate.com / UREMLS Single Family Residential exports as of December 29, 2026. December figures include closings recorded through that date. When a later export is published, this report can be updated with the new verified numbers.",
+  },
+];
+
+const chart = {
+  width: 720,
+  height: 260,
+  left: 12,
+  plotWidth: 696,
+  months: monthlyTrend.length,
+};
+const labeledMonths = new Set(["Aug", "Oct", "Dec"]);
+
+function xAt(index: number): number {
+  return chart.left + (index * chart.plotWidth) / (chart.months - 1);
+}
+
+function yDom(days: number): number {
+  const min = 40;
+  const max = 100;
+  const top = 32;
+  const bottom = 232;
+  return bottom - ((days - min) / (max - min)) * (bottom - top);
+}
+
+function ySold(pct: number): number {
+  const min = 91;
+  const max = 99;
+  const top = 32;
+  const bottom = 232;
+  return bottom - ((pct - min) / (max - min)) * (bottom - top);
+}
+
+function pointLeft(index: number): string {
+  return `${(xAt(index) / chart.width) * 100}%`;
+}
+
+function pointTop(y: number): string {
+  return `${(y / chart.height) * 100}%`;
+}
+
+const domPoints = monthlyTrend.map((row, i) => `${xAt(i)},${yDom(row.medianDom)}`).join(" ");
+const soldPoints = monthlyTrend
+  .map((row, i) => `${xAt(i)},${ySold(row.soldToOriginalList)}`)
+  .join(" ");
+const shiftX = (xAt(7) + xAt(8)) / 2;
+const shiftWidth = (xAt(9) + xAt(10)) / 2 - shiftX;
+
+const pageUrl = "https://mikesellsut.com/market-reports/";
+const reportSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": `${pageUrl}#webpage`,
+      url: pageUrl,
+      name: pageTitle,
+      description: pageDescription,
+      dateModified: "2026-12-29",
+      isPartOf: { "@type": "WebSite", name: "MikeSellsUT", url: "https://mikesellsut.com/" },
+      about: [
+        { "@type": "AdministrativeArea", name: "Sanpete County, Utah" },
+        { "@type": "AdministrativeArea", name: "Juab County, Utah" },
+        { "@type": "AdministrativeArea", name: "Sevier County, Utah" },
+        { "@type": "AdministrativeArea", name: "Millard County, Utah" },
+      ],
+      publisher: {
+        "@type": "RealEstateAgent",
+        name: "Mike Price",
+        url: "https://mikesellsut.com",
+        telephone: "+14356600401",
+        address: {
+          "@type": "PostalAddress",
+          postOfficeBoxNumber: "431",
+          addressLocality: "Spring City",
+          addressRegion: "UT",
+          postalCode: "84662",
+          addressCountry: "US",
+        },
+        memberOf: { "@type": "Organization", name: "Heritage Realty Group, LLC" },
+      },
+    },
+    {
+      "@type": "Article",
+      "@id": `${pageUrl}#article`,
+      headline: pageTitle,
+      description: pageDescription,
+      datePublished: "2026-12-29",
+      dateModified: "2026-12-29",
+      mainEntityOfPage: { "@id": `${pageUrl}#webpage` },
+      author: {
+        "@type": "Person",
+        name: "Mike Price",
+        url: "https://mikesellsut.com/about/",
+      },
+      publisher: {
+        "@type": "Organization",
+        name: "Heritage Realty Group, LLC",
+        url: "https://mikesellsut.com/",
+      },
+      about: "Central Utah single-family residential market conditions in Sanpete, Juab, Sevier, and Millard Counties",
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  type="article"
+  omitAppraiserSchema={true}
+  exactTitle={true}
+>
+  <script type="application/ld+json" set:html={JSON.stringify(reportSchema)} />
+
+  <section class="bg-navy py-14 md:py-20 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto text-center">
+      <p class="font-heading text-gold uppercase tracking-widest text-sm mb-3">
+        Data through {DATA_AS_OF}
+      </p>
+      <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl text-white uppercase tracking-wide mb-4">
+        {pageTitle}
+      </h1>
+      <p class="font-body text-lg md:text-xl text-white/80 max-w-3xl mx-auto mb-6">
+        Single-family closed sales, active inventory, and months of supply for Sanpete, Juab, Sevier, and Millard Counties. Figures run through December&nbsp;29,&nbsp;2026.
+      </p>
+      <p class="font-body text-sm text-white/85">
+        Mike Price · REALTOR® · Heritage Realty Group, LLC · Licensed in Utah
+      </p>
+    </div>
+  </section>
+  <div class="h-1 bg-gold"></div>
+
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+    <Breadcrumbs items={[{ name: "Home", url: "/" }, { name: "Market Reports" }]} />
+  </div>
+
+  <section class="py-10 md:py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto bg-white border border-navy/10 rounded-lg p-6 md:p-8 shadow-sm">
+      <h2 class="font-heading text-xl md:text-2xl text-navy uppercase tracking-wide mb-3">
+        Is Central Utah a buyer's or seller's market right now?
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-4"></div>
+      <p class="font-body text-navy/85 text-lg leading-relaxed">
+        {aeoAnswer}
+      </p>
+    </div>
+  </section>
+
+  <section class="pb-12 md:pb-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide text-center mb-2">
+        4-County Headline Numbers
+      </h2>
+      <p class="font-body text-navy/80 text-center mb-8 max-w-2xl mx-auto">
+        Sanpete, Juab, Sevier, and Millard Counties combined. Closed sales cover January 1–December 29, 2026.
+      </p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" data-animate-stagger>
+        <div class="bg-white rounded-lg border border-navy/10 p-5 shadow-sm">
+          <p class="font-heading text-xs uppercase tracking-wider text-navy/80 mb-2">2026 Closed Sales</p>
+          <p class="font-heading text-3xl text-navy">{combined.fullYear.sales}</p>
+          <p class="font-body text-sm text-navy/80 mt-2">Median sold price {formatPrice(combined.fullYear.medianSoldPrice)}</p>
+        </div>
+        <div class="bg-white rounded-lg border border-navy/10 p-5 shadow-sm">
+          <p class="font-heading text-xs uppercase tracking-wider text-navy/80 mb-2">Median Sold Price</p>
+          <p class="font-heading text-3xl text-navy">{formatPrice(combined.fullYear.medianSoldPrice)}</p>
+          <p class="font-body text-sm text-navy/80 mt-2">Q4 median sold price {formatPrice(combined.q4.medianSoldPrice)}</p>
+        </div>
+        <div class="bg-white rounded-lg border border-navy/10 p-5 shadow-sm">
+          <p class="font-heading text-xs uppercase tracking-wider text-navy/80 mb-2">Active Inventory</p>
+          <p class="font-heading text-3xl text-navy">{combined.active.listings}</p>
+          <p class="font-body text-sm text-navy/80 mt-2">Median active list price {formatPrice(combined.active.medianListPrice)}</p>
+        </div>
+        <div class="bg-white rounded-lg border border-navy/10 p-5 shadow-sm">
+          <p class="font-heading text-xs uppercase tracking-wider text-navy/80 mb-2">Months of Supply</p>
+          <p class="font-heading text-3xl text-navy">{formatMonths(combined.monthsOfSupply.twelveMonth)} / {formatMonths(combined.monthsOfSupply.q4)}</p>
+          <p class="font-body text-sm text-navy/80 mt-2">12-month pace / Q4 pace · Buyer's Market (6+ months)</p>
+        </div>
+      </div>
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4 text-sm font-body text-navy/80">
+        <p class="bg-cream border border-navy/5 rounded-lg p-4">
+          Full-year median days on market: <strong>{combined.fullYear.medianDom} days</strong>. Median sold-to-list: <strong>{formatPct(combined.fullYear.soldToList)}</strong>. Median sold-to-original-list: <strong>{formatPct(combined.fullYear.soldToOriginalList)}</strong>. Price cuts before closing: <strong>{formatPct(combined.fullYear.priceCuts)}</strong>.
+        </p>
+        <p class="bg-cream border border-navy/5 rounded-lg p-4">
+          Q4 2026: <strong>{combined.q4.sales} sales</strong>, median DOM <strong>{combined.q4.medianDom} days</strong>, sold-to-original-list <strong>{formatPct(combined.q4.soldToOriginalList)}</strong>, price cuts <strong>{formatPct(combined.q4.priceCuts)}</strong>.
+        </p>
+        <p class="bg-cream border border-navy/5 rounded-lg p-4">
+          Active as of {DATA_AS_OF}: <strong>{combined.active.underContract} under contract</strong>. Median active days on market: <strong>{combined.active.medianDom} days</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 md:py-16 px-4 sm:px-6 lg:px-8 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-2">
+        How the Market Shifted in September–October 2026
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-6"></div>
+      <p class="font-body text-navy/80 leading-relaxed max-w-3xl mb-8">
+        Spring and summer closed faster and closer to the original list price. From September on, homes took longer to sell, sellers gave up more of the original asking price, and price cuts became more common. December sold-to-original-list slid to {formatPct(seasonalShift.decemberSoldToOriginalList)}, and Q4 price cuts reached {formatPct(combined.q4.priceCuts)}.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-10">
+        <article class="rounded-lg border border-navy/10 bg-cream p-5 md:p-6">
+          <p class="font-heading text-xs uppercase tracking-wider text-navy/80 mb-1">{seasonalShift.springSummer.period}</p>
+          <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-4">{seasonalShift.springSummer.label}</h3>
+          <dl class="space-y-3 font-body text-navy/85">
+            <div class="flex justify-between gap-4 border-b border-navy/10 pb-2">
+              <dt>Closed sales</dt>
+              <dd class="font-semibold">{seasonalShift.springSummer.sales}</dd>
+            </div>
+            <div class="flex justify-between gap-4 border-b border-navy/10 pb-2">
+              <dt>Median days on market</dt>
+              <dd class="font-semibold">{seasonalShift.springSummer.medianDom} days</dd>
+            </div>
+            <div class="flex justify-between gap-4 border-b border-navy/10 pb-2">
+              <dt>Sold-to-original-list</dt>
+              <dd class="font-semibold">{formatPct(seasonalShift.springSummer.soldToOriginalList)}</dd>
+            </div>
+            <div class="flex justify-between gap-4">
+              <dt>Price cuts before closing</dt>
+              <dd class="font-semibold">{formatPct(seasonalShift.springSummer.priceCuts)}</dd>
+            </div>
+          </dl>
+        </article>
+        <article class="rounded-lg border border-gold/40 bg-gold/10 p-5 md:p-6">
+          <p class="font-heading text-xs uppercase tracking-wider text-navy/80 mb-1">{seasonalShift.fallWinter.period}</p>
+          <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-4">{seasonalShift.fallWinter.label}</h3>
+          <dl class="space-y-3 font-body text-navy/85">
+            <div class="flex justify-between gap-4 border-b border-navy/10 pb-2">
+              <dt>Closed sales</dt>
+              <dd class="font-semibold">{seasonalShift.fallWinter.sales}</dd>
+            </div>
+            <div class="flex justify-between gap-4 border-b border-navy/10 pb-2">
+              <dt>Median days on market</dt>
+              <dd class="font-semibold">{seasonalShift.springSummer.medianDom} → {seasonalShift.fallWinter.medianDom} days</dd>
+            </div>
+            <div class="flex justify-between gap-4 border-b border-navy/10 pb-2">
+              <dt>Sold-to-original-list</dt>
+              <dd class="font-semibold">{formatPct(seasonalShift.springSummer.soldToOriginalList)} → {formatPct(seasonalShift.fallWinter.soldToOriginalList)}</dd>
+            </div>
+            <div class="flex justify-between gap-4">
+              <dt>Price cuts before closing</dt>
+              <dd class="font-semibold">{formatPct(seasonalShift.springSummer.priceCuts)} → {formatPct(seasonalShift.fallWinter.priceCuts)}</dd>
+            </div>
+          </dl>
+          <p class="font-body text-sm text-navy/80 mt-4">
+            December sold-to-original-list: {formatPct(seasonalShift.decemberSoldToOriginalList)}. Q4 price cuts: {formatPct(combined.q4.priceCuts)}.
+          </p>
+        </article>
+      </div>
+
+      <figure class="bg-cream border border-navy/10 rounded-lg p-4 sm:p-5 overflow-hidden w-full">
+        <figcaption class="font-heading text-sm uppercase tracking-wide text-navy mb-3">
+          2026 monthly trend: median days on market and sold-to-original-list
+        </figcaption>
+        <p class="font-body text-sm text-navy/80 mb-4">
+          The gold band marks the Sept–Oct Shift. Exact monthly figures are in the table below.
+        </p>
+
+        <div class="mb-6">
+          <div class="flex items-baseline justify-between gap-3 mb-1">
+            <p class="font-heading text-sm uppercase tracking-wide text-navy">Median days on market</p>
+            <p class="font-body text-xs text-navy/80">40–100 days</p>
+          </div>
+          <div class="grid grid-cols-[2.25rem_1fr] gap-x-2 items-stretch">
+            <div class="flex flex-col justify-between text-xs sm:text-sm font-body text-navy/80 py-4 text-right" aria-hidden="true">
+              <span>100</span>
+              <span>70</span>
+              <span>40</span>
+            </div>
+            <div>
+              <div class="relative">
+              <svg
+                viewBox={`0 0 ${chart.width} ${chart.height}`}
+                class="w-full h-auto max-w-full"
+                role="img"
+                aria-labelledby="dom-chart-title"
+              >
+                <title id="dom-chart-title">2026 monthly median days on market, with the September–October shift marked</title>
+                <rect x={shiftX} y="12" width={shiftWidth} height="220" fill="#D4A629" opacity="0.18"></rect>
+                <line x1={chart.left} y1={yDom(100)} x2={chart.left + chart.plotWidth} y2={yDom(100)} stroke="#1B2E5A" stroke-opacity="0.12"></line>
+                <line x1={chart.left} y1={yDom(70)} x2={chart.left + chart.plotWidth} y2={yDom(70)} stroke="#1B2E5A" stroke-opacity="0.12"></line>
+                <line x1={chart.left} y1={yDom(40)} x2={chart.left + chart.plotWidth} y2={yDom(40)} stroke="#1B2E5A" stroke-opacity="0.18"></line>
+                <polyline points={domPoints} fill="none" stroke="#1B2E5A" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"></polyline>
+                {monthlyTrend.map((row, i) => (
+                    <circle cx={xAt(i)} cy={yDom(row.medianDom)} r="3.2" fill="#1B2E5A">
+                      <title>{row.month}: {row.medianDom} days</title>
+                    </circle>
+                ))}
+              </svg>
+              {monthlyTrend.map((row, i) => labeledMonths.has(row.month) && (
+                <span
+                  class="absolute text-[11px] sm:text-sm font-semibold text-navy pointer-events-none"
+                  style={`left: ${pointLeft(i)}; top: ${pointTop(yDom(row.medianDom))}; transform: translate(${row.month === "Dec" ? "-115%" : "-50%"}, -155%);`}
+                >
+                  {row.medianDom}
+                </span>
+              ))}
+              </div>
+              <div class="flex justify-between mt-1 px-[1.5%] text-[11px] sm:text-sm font-body text-center">
+                {monthlyTrend.map((row) => (
+                  <span class:list={["w-0 overflow-visible", row.month === "Sep" || row.month === "Oct" ? "font-semibold text-navy" : "text-navy/80"]}>
+                    {row.month}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex items-baseline justify-between gap-3 mb-1">
+            <p class="font-heading text-sm uppercase tracking-wide text-navy">Sold-to-original-list</p>
+            <p class="font-body text-xs text-navy/80">91%–99%</p>
+          </div>
+          <div class="grid grid-cols-[2.25rem_1fr] gap-x-2 items-stretch">
+            <div class="flex flex-col justify-between text-xs sm:text-sm font-body text-navy/80 py-4 text-right" aria-hidden="true">
+              <span>99%</span>
+              <span>95%</span>
+              <span>91%</span>
+            </div>
+            <div>
+              <div class="relative">
+              <svg
+                viewBox={`0 0 ${chart.width} ${chart.height}`}
+                class="w-full h-auto max-w-full"
+                role="img"
+                aria-labelledby="sold-chart-title"
+              >
+                <title id="sold-chart-title">2026 monthly sold-to-original-list price percent, with the September–October shift marked</title>
+                <rect x={shiftX} y="12" width={shiftWidth} height="220" fill="#D4A629" opacity="0.18"></rect>
+                <line x1={chart.left} y1={ySold(99)} x2={chart.left + chart.plotWidth} y2={ySold(99)} stroke="#1B2E5A" stroke-opacity="0.12"></line>
+                <line x1={chart.left} y1={ySold(95)} x2={chart.left + chart.plotWidth} y2={ySold(95)} stroke="#1B2E5A" stroke-opacity="0.12"></line>
+                <line x1={chart.left} y1={ySold(91)} x2={chart.left + chart.plotWidth} y2={ySold(91)} stroke="#1B2E5A" stroke-opacity="0.18"></line>
+                <polyline points={soldPoints} fill="none" stroke="#C62828" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"></polyline>
+                {monthlyTrend.map((row, i) => (
+                    <circle cx={xAt(i)} cy={ySold(row.soldToOriginalList)} r="3.2" fill="#C62828">
+                      <title>{row.month}: {formatPct(row.soldToOriginalList)}</title>
+                    </circle>
+                ))}
+              </svg>
+              {monthlyTrend.map((row, i) => labeledMonths.has(row.month) && (
+                <span
+                  class="absolute text-[11px] sm:text-sm font-semibold text-navy pointer-events-none"
+                  style={`left: ${pointLeft(i)}; top: ${pointTop(ySold(row.soldToOriginalList))}; transform: translate(${row.month === "Dec" ? "-115%" : "-50%"}, ${row.month === "Dec" ? "35%" : "-155%"});`}
+                >
+                  {formatPct(row.soldToOriginalList)}
+                </span>
+              ))}
+              </div>
+              <div class="flex justify-between mt-1 px-[1.5%] text-[11px] sm:text-sm font-body text-center">
+                {monthlyTrend.map((row) => (
+                  <span class:list={["w-0 overflow-visible", row.month === "Sep" || row.month === "Oct" ? "font-semibold text-navy" : "text-navy/80"]}>
+                    {row.month}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-4 mt-3 text-sm font-body text-navy/80">
+          <span class="inline-flex items-center gap-2"><span class="w-3 h-0.5 bg-navy inline-block"></span> Median days on market</span>
+          <span class="inline-flex items-center gap-2"><span class="w-3 h-0.5 bg-red inline-block"></span> Sold-to-original-list %</span>
+          <span class="inline-flex items-center gap-2"><span class="w-3 h-3 bg-gold/40 inline-block"></span> Sept–Oct Shift</span>
+        </div>
+      </figure>
+
+      <details class="mt-6 bg-white border border-navy/10 rounded-lg w-full">
+        <summary class="cursor-pointer px-4 py-3 font-heading uppercase tracking-wide text-navy text-sm">
+          Monthly 2026 figures (January–December 29)
+        </summary>
+        <p class="md:hidden mt-3 px-4 pb-2 font-body text-xs text-navy/80">Swipe sideways to see every column.</p>
+        <div class="overflow-x-auto px-2 pb-4">
+          <table class="min-w-[640px] w-full text-sm font-body text-navy">
+            <caption class="sr-only">Monthly 2026 single-family closed sales for Sanpete, Juab, Sevier, and Millard Counties combined</caption>
+            <thead>
+              <tr class="text-left border-b border-navy/15">
+                <th class="px-3 py-2 font-heading uppercase tracking-wide text-xs">Month</th>
+                <th class="px-3 py-2 font-heading uppercase tracking-wide text-xs">Sales</th>
+                <th class="px-3 py-2 font-heading uppercase tracking-wide text-xs">Median sold price</th>
+                <th class="px-3 py-2 font-heading uppercase tracking-wide text-xs">Median DOM</th>
+                <th class="px-3 py-2 font-heading uppercase tracking-wide text-xs">Sold/orig. list</th>
+                <th class="px-3 py-2 font-heading uppercase tracking-wide text-xs">Price cuts</th>
+              </tr>
+            </thead>
+            <tbody>
+              {monthlyTrend.map((row) => (
+                <tr class:list={["border-b border-navy/10", row.month === "Sep" || row.month === "Oct" ? "bg-gold/10" : ""]}>
+                  <td class="px-3 py-2 font-semibold">{row.month}{row.month === "Dec" ? " (thru 29)" : ""}</td>
+                  <td class="px-3 py-2">{row.sales}</td>
+                  <td class="px-3 py-2">{formatPrice(row.medianSoldPrice)}</td>
+                  <td class="px-3 py-2">{row.medianDom}</td>
+                  <td class="px-3 py-2">{formatPct(row.soldToOriginalList)}</td>
+                  <td class="px-3 py-2">{formatPct(row.priceCuts)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="py-12 md:py-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-2">
+        County-by-County Breakdown
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-6"></div>
+      <p class="font-body text-navy/80 leading-relaxed max-w-3xl mb-6">
+        County totals below are single-family closed sales, including HUD-code manufactured homes on land. Site-built and modular homes — both built to site-built code — are listed separately from HUD-code manufactured homes, which are priced on their own.
+      </p>
+
+      <p class="md:hidden font-body text-xs text-navy/80 mb-2">Swipe sideways to see every column.</p>
+      <div class="overflow-x-auto bg-white border border-navy/10 rounded-lg mb-10">
+        <table class="min-w-[720px] w-full text-sm font-body text-navy">
+          <caption class="sr-only">2026 county comparison for Sanpete, Juab, Sevier, and Millard single-family homes</caption>
+          <thead>
+            <tr class="text-left border-b border-navy/15 bg-cream">
+              <th class="px-3 py-3 font-heading uppercase tracking-wide text-xs">County</th>
+              <th class="px-3 py-3 font-heading uppercase tracking-wide text-xs">2026 sales</th>
+              <th class="px-3 py-3 font-heading uppercase tracking-wide text-xs">Median sold</th>
+              <th class="px-3 py-3 font-heading uppercase tracking-wide text-xs">Median DOM</th>
+              <th class="px-3 py-3 font-heading uppercase tracking-wide text-xs">Active</th>
+              <th class="px-3 py-3 font-heading uppercase tracking-wide text-xs">Median active list</th>
+              <th class="px-3 py-3 font-heading uppercase tracking-wide text-xs">Months supply</th>
+            </tr>
+          </thead>
+          <tbody>
+            {counties.map((county) => (
+              <tr class="border-b border-navy/10">
+                <td class="px-3 py-3 font-semibold">
+                  <a href={county.href} class="text-navy hover:text-gold">{county.name}</a>
+                </td>
+                <td class="px-3 py-3">{county.sales}</td>
+                <td class="px-3 py-3">{formatPrice(county.medianSoldPrice)}</td>
+                <td class="px-3 py-3">{county.medianDom} days</td>
+                <td class="px-3 py-3">{county.active}</td>
+                <td class="px-3 py-3">{formatPrice(county.medianActiveListPrice)}</td>
+                <td class="px-3 py-3">{formatMonths(county.monthsSupply12)} / {formatMonths(county.monthsSupplyQ4)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="space-y-8">
+        {counties.map((county) => (
+          <article id={county.slug} class="bg-white border border-navy/10 rounded-lg p-5 md:p-7 shadow-sm">
+            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-4">
+              <h3 class="font-heading text-2xl text-navy uppercase tracking-wide">{county.name}</h3>
+              <p class="font-body text-sm text-navy font-semibold">{county.marketLabel}</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-5">
+              <div class="bg-cream rounded-md p-3">
+                <p class="text-xs uppercase tracking-wide text-navy/80 font-heading">2026 closed sales</p>
+                <p class="font-semibold text-navy">{county.sales}</p>
+                <p class="text-sm text-navy/80">Median sold {formatPrice(county.medianSoldPrice)}</p>
+              </div>
+              <div class="bg-cream rounded-md p-3">
+                <p class="text-xs uppercase tracking-wide text-navy/80 font-heading">Site-built & modular</p>
+                <p class="font-semibold text-navy">{formatPrice(county.siteBuiltModularMedian)}</p>
+                <p class="text-sm text-navy/80">{county.siteBuiltModularSales} sales, excl. HUD-code manufactured</p>
+              </div>
+              <div class="bg-cream rounded-md p-3">
+                <p class="text-xs uppercase tracking-wide text-navy/80 font-heading">Active inventory</p>
+                <p class="font-semibold text-navy">{county.active} active · {county.underContract} under contract</p>
+                <p class="text-sm text-navy/80">Median list {formatPrice(county.medianActiveListPrice)} · {county.medianActiveDom} DOM</p>
+              </div>
+              <div class="bg-cream rounded-md p-3">
+                <p class="text-xs uppercase tracking-wide text-navy/80 font-heading">Months of supply</p>
+                <p class="font-semibold text-navy">{formatMonths(county.monthsSupply12)} / {formatMonths(county.monthsSupplyQ4)}</p>
+                <p class="text-sm text-navy/80">12-month pace / Q4 pace</p>
+              </div>
+            </div>
+            <p class="font-body text-navy/85 leading-relaxed mb-4">{county.takeaway}</p>
+            <a href={county.href} class="inline-flex items-center gap-1 text-navy font-semibold text-sm underline decoration-gold underline-offset-2 hover:text-gold hover:gap-2 transition-all">
+              {county.name} area guide
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 md:py-16 px-4 sm:px-6 lg:px-8 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-2">
+        What This Means for Central Utah Sellers & Buyers
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-8"></div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <article class="bg-cream border border-navy/10 rounded-lg p-6">
+          <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-4">For Sellers</h3>
+          <div class="space-y-4 font-body text-navy/85 leading-relaxed">
+            <p>
+              Pricing to recent closed sales matters more than it did in spring. Homes across the four counties sold at a median of {formatPrice(combined.fullYear.medianSoldPrice)}, while current listings are asking a median of {formatPrice(combined.active.medianListPrice)}. Competing with unsold asking prices usually takes longer than pricing to what buyers actually paid.
+            </p>
+            <p>
+              Over half of Q4 sales required a price reduction first: {formatPct(combined.q4.priceCuts)} of Q4 closings took a price cut before selling. Q4 median sold-to-original-list was {formatPct(combined.q4.soldToOriginalList)}, and December slid to {formatPct(seasonalShift.decemberSoldToOriginalList)}.
+            </p>
+            <p>Mike Price has spent over two decades working in Central Utah real estate.</p>
+            <p>
+              If you are thinking about selling, I can walk through where your home is likely to sell in this market.
+            </p>
+          </div>
+          <a
+            href="/contact/#seller"
+            class="inline-block mt-6 px-6 py-3 bg-gold text-navy font-heading uppercase tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md"
+          >
+            Talk About Pricing Your Home
+          </a>
+          <p class="font-body text-sm text-navy/80 mt-4">
+            This is a real estate agent's market analysis of likely sale price. It is not an appraisal.
+          </p>
+          <p class="font-body text-sm text-navy/80 mt-2">
+            Mike Price, REALTOR® · Heritage Realty Group, LLC · Licensed in Utah
+          </p>
+        </article>
+
+        <article class="bg-cream border border-navy/10 rounded-lg p-6">
+          <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-4">For Buyers</h3>
+          <div class="space-y-4 font-body text-navy/85 leading-relaxed">
+            <p>
+              There are {combined.active.listings} active single-family listings across the four counties, with a median {combined.active.medianDom} days on market. That is more selection than a tight spring market, and more time to compare homes before you write.
+            </p>
+            <p>
+              The gap between asking and sold prices is wider than the spring numbers suggested. Median active list price is {formatPrice(combined.active.medianListPrice)}; the 2026 median sold price is {formatPrice(combined.fullYear.medianSoldPrice)}. That leaves more room to negotiate on price, repairs, or seller concessions, especially on listings that have already sat.
+            </p>
+            <p>
+              Sevier is still the tightest of the four counties. Sanpete has the most inventory and the widest asking-to-sold gap. Juab and Millard both moved into buyer's-market supply in Q4.
+            </p>
+          </div>
+          <a
+            href="/contact/#buyer"
+            class="inline-block mt-6 px-6 py-3 bg-navy text-white font-heading uppercase tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md"
+          >
+            Start a Buyer Plan
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 md:py-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-2">
+        Methodology & Data Notes
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-6"></div>
+      <div class="space-y-4 font-body text-navy/80 leading-relaxed">
+        <p>
+          Source: {DATA_SOURCE}. Coverage is Single Family Residential listings from January 1 through December 29, 2026, for Sanpete, Juab, Sevier, and Millard Counties.
+        </p>
+        <p>
+          HUD-code manufactured homes on land are included in the county single-family totals. They are noted separately from site-built homes and modular homes. Modular homes are built to site-built code. HUD-code manufactured homes are built to HUD code and priced separately. Mobile homes without land, condos, townhomes, and recreational properties are excluded.
+        </p>
+        <p>
+          December 2026 reflects closings recorded through December 29, 2026. Months of supply use current active inventory divided by the 12-month sales pace or the Q4 sales pace. Six or more months of supply is treated here as buyer's-market territory.
+        </p>
+        <p>
+          Mailing address: P.O. Box 431, Spring City, UT 84662. Heritage Realty Group, LLC. Licensed in Utah.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <FAQAccordion items={faqs} heading="Market Report Questions" />
+</BaseLayout>

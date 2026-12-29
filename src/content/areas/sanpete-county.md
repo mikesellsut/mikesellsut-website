@@ -3,7 +3,7 @@ area_name: "Sanpete County"
 county: "Sanpete"
 description: "Sanpete County is Central Utah's most active market for buyers who want small-town character, historic homes, and land — at prices well below the Wasatch Front. Home to Ephraim, Manti, Mt. Pleasant, Spring City, Fairview, Moroni, and Gunnison."
 photo: "/images/areas/sanpete-palisade-reservoir.jpg"
-market_highlights: "Tightest inventory of the four counties, especially under $350K. Strong demand from Salt Lake and Utah County buyers relocating for affordability and lifestyle."
+market_highlights: "Sanpete County is a rural Central Utah market with historic towns, acreage, and a mix of in-town homes and land. For current inventory, months of supply, and sold prices, see the Central Utah market report."
 towns:
   - Fairview
   - Mt. Pleasant
@@ -14,7 +14,7 @@ towns:
   - Gunnison
 ---
 
-If you're asking whether Sanpete County, Utah is a good place to buy a home, land, or a cabin: yes — it's the most active real estate market of the four counties I serve, with the tightest inventory and the strongest demand from Wasatch Front buyers looking to relocate. That demand also means well-priced homes move fast, so being financially ready before you start touring matters more here than anywhere else in Central Utah.
+If you're asking whether Sanpete County, Utah is a good place to buy a home, land, or a cabin: yes. Sanpete is a rural valley market with small towns, historic homes, and land, at prices well below the Wasatch Front. Inventory and pricing change through the year, so use the [Central Utah market report](/market-reports/) for current closed sales, active listings, and months of supply, and get financially ready before you start touring.
 
 ## Who Buys in Sanpete County
 

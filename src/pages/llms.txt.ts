@@ -13,6 +13,7 @@ const IDENTITY =
 const CORE_PATHS = [
   "/",
   "/selling/",
+  "/market-reports/",
   "/buying-rural/",
   "/land/",
   "/cabins/",
@@ -59,7 +60,7 @@ const EXCLUDED_PATHS = new Set([
 type PageMeta = { title: string; description: string };
 
 const pageSources = import.meta.glob<string>(
-  ["./*.astro", "./tools/*.astro", "./areas/*.astro", "./blog/index.astro"],
+  ["./*.astro", "./tools/*.astro", "./areas/*.astro", "./blog/index.astro", "./market-reports/*.astro"],
   { query: "?raw", import: "default", eager: true },
 );
 
