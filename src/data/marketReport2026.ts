@@ -96,7 +96,7 @@ export const counties = [
       priceCutsTo: 52.9,
     },
     takeaway:
-      "Sanpete has the widest gap between asking and sold prices of the four counties: the median active list price is $512,500 against a 2026 median sold price of $413,500. Months of supply sit at 8.0 on the 12-month pace and 10.2 on the Q4 pace. From March–August to September–December, median days on market rose from 60 to 84 (93 in Q4), sold-to-original-list slipped from 96.8% to 94.0%, and price cuts before closing rose from 39.3% to 52.9%.",
+      "Sanpete has the most listings and the widest gap between asking prices and what homes actually sold for. Fall brought longer market times and more price cuts, so sellers do better pricing to recent closed sales than to competing list prices. Buyers have more room to compare homes and negotiate.",
   },
   {
     name: "Juab County",
@@ -124,7 +124,7 @@ export const counties = [
       priceCutsTo: null,
     },
     takeaway:
-      "Juab posted the highest 2026 median sold price of the four counties at $475,000 across 113 sales. Months of supply are 5.0 at the 12-month pace and 7.8 at the Q4 pace, so Juab shifted to a buyer's market in Q4. Median days on market moved from 51 in March–August to 66 in September–December, and to 94 in Q4. Sold-to-original-list eased from 97.5% to 96.6%.",
+      "Juab still has the highest sold prices of the four counties, but Q4 supply moved into buyer's-market territory and homes took longer to sell than they did in spring. Well-priced homes can still move. Listings that start high are more likely to sit.",
   },
   {
     name: "Sevier County",
@@ -152,7 +152,7 @@ export const counties = [
       priceCutsTo: 42.9,
     },
     takeaway:
-      "Sevier is the fastest-moving of the four counties, with a 43-day median days on market and 4.5 months of supply at the 12-month pace (5.9 at the Q4 pace). That is the tightest supply of the four and still balanced on the 12-month measure. From March–August to September–December, median days on market moved from 38 to 43, sold-to-original-list from 97.3% to 96.4%, and price cuts before closing from 33.1% to 42.9%.",
+      "Sevier remains the fastest-moving and tightest of the four counties. The fall slowdown was milder here than in Sanpete or Millard, though more sales still needed a price cut before closing. Accurate day-one pricing still matters, even in the county with the least slack.",
   },
   {
     name: "Millard County",
@@ -180,7 +180,7 @@ export const counties = [
       priceCutsTo: 50.0,
     },
     takeaway:
-      "Millard had the lowest 2026 median sold price of the four counties at $310,000 across 81 sales. Months of supply are 5.3 at the 12-month pace and 6.8 at the Q4 pace, so Millard shifted to a buyer's market in Q4. Median days on market jumped from 55 in March–August to 100 in September–December, sold-to-original-list fell from 95.8% to 92.8%, and price cuts before closing rose from 44.4% to 50.0%.",
+      "Millard remains the most affordable of the four counties. Fall brought a sharp jump in time on market and a bigger drop from the original list price, so buyers have more time and sellers need to price close to recent sales.",
   },
 ] as const;
 
