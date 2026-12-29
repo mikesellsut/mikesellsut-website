@@ -8,23 +8,23 @@ excerpt: "Why pricing a home correctly in a small rural market like Sanpete, Sev
 published: true
 ---
 
-Pricing a home correctly in a small rural market works differently than it does in a large metro area, and treating the two the same is one of the most common mistakes I see sellers make. I've spent over 20 years working in Central Utah real estate — as both a certified appraiser and a REALTOR® — and I can tell you that the way most people think about home prices does not match how prices are actually set in our market.
+Pricing a home correctly in a small rural market works differently than it does in a large metro area, and treating the two the same is one of the most common mistakes I see sellers make. Mike Price has spent over two decades working in Central Utah real estate. I work as a REALTOR® and as a certified appraiser, and I can tell you that the way most people think about home prices does not match how prices are actually set in our market.
 
 Here's how it actually works.
 
 ## Why Rural Pricing Is Harder Than Urban Pricing
 
-In a dense suburban market, there might be dozens of similar recent sales within a half-mile radius to compare against. An appraiser or agent can pull up ten recent sales of similar-sized homes on similar lots in the same neighborhood, adjust for minor differences, and arrive at a well-supported number. The data does most of the work.
+In a dense suburban market, there might be dozens of similar recent sales within a half-mile radius to compare against. An appraiser or agent can pull up ten recent sales of similar-sized homes on similar properties in the same neighborhood, adjust for minor differences, and arrive at a well-supported number. The data does most of the work.
 
-In Sanpete, Sevier, Millard, or Juab County, the nearest truly comparable sale might be several miles away, months old, or on a meaningfully different lot size or condition. There might only be three or four comparable sales in the last year for a particular property type in a particular town. That means pricing takes real local knowledge — understanding the specific community, the specific property features, and the specific buyer pool — not just a plug-and-play online estimate.
+In Sanpete, Sevier, Millard, or Juab County, the nearest truly comparable sale might be several miles away, months old, or on a meaningfully different property size or condition. There might only be three or four comparable sales in the last year for a particular property type in a particular town. That means pricing takes real local knowledge — understanding the specific community, the specific property features, and the specific buyer pool — not just a plug-and-play online estimate.
 
-This is one of the reasons I walk every property I work with before I recommend a price. The photos and the listing data do not tell the full story. I need to see the condition of the home, the outbuildings, the lot, the access, and the neighborhood context to give you an honest number.
+This is one of the reasons I walk every property I work with before I recommend a price. The photos and the listing data do not tell the full story. I need to see the condition of the home, the outbuildings, the property, the access, and the neighborhood context to give you an honest number.
 
 ## What Actually Goes Into an Accurate Price
 
 When I evaluate a property for [selling in Central Utah](/selling), I'm looking at several layers of information:
 
-- **Recent comparable sales**, adjusted carefully for differences in lot size, condition, updates, and exact location — a home a mile outside a town center can price differently than one downtown, even with similar square footage
+- **Recent comparable sales**, adjusted carefully for differences in property size, condition, updates, and exact location — a home a mile outside a town center can price differently than one downtown, even with similar square footage
 - **Local market pace** — how quickly homes are actually selling in that specific town right now, not the county average, not the statewide number
 - **Unique rural factors** — well and septic condition, outbuildings, acreage, and road access all affect price in ways that don't show up on typical automated home-price estimates
 - **Current buyer demand patterns** — which towns are seeing the most relocation interest right now shifts pricing dynamics faster than people expect
@@ -57,6 +57,8 @@ Starting high and dropping later almost always results in a lower final sale pri
 
 On the other hand, I am not going to underprice your property to make my job easier. A fast sale is not the same as a good sale. My goal is to find the price that attracts serious buyers while still getting you the best possible outcome for your specific property. That requires honest analysis, not optimism.
 
+If you want the step-by-step pricing process I use after the comps are pulled, read [how to price a rural property correctly](/blog/how-to-price-a-rural-property-correctly/).
+
 If you are thinking about [selling your property in Central Utah](/selling), I would be happy to walk it and give you a straightforward assessment of where it should be priced — based on what is actually happening in your market right now, not what an algorithm guesses from 200 miles away.
 
 ## What This Means If You're Buying
@@ -82,4 +84,8 @@ It typically sits on the market longer, which can make buyers assume something i
 ### Should I get an appraisal before listing my home?
 A formal pre-listing appraisal is one option, but working with an agent who has appraisal-level pricing expertise can give you the same insight as part of the listing process. I provide a detailed market analysis on every property I list, drawing on the same methodology I use in formal appraisals.
 
-Thinking about listing? I'd be glad to walk your specific property and give you a straightforward read on where it should be priced based on what's actually happening in your town right now. [Get in touch](/contact) — no obligation.
+<!-- faq-end -->
+
+For the step-by-step pricing process, see [how to price a rural property correctly](/blog/how-to-price-a-rural-property-correctly/).
+
+Thinking about listing? I'd be glad to walk your specific property and give you a straightforward read on where it should be priced based on what's actually happening in your town right now. [Get in touch](/contact/) — no obligation.

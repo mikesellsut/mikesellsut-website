@@ -48,8 +48,8 @@ Many cabin properties run on a private well, a shared community water system, a 
 
 - **Culinary water.** Confirm whether the cabin has a year-round potable source or a seasonal system that is shut off in winter. Hauled water can work for a recreational cabin and still fail a lender's year-round occupancy test.
 - **Water shares vs. a well permit.** Irrigation shares and a domestic well right are different assets. Read [water shares vs. well permits in Central Utah](/blog/water-shares-vs-well-permits-central-utah/) before you treat "has water" as a settled fact.
-- **Septic.** Ask when the system was last inspected. Septic systems at elevation can have freeze, soil, and setback challenges that valley systems do not. An inspection is essential. On a vacant cabin lot, confirm a system can be permitted at all.
-- **What to use on raw ground.** If you are looking at a recreation lot rather than an existing cabin, start with [land and acreage](/land/) and the [rural land checklist](/tools/land-checklist/).
+- **Septic.** Ask when the system was last inspected. Septic systems at elevation can have freeze, soil, and setback challenges that valley systems do not. An inspection is essential. On a vacant cabin property, confirm a system can be permitted at all.
+- **What to use on raw ground.** If you are looking at a recreation property rather than an existing cabin, start with [land and acreage](/land/) and the [rural land checklist](/tools/land-checklist/).
 
 ## Power and Off-Grid Utilities
 
@@ -78,7 +78,7 @@ See also my comparison of [conventional, FHA, and USDA loans](/blog/conventional
 If short-term rental income is part of your plan, verify the rules before you buy. Do not count on Airbnb or VRBO income from a listing remark.
 
 - **County zoning and licensing.** Sanpete, Sevier, and Juab counties each set their own rules. Some areas allow short-term rentals with a business license. Others restrict or prohibit them. Confirm the current zoning and any license requirement with the county, not with the last listing.
-- **HOA and CC&Rs.** A cabin association can prohibit nightly rentals even when the county would allow them. Read the recorded CC&Rs.
+- **HOA and CC&Rs.** A cabin association can prohibit nightly rentals even when the county would allow them. Read the recorded CC&Rs. A gated entrance does not always mean an HOA — see [gated mountain property: HOA or landowners association](/blog/gated-mountain-property-hoa-or-landowners-association-central-utah/).
 - **Occupancy and use.** A property advertised informally as a "cabin" may be zoned agricultural, recreational, or residential, each with different rules about permanent occupancy, additional structures, and future resale.
 - **Lender classification.** If the main plan is rental income, tell your lender. That can change whether the loan is treated as a second home or an investment property.
 
@@ -150,6 +150,9 @@ Before you buy a mountain cabin in Central Utah, check winter road access and wh
 
 ### Do Skyline Drive and Fish Lake cabin roads stay open year-round?
 Most high-elevation Skyline Drive and Fish Lake cabin roads do not. They often close in late fall and may not reopen until late May or June. Some lower canyon-mouth and highway-corridor roads stay reachable if the county maintains and plows them. Confirm winter access, plowing, and whether the road becomes snowmobile-only before you buy.
+
+### Do mountain cabin roads stay open year-round in Central Utah?
+It depends on the property. Some roads stay open if they are maintained and plowed, and others close for the winter or become snowmobile-only after a gate is locked. Ask how you would reach the property in January, then check the same question on the [Central Utah cabins](/cabins/) page before you write an offer.
 
 ### Can I get a USDA or FHA loan for a cabin in Utah?
 No. USDA and FHA loans are restricted to primary residences and do not apply to second homes, cabins, or vacation properties. Conventional financing is the standard route when the cabin meets lender standards. Seasonal-access, hauled-water, or off-grid cabins may require cash, a portfolio lender, or seller financing.
