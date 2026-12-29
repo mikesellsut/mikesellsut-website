@@ -71,11 +71,11 @@ Even within conventional financing, some cabin properties create problems that s
 - **Failed or undocumented septic** — an appraiser who cannot verify the septic system's condition will flag it
 
 ### Construction Issues
-- **Unpermitted additions** or structures built without county approval — common in mountain areas where enforcement has historically been loose. The appraiser may not be able to include unpermitted square footage in the valuation, which can sink the appraisal.
+- **Unpermitted additions** or structures built without county approval — common in mountain areas where enforcement has historically been loose. The appraiser may not be able to include unpermitted square footage in the price opinion, which can sink the appraisal.
 - **Non-conforming construction** — A-frames, log cabins, or owner-built structures that do not meet standard building codes may make some lenders uncomfortable, especially if comparable sales are hard to find.
 
 ### Appraisal Challenges
-Mountain cabin appraisals are among the most difficult in real estate. Comparable sales may be sparse, spread across different mountain areas, and vary wildly in access, condition, and amenities. Two cabins a mile apart might have completely different access situations, water sources, and values.
+Mountain cabin appraisals are among the most difficult in real estate. Comparable sales may be sparse, spread across different mountain areas, and vary wildly in access, condition, and amenities. Two cabins a mile apart might have completely different access situations, water sources, and prices.
 
 As someone with an [appraisal background](/selling), I understand this process from the inside. I can help you evaluate whether a listed price is supportable before you commit, and I can anticipate potential appraisal issues that might affect financing. This is particularly valuable for [out-of-state buyers](/blog/buying-mountain-cabin-central-utah-out-of-state-guide) who do not have local market knowledge to draw on.
 
@@ -153,4 +153,17 @@ Conventional financing for a cabin typically takes 30 to 45 days, similar to a p
 ### Should I get pre-approved before looking at cabins?
 Yes. Pre-approval tells you your budget, confirms which loan products you qualify for, and shows sellers you are a serious buyer. For cabin purchases specifically, I recommend working with a lender who has experience with mountain and recreational property — not every lender is comfortable with these transactions. I can connect you with people who handle them regularly.
 
-Before you fall for a listing photo, [browse current listings](/listings) and let's talk about what a specific property's financing picture actually looks like — it can save you a wasted inspection and appraisal fee. [Get in touch](/contact) and I'll give you a straight answer.
+### Is owner financing available on this property?
+Usually the honest answer is 'maybe.' It depends on the owner and on what the buyer offers. The two questions that matter most are how much the buyer can put down and how long the owner would be willing to carry it. If the owner still has a mortgage, the lender may limit seller financing, so the terms should be checked with a title company, CPA, or attorney.
+
+<!-- faq-end -->
+
+Before you fall for a listing photo, [browse current listings](/listings/) and let's talk about what a specific property's financing picture actually looks like — it can save you a wasted inspection and appraisal fee. [Get in touch](/contact/) and I'll give you a straight answer.
+
+<div class="not-prose my-10">
+  <p class="mt-3 text-sm text-navy/70 leading-relaxed m-0">Mike Price has spent over two decades working in Central Utah real estate.</p>
+  <p class="mt-2 text-sm text-navy/70 leading-relaxed m-0">This is a real estate agent's market analysis of likely sale price. It is not an appraisal.</p>
+  <p class="mt-2 font-semibold text-navy m-0">Mike Price · REALTOR®, Heritage Realty Group, LLC · 435-660-0401</p>
+  <p class="mt-2 text-sm text-navy/70 leading-relaxed m-0">Licensed in Utah</p>
+  <p class="mt-2 text-sm text-navy/70 leading-relaxed m-0">P.O. Box 431, Spring City, UT 84662</p>
+</div>

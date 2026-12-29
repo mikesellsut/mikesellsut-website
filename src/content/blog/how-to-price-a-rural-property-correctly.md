@@ -8,7 +8,7 @@ excerpt: "Pulling three comps and calling it a price works in a subdivision. In 
 published: true
 ---
 
-I've written before about [why rural pricing is harder than urban pricing](/blog/how-home-values-determined-small-rural-markets) — thin comp data, wide variance between properties, factors that don't show up in a listing photo. This post is the other half of that conversation: not *why* it's harder, but *how it's actually done*. If you're getting ready to list, this is the process, step by step.
+I've written before about [why rural pricing is harder than urban pricing](/blog/how-home-values-determined-small-rural-markets/) — thin comp data, wide variance between properties, factors that don't show up in a listing photo. This post is the other half of that conversation: not *why* it's harder, but *how it's actually done*. If you're getting ready to list, this is the process, step by step. For the companion piece on how prices are set in small rural markets, start with [how home prices are really set in small rural markets](/blog/how-home-values-determined-small-rural-markets/).
 
 ## Start With the Comps You Actually Have — Not the Ones You Wish You Had
 
@@ -59,3 +59,15 @@ Usually water rights, outbuildings, road access, or septic/well condition — fa
 
 ### Does it matter which nearby town I compare my property to?
 Yes. Towns ten miles apart in the same county can have meaningfully different buyer demand and price levels. Pulling comps from the wrong town, even a close one, can skew a price significantly.
+
+### I would like an independent appraisal of my property — I haven't decided to list it yet.
+That's a fair ask. An appraisal and a listing price answer two different questions. An appraisal is an independent opinion prepared under appraisal standards for a specific use. A listing price is a marketing decision made by the owner and their REALTOR®, based on recent sales, competition and condition. If you're not sure which one you need, just ask.
+
+<!-- faq-end -->
+
+<aside class="not-prose my-8 rounded-md border border-navy/10 bg-white px-5 py-5 shadow-sm" aria-label="Educational contact">
+  <p class="font-heading tracking-wider text-sm text-gold mb-2">Need an appraisal or a listing conversation?</p>
+  <p class="text-navy/90 leading-relaxed mb-4">If you have not decided to list, and you want to talk through whether you need an independent appraisal or a pricing conversation, reach out. Mike Price is a Certified Residential Appraiser with MK Appraisals. This is educational contact only.</p>
+  <a href="/contact/" class="inline-block px-6 py-3 bg-gold text-white font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">Contact Mike</a>
+  <p class="mt-4 text-sm text-navy/70 leading-relaxed m-0">For how prices are set in small rural markets, read <a href="/blog/how-home-values-determined-small-rural-markets/" class="text-gold font-semibold hover:underline">how home prices are really set in small rural markets</a>.</p>
+</aside>

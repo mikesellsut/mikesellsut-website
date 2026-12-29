@@ -159,6 +159,9 @@ Get written confirmation of which shares and water-right numbers convey, check i
 ### Does a domestic well permit let me irrigate pasture in Central Utah?
 No. A standard Utah domestic well allocation typically covers indoor household use, about a quarter-acre of lawn or garden, and a small stock-watering amount. Watering multiple acres of pasture or hay in Sanpete, Juab, or Sevier County requires irrigation company shares or a larger irrigation water right.
 
+### Does this property have water rights?
+Having water and having water rights are not the same thing. A mountain cabin can have water and still have zero water rights. Hauled water stored in a tank is common on mountain cabins, and a community well or fill station can mean access to water, not a water right you own. Water rights can sometimes be bought and a well drilled, but a well permit is not guaranteed, so check before you buy.
+
 <!-- faq-end -->
 
 <p class="not-prose text-sm text-navy/70 mt-10 mb-6">Last reviewed: December 2026</p>
