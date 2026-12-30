@@ -1,0 +1,56 @@
+---
+import {
+  displayCounty,
+  displayNotes,
+  formatVerifiedDate,
+  matchesCountyFilter,
+  sameUrl,
+  type LandDirectoryEntry,
+} from "../data/landDirectory";
+
+interface Props {
+  entry: LandDirectoryEntry;
+  headingLevel?: "h3" | "h4";
+}
+
+const { entry, headingLevel = "h4" } = Astro.props;
+const Heading = headingLevel;
+const linkClass = "text-navy font-semibold underline decoration-gold underline-offset-2 hover:text-gold";
+const notes = displayNotes(entry.notes);
+const county = displayCounty(entry.county);
+const website = entry.website;
+const source = entry.source_url;
+const oneOfficialLink = sameUrl(website, source);
+---
+
+<article
+  class="directory-card bg-white rounded-lg border border-navy/10 p-5 shadow-sm"
+  data-county={entry.county}
+  data-statewide={matchesCountyFilter(entry, "statewide") ? "true" : "false"}
+>
+  <Heading class="font-heading text-lg text-navy uppercase tracking-wide mb-2 break-words">{entry.name}</Heading>
+  <p class="font-body text-sm text-navy/70 mb-3">{entry.category} · {county}</p>
+  {entry.phone && (
+    <p class="font-body text-navy mb-2 break-words">Phone: {entry.phone}</p>
+  )}
+  <p class="font-body text-navy mb-2 flex flex-wrap gap-x-4 gap-y-1">
+    {oneOfficialLink ? (
+      <a href={website} class={linkClass} target="_blank" rel="noopener noreferrer">Official website</a>
+    ) : (
+      <>
+        {website && (
+          <a href={website} class={linkClass} target="_blank" rel="noopener noreferrer">Website</a>
+        )}
+        {source && (
+          <a href={source} class={linkClass} target="_blank" rel="noopener noreferrer">Source</a>
+        )}
+      </>
+    )}
+  </p>
+  {notes && (
+    <p class="font-body text-sm text-navy/80 leading-relaxed mb-3 break-words">{notes}</p>
+  )}
+  <p class="font-body text-xs text-navy/60">
+    Last verified: {formatVerifiedDate(entry.last_verified)}.
+  </p>
+</article>

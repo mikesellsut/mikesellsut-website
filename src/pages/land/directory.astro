@@ -1,0 +1,212 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+import LandDirectoryCard from "../../components/LandDirectoryCard.astro";
+import {
+  landDirectory,
+  sectionAGroups,
+  sectionBGroups,
+  sectionCEntries,
+  firstTelephone,
+} from "../../data/landDirectory";
+
+const pageTitle = "Central Utah Land Directory: County Offices, Water, Septic and Local Pros";
+const pageDescription =
+  "Verified county, health, water-rights, and starter professional contacts for buying land in Sanpete, Juab, Sevier, and Millard Counties.";
+
+const filters = [
+  { id: "all", label: "All" },
+  { id: "sanpete", label: "Sanpete" },
+  { id: "juab", label: "Juab" },
+  { id: "sevier", label: "Sevier" },
+  { id: "millard", label: "Millard" },
+  { id: "statewide", label: "Statewide" },
+];
+
+const itemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Central Utah Land Directory",
+  numberOfItems: landDirectory.length,
+  itemListElement: landDirectory.map((entry, index) => {
+    const item: Record<string, string | number> = {
+      "@type": "ListItem",
+      position: index + 1,
+      name: entry.name,
+    };
+    const url = entry.website || entry.source_url;
+    if (url) item.url = url;
+    const telephone = firstTelephone(entry.phone);
+    if (telephone) item.telephone = telephone;
+    return item;
+  }),
+};
+
+const linkClass = "text-navy font-semibold underline decoration-gold underline-offset-2 hover:text-gold break-words";
+---
+
+<BaseLayout title={pageTitle} description={pageDescription} omitAppraiserSchema={true}>
+  <script type="application/ld+json" set:html={JSON.stringify(itemListSchema)} />
+
+  <Breadcrumbs
+    items={[
+      { name: "Home", url: "/" },
+      { name: "Land", url: "/land/" },
+      { name: "Directory" },
+    ]}
+  />
+
+  <section class="bg-navy py-14 md:py-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto text-center">
+      <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl text-white uppercase tracking-wide mb-4">
+        4-County Land Directory
+      </h1>
+      <p class="font-body text-lg text-white/85 max-w-3xl mx-auto">
+        County, health, and state offices for Sanpete, Juab, Sevier, and Millard, plus a starter list of local pros.
+      </p>
+    </div>
+  </section>
+  <div class="h-1 bg-gold"></div>
+
+  <div class="py-10 px-4 sm:px-6 lg:px-8 overflow-x-hidden">
+    <div class="max-w-5xl mx-auto">
+      <p class="font-body text-sm text-navy/70 mb-4">
+        Directory entries last verified December 2026. Each listing also shows the date that office or business was last checked.
+        <a href="/contact/" class={linkClass}>Report a correction or request removal</a>
+      </p>
+      <p class="font-body text-navy/80 leading-relaxed mb-6">
+        Start with the offices. Then use the starter list only as a convenience, and confirm every license before you hire. Read the
+        <a href="/land/guide/" class={linkClass}>complete buying land guide</a> for how these offices fit together.
+      </p>
+
+      <div class="mb-8">
+        <p class="font-heading text-sm uppercase tracking-wider text-navy mb-2">Filter by county</p>
+        <p class="font-body text-sm text-navy/70 mb-3">County filters also include statewide and multi-county resources.</p>
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Filter directory by county">
+          {filters.map((filter) => (
+            <button
+              type="button"
+              class:list={[
+                "county-filter px-4 py-2 rounded-full border-2 border-navy font-heading uppercase tracking-wider text-sm transition-colors",
+                filter.id === "all" ? "bg-navy text-white" : "bg-white text-navy hover:bg-navy hover:text-white",
+              ]}
+              data-filter={filter.id}
+              aria-pressed={filter.id === "all" ? "true" : "false"}
+            >
+              {filter.label}
+            </button>
+          ))}
+        </div>
+        <p id="directory-filter-status" class="font-body text-sm text-navy/70 mt-3" aria-live="polite">
+          Showing all {landDirectory.length} listings.
+        </p>
+      </div>
+
+      <section class="mb-14" aria-labelledby="section-a-heading">
+        <h2 id="section-a-heading" class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-3">
+          Section A: County, City & State Offices
+        </h2>
+        <div class="w-16 h-1 bg-gold mb-8"></div>
+        {sectionAGroups.map((group) => (
+          <div class="mb-10 directory-group" data-group={group.id}>
+            <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-4">{group.title}</h3>
+            <div class="grid grid-cols-1 gap-4">
+              {group.entries.map((entry) => (
+                <LandDirectoryCard entry={entry} />
+              ))}
+            </div>
+          </div>
+        ))}
+      </section>
+
+      <section class="mb-14" aria-labelledby="section-b-heading">
+        <h2 id="section-b-heading" class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-3">
+          Section B: Local Pros — Starter List (Not Endorsements)
+        </h2>
+        <div class="w-16 h-1 bg-gold mb-6"></div>
+        <p class="font-body text-navy bg-gold/20 border-2 border-gold rounded-lg p-4 mb-8 leading-relaxed">
+          Starter list for convenience only — not endorsements, paid placements, or affiliate links. Always verify current licensing and insurance before hiring.
+        </p>
+        {sectionBGroups.map((group) => (
+          <div class="mb-10 directory-group" data-group={group.id}>
+            <h3 class="font-heading text-xl text-navy uppercase tracking-wide mb-4">{group.title}</h3>
+            <div class="grid grid-cols-1 gap-4">
+              {group.entries.map((entry) => (
+                <LandDirectoryCard entry={entry} />
+              ))}
+            </div>
+          </div>
+        ))}
+      </section>
+
+      <section class="mb-10" aria-labelledby="section-c-heading">
+        <h2 id="section-c-heading" class="font-heading text-2xl md:text-3xl text-navy uppercase tracking-wide mb-3">
+          Section C: Official Utah License Lookups
+        </h2>
+        <div class="w-16 h-1 bg-gold mb-6"></div>
+        <p class="font-body text-navy/80 leading-relaxed mb-6">
+          Verify before you hire. These state lookups are the place to confirm a current license.
+        </p>
+        <div class="grid grid-cols-1 gap-4 directory-group" data-group="license-lookups">
+          {sectionCEntries.map((entry) => (
+            <LandDirectoryCard entry={entry} headingLevel="h3" />
+          ))}
+        </div>
+      </section>
+
+      <p class="font-body text-navy/80">
+        <a href="/contact/" class={linkClass}>Report a correction or request removal</a>
+      </p>
+    </div>
+  </div>
+</BaseLayout>
+
+<script>
+  const buttons = document.querySelectorAll<HTMLButtonElement>(".county-filter");
+  const cards = document.querySelectorAll<HTMLElement>(".directory-card");
+  const groups = document.querySelectorAll<HTMLElement>(".directory-group");
+  const status = document.getElementById("directory-filter-status");
+
+  const matches = (card: HTMLElement, filter: string) => {
+    const county = (card.dataset.county || "").toLowerCase();
+    const statewide = card.dataset.statewide === "true";
+    if (filter === "all") return true;
+    if (filter === "statewide") return statewide;
+    if (statewide) return true;
+    return county.includes(filter);
+  };
+
+  const applyFilter = (filter: string) => {
+    let visible = 0;
+    cards.forEach((card) => {
+      const show = matches(card, filter);
+      card.classList.toggle("hidden", !show);
+      if (show) visible += 1;
+    });
+    groups.forEach((group) => {
+      const anyVisible = Array.from(group.querySelectorAll<HTMLElement>(".directory-card")).some(
+        (card) => !card.classList.contains("hidden"),
+      );
+      group.classList.toggle("hidden", !anyVisible);
+    });
+    buttons.forEach((button) => {
+      const active = button.dataset.filter === filter;
+      button.setAttribute("aria-pressed", String(active));
+      button.classList.toggle("bg-navy", active);
+      button.classList.toggle("text-white", active);
+      button.classList.toggle("bg-white", !active);
+      button.classList.toggle("text-navy", !active);
+      button.classList.toggle("hover:bg-navy", !active);
+      button.classList.toggle("hover:text-white", !active);
+    });
+    if (status) {
+      const countyLabel = filter.charAt(0).toUpperCase() + filter.slice(1);
+      const label = filter === "all" ? "all counties" : filter === "statewide" ? "statewide offices" : `${countyLabel} County`;
+      status.textContent = `Showing ${visible} listing${visible === 1 ? "" : "s"} for ${label}.`;
+    }
+  };
+
+  buttons.forEach((button) => {
+    button.addEventListener("click", () => applyFilter(button.dataset.filter || "all"));
+  });
+</script>
