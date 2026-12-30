@@ -1,0 +1,257 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import FAQAccordion from "../components/FAQAccordion.astro";
+
+const pageTitle = "Buying Your First Home in Central Utah? Start Here";
+const pageDescription =
+  "Start with a comfortable monthly payment, protect your credit until closing, gather paperwork, get a real pre-approval, and ask your lender about USDA, FHA, VA, and Utah Housing programs in Juab, Sanpete, Millard, and Sevier Counties.";
+
+const faqs = [
+  {
+    question: "Is there down payment help for first-time buyers in Central Utah?",
+    answer:
+      "Utah Housing Corporation (UHC) offers first-time buyer mortgage loans plus down-payment assistance. UHC assistance can be borrowed as a second mortgage to cover the minimum down payment and part of closing costs. Income and price limits vary by county. The Utah First-Time Homebuyer Assistance Program, created by Utah Senate Bill 240 and run by Utah Housing, lets eligible first-time buyers of a newly built home priced at $450,000 or less borrow up to $20,000 for down payment, closing costs, or a rate buydown. Funds are limited and available until depleted, and you must qualify for a Utah Housing mortgage. Program rules, income caps, funding, and eligibility vary and change — confirm exact qualification with a licensed Utah loan officer.",
+  },
+  {
+    question: "Can I get a 0% down loan in rural Central Utah?",
+    answer:
+      "USDA Rural Development is a 0% down program. Most of Central Utah qualifies geographically, as long as household income fits the program limits. VA is also 0% down for eligible veterans and active-duty service members. Ask your lender about USDA, FHA, VA, and Utah Housing programs, and confirm exact qualification with a licensed Utah loan officer.",
+  },
+  {
+    question: "Should I buy a car or furniture before I close on my first home?",
+    answer:
+      "From today until the day you close, hold off on anything that changes your credit or income. A new $400–$500 a month payment — a truck, furniture, or \"0% financing\" — raises your debt-to-income (DTI) ratio and can shrink how much home you qualify for by roughly $60,000–$80,000. Illustrative example only; the exact impact depends on your interest rate and lender. Don't open new credit lines or finance new purchases.",
+  },
+  {
+    question: "What paperwork do I need for a mortgage pre-approval?",
+    answer:
+      "Gather 2 years of W-2s and federal tax returns, 30 days of recent pay stubs, and 2 months of complete bank statements — every page, including blank ones. No unverified cash deposits (\"mattress money\"). Lenders must paper-trail large deposits, so talk to your loan officer before moving or depositing cash. Get a real pre-approval — not just an online pre-qualification — from a local Utah lender experienced with USDA and UHC.",
+  },
+];
+
+const webPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: pageTitle,
+  description: pageDescription,
+  url: "https://mikesellsut.com/first-time-homebuyers/",
+  isPartOf: {
+    "@type": "WebSite",
+    name: "MikeSellsUT",
+    url: "https://mikesellsut.com",
+  },
+  about: {
+    "@type": "Thing",
+    name: "First-time home buying in Central Utah",
+  },
+  publisher: {
+    "@type": "RealEstateAgent",
+    name: "Mike Price",
+    url: "https://mikesellsut.com",
+  },
+};
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  omitAppraiserSchema={true}
+>
+  <script type="application/ld+json" set:html={JSON.stringify(webPageSchema)} />
+
+  <section class="bg-navy py-16 md:py-20 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto text-center">
+      <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl text-white tracking-wide mb-4 break-words">
+        Buying Your First Home in Central Utah? Start Here
+      </h1>
+      <p class="font-body text-lg md:text-xl text-white/80 max-w-3xl mx-auto">
+        A first-home starting point for Juab, Sanpete, Millard, and Sevier Counties.
+      </p>
+    </div>
+  </section>
+  <div class="h-1 bg-gold"></div>
+
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+    <Breadcrumbs items={[{ name: "Home", url: "/" }, { name: "First-Time Homebuyers" }]} />
+  </div>
+
+  <section class="py-12 md:py-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto">
+      <p class="font-body text-lg text-navy/85 leading-relaxed mb-8">
+        Start with a comfortable monthly payment that includes taxes, homeowners insurance, and utilities — not just the maximum a lender will approve. Protect your credit until closing, gather your paperwork, and get a real pre-approval. Then ask your lender about USDA, FHA, VA, and Utah Housing programs.
+      </p>
+
+      <div class="bg-white border border-navy/10 rounded-lg p-6 md:p-8 shadow-sm text-center">
+        <a
+          href="/downloads/first-time-homebuyer-checklist.pdf"
+          download="first-time-homebuyer-checklist.pdf"
+          class="inline-block w-full sm:w-auto max-w-full px-5 sm:px-8 py-4 bg-gold text-navy font-heading font-bold tracking-wide text-base sm:text-lg rounded-md hover:brightness-110 transition-all duration-200 shadow-lg break-words"
+        >
+          Download the Free First-Time Homebuyer Checklist (PDF)
+        </a>
+        <p class="font-body text-sm text-navy/60 mt-4">
+          Two-page checklist covering credit, paperwork, Utah programs, and where to start.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 md:py-16 px-4 sm:px-6 lg:px-8 bg-white">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl md:text-3xl text-navy tracking-wide mb-4">
+        1. Credit &amp; the "Don't Buy Anything on Credit" Rule
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-6"></div>
+
+      <div class="bg-cream border border-gold/60 border-l-4 border-l-gold rounded-lg p-5 md:p-6 mb-6">
+        <p class="font-display text-3xl md:text-4xl text-navy font-bold leading-tight">
+          $60,000–$80,000
+        </p>
+        <p class="font-body text-sm text-navy/70 mt-1 mb-4">
+          less home buying power from one new $400–$500/month payment
+        </p>
+        <p class="font-body text-navy/85 leading-relaxed">
+          A new $400–$500 a month payment — a truck, furniture, or "0% financing" — raises your debt-to-income (DTI) ratio and can shrink how much home you qualify for by roughly $60,000–$80,000. Illustrative example only; the exact impact depends on your interest rate and lender.
+        </p>
+      </div>
+
+      <p class="font-body text-navy/85 leading-relaxed mb-4">
+        From today until the day you close, hold off on anything that changes your credit or income:
+      </p>
+      <ul class="space-y-3 font-body text-navy/85 leading-relaxed list-disc pl-5">
+        <li>Keep credit card balances under 30% of each card's limit — ideally under 10%.</li>
+        <li>Don't close old credit cards. It can shorten your credit history and raise your utilization.</li>
+        <li>Skip Buy Now, Pay Later plans (Affirm, Klarna, Afterpay).</li>
+        <li>Don't co-sign any loan for anyone.</li>
+        <li>Don't open new credit lines or finance new purchases.</li>
+        <li>Don't change jobs or pay types (for example, W-2 to commission or self-employed) until after closing.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="py-12 md:py-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl md:text-3xl text-navy tracking-wide mb-4">
+        2. Cash &amp; Paperwork Prep
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-6"></div>
+      <p class="font-body text-navy/70 mb-4">Avoid underwriting headaches.</p>
+      <ul class="space-y-3 font-body text-navy/85 leading-relaxed list-disc pl-5">
+        <li>Gather 2 years of W-2s and federal tax returns.</li>
+        <li>Gather 30 days of recent pay stubs.</li>
+        <li>Gather 2 months of complete bank statements — every page, including blank ones.</li>
+        <li>No unverified cash deposits ("mattress money"). Lenders must paper-trail large deposits, so talk to your loan officer before moving or depositing cash.</li>
+        <li>Budget for upfront out-of-pocket costs beyond the down payment: earnest money, home inspection, appraisal, and closing costs. Ask how seller concessions can help cover closing costs.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="py-12 md:py-16 px-4 sm:px-6 lg:px-8 bg-white">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl md:text-3xl text-navy tracking-wide mb-4">
+        3. Utah Programs to Ask Your Lender About
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-6"></div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+        <div class="p-5 bg-cream rounded-lg border border-navy/5">
+          <h3 class="font-heading text-lg text-navy mb-2">USDA Rural Development (0% Down)</h3>
+          <p class="font-body text-sm text-navy/80 leading-relaxed">
+            Most of Central Utah qualifies geographically, as long as household income fits the program limits.
+          </p>
+        </div>
+        <div class="p-5 bg-cream rounded-lg border border-navy/5">
+          <h3 class="font-heading text-lg text-navy mb-2">Utah Housing Corporation (UHC)</h3>
+          <p class="font-body text-sm text-navy/80 leading-relaxed">
+            First-time buyer mortgage loans plus down-payment assistance. UHC assistance can be borrowed as a second mortgage to cover the minimum down payment and part of closing costs. Income and price limits vary by county.
+          </p>
+        </div>
+        <div class="p-5 bg-cream rounded-lg border border-navy/5">
+          <h3 class="font-heading text-lg text-navy mb-2">FHA (3.5% Down)</h3>
+          <p class="font-body text-sm text-navy/80 leading-relaxed">
+            Flexible credit score and debt-to-income guidelines.
+          </p>
+        </div>
+        <div class="p-5 bg-cream rounded-lg border border-navy/5">
+          <h3 class="font-heading text-lg text-navy mb-2">VA (0% Down)</h3>
+          <p class="font-body text-sm text-navy/80 leading-relaxed">
+            For eligible veterans and active-duty service members.
+          </p>
+        </div>
+        <div class="p-5 bg-cream rounded-lg border border-gold/50 md:col-span-2">
+          <h3 class="font-heading text-lg text-navy mb-2">Utah First-Time Homebuyer Assistance Program (New Construction)</h3>
+          <p class="font-body text-sm text-navy/80 leading-relaxed">
+            Created by Utah Senate Bill 240 and run by Utah Housing. Eligible first-time buyers of a newly built home priced at $450,000 or less may borrow up to $20,000 for down payment, closing costs, or a rate buydown. Funds are limited and available until depleted, and you must qualify for a Utah Housing mortgage. Utah Housing also lists a Utah Veteran Grant of up to $2,500 for eligible veterans and service members.
+          </p>
+        </div>
+      </div>
+
+      <p class="font-body text-navy/80 leading-relaxed">
+        Program rules, income caps, funding, and eligibility vary and change — confirm exact qualification with a licensed Utah loan officer.
+      </p>
+      <p class="font-body text-sm text-navy/60 mt-2">
+        Program details checked December 27, 2026.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-12 md:py-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-heading text-2xl md:text-3xl text-navy tracking-wide mb-4">
+        4. Your Simple "Where to Start" Roadmap
+      </h2>
+      <div class="w-16 h-1 bg-gold mb-6"></div>
+      <ol class="space-y-4">
+        <li class="flex gap-4 items-start">
+          <span class="flex-none w-8 h-8 rounded-full bg-gold text-navy font-bold flex items-center justify-center">1</span>
+          <p class="font-body text-navy/85 leading-relaxed pt-1">
+            Set a comfortable monthly payment first — include taxes, homeowners insurance, and utilities, not just the maximum a lender will approve.
+          </p>
+        </li>
+        <li class="flex gap-4 items-start">
+          <span class="flex-none w-8 h-8 rounded-full bg-gold text-navy font-bold flex items-center justify-center">2</span>
+          <p class="font-body text-navy/85 leading-relaxed pt-1">
+            Get a real pre-approval — not just an online pre-qualification — from a local Utah lender experienced with USDA and UHC.
+          </p>
+        </li>
+        <li class="flex gap-4 items-start">
+          <span class="flex-none w-8 h-8 rounded-full bg-gold text-navy font-bold flex items-center justify-center">3</span>
+          <p class="font-body text-navy/85 leading-relaxed pt-1">
+            Separate must-haves from nice-to-haves — include rural Central Utah property checks: utilities, water/well/septic, internet service, and winter road access.
+          </p>
+        </li>
+        <li class="flex gap-4 items-start">
+          <span class="flex-none w-8 h-8 rounded-full bg-gold text-navy font-bold flex items-center justify-center">4</span>
+          <p class="font-body text-navy/85 leading-relaxed pt-1">
+            Tour properties &amp; build a smart offer — walk through each property with a local agent who knows Central Utah prices and rural details.
+          </p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <FAQAccordion items={faqs} heading="First-Time Homebuyer Questions" />
+
+  <section class="py-16 lg:py-20 px-4 sm:px-6 lg:px-8 bg-navy">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="font-heading text-3xl md:text-4xl text-white tracking-wide mb-4">
+        Ready to take step one?
+      </h2>
+      <p class="font-body text-white/85 text-lg leading-relaxed mb-6">
+        Call or text Mike at{" "}
+        <a href="tel:4356600401" class="font-semibold text-gold hover:underline">435-660-0401</a>
+        {" "}to talk through your budget, programs to ask about, and what to look for in a Central Utah property.
+      </p>
+      <a
+        href="/contact/#buyer"
+        class="inline-block max-w-full px-8 py-4 bg-gold text-navy font-heading font-bold uppercase tracking-wider text-base rounded-md hover:brightness-110 transition-all duration-200 shadow-lg"
+      >
+        Start a Buyer Plan
+      </a>
+      <p class="font-body text-white/70 text-sm mt-8">
+        Mike Price · REALTOR®, Heritage Realty Group, LLC · Licensed in Utah
+      </p>
+    </div>
+  </section>
+</BaseLayout>
