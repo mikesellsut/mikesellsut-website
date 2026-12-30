@@ -15,6 +15,7 @@ const CORE_PATHS = [
   "/selling/",
   "/market-reports/",
   "/buying-rural/",
+  "/first-time-homebuyers/",
   "/land/",
   "/cabins/",
   "/listings/",
