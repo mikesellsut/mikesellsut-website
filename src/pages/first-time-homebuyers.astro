@@ -11,22 +11,22 @@ const faqs = [
   {
     question: "Is there down payment help for first-time buyers in Central Utah?",
     answer:
-      "Utah Housing Corporation (UHC) offers first-time buyer mortgage loans plus down-payment assistance. UHC assistance can be borrowed as a second mortgage to cover the minimum down payment and part of closing costs. Income and price limits vary by county. The Utah First-Time Homebuyer Assistance Program, created by Utah Senate Bill 240 and run by Utah Housing, lets eligible first-time buyers of a newly built home priced at $450,000 or less borrow up to $20,000 for down payment, closing costs, or a rate buydown. Funds are limited and available until depleted, and you must qualify for a Utah Housing mortgage. Program rules, income caps, funding, and eligibility vary and change — confirm exact qualification with a licensed Utah loan officer.",
+      "Yes. Utah Housing Corporation offers first-time buyer loans plus down-payment assistance that can cover the minimum down payment and part of closing costs. Eligible buyers of a newly built home priced at $450,000 or less may also borrow up to $20,000 through the Utah First-Time Homebuyer Assistance Program, if they qualify for a Utah Housing mortgage and funds remain.",
   },
   {
     question: "Can I get a 0% down loan in rural Central Utah?",
     answer:
-      "USDA Rural Development is a 0% down program. Most of Central Utah qualifies geographically, as long as household income fits the program limits. VA is also 0% down for eligible veterans and active-duty service members. Ask your lender about USDA, FHA, VA, and Utah Housing programs, and confirm exact qualification with a licensed Utah loan officer.",
+      "USDA Rural Development is 0% down, and most of Central Utah qualifies geographically if household income fits the program limits. VA is also 0% down for eligible veterans and active-duty service members. Ask your lender which program fits, then confirm exact qualification with a licensed Utah loan officer.",
   },
   {
     question: "Should I buy a car or furniture before I close on my first home?",
     answer:
-      "From today until the day you close, hold off on anything that changes your credit or income. A new $400–$500 a month payment — a truck, furniture, or \"0% financing\" — raises your debt-to-income (DTI) ratio and can shrink how much home you qualify for by roughly $60,000–$80,000. Illustrative example only; the exact impact depends on your interest rate and lender. Don't open new credit lines or finance new purchases.",
+      "No. A new $400–$500 monthly payment for a truck, furniture, or \"0% financing\" can shrink how much home you qualify for by roughly $60,000–$80,000. Illustrative example only; the exact impact depends on your interest rate and lender.",
   },
   {
     question: "What paperwork do I need for a mortgage pre-approval?",
     answer:
-      "Gather 2 years of W-2s and federal tax returns, 30 days of recent pay stubs, and 2 months of complete bank statements — every page, including blank ones. No unverified cash deposits (\"mattress money\"). Lenders must paper-trail large deposits, so talk to your loan officer before moving or depositing cash. Get a real pre-approval — not just an online pre-qualification — from a local Utah lender experienced with USDA and UHC.",
+      "Gather 2 years of W-2s and federal tax returns, 30 days of pay stubs, and 2 months of complete bank statements, including blank pages. Talk to your loan officer before moving or depositing cash, because lenders have to document where large deposits came from. Then get a real pre-approval from a local Utah lender, not just an online pre-qualification.",
   },
 ];
 
@@ -60,37 +60,35 @@ const webPageSchema = {
 >
   <script type="application/ld+json" set:html={JSON.stringify(webPageSchema)} />
 
-  <section class="bg-navy py-16 md:py-20 px-4 sm:px-6 lg:px-8">
+  <section class="bg-navy py-8 md:py-16 px-4 sm:px-6 lg:px-8">
     <div class="max-w-4xl mx-auto text-center">
-      <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl text-white tracking-wide mb-4 break-words">
+      <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl text-white tracking-wide mb-3 md:mb-4 break-words">
         Buying Your First Home in Central Utah? Start Here
       </h1>
-      <p class="font-body text-lg md:text-xl text-white/80 max-w-3xl mx-auto">
+      <p class="font-body text-base md:text-xl text-white/80 max-w-3xl mx-auto">
         A first-home starting point for Juab, Sanpete, Millard, and Sevier Counties.
       </p>
     </div>
   </section>
   <div class="h-1 bg-gold"></div>
 
-  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
-    <Breadcrumbs items={[{ name: "Home", url: "/" }, { name: "First-Time Homebuyers" }]} />
-  </div>
+  <Breadcrumbs items={[{ name: "Home", url: "/" }, { name: "First-Time Homebuyers" }]} />
 
-  <section class="py-12 md:py-16 px-4 sm:px-6 lg:px-8">
+  <section class="pt-4 pb-10 md:pt-8 md:pb-16 px-4 sm:px-6 lg:px-8">
     <div class="max-w-3xl mx-auto">
-      <p class="font-body text-lg text-navy/85 leading-relaxed mb-8">
+      <p class="font-body text-base md:text-lg text-navy/85 leading-relaxed mb-4">
         Start with a comfortable monthly payment that includes taxes, homeowners insurance, and utilities — not just the maximum a lender will approve. Protect your credit until closing, gather your paperwork, and get a real pre-approval. Then ask your lender about USDA, FHA, VA, and Utah Housing programs.
       </p>
 
-      <div class="bg-white border border-navy/10 rounded-lg p-6 md:p-8 shadow-sm text-center">
+      <div class="bg-white border border-navy/10 rounded-lg p-4 md:p-8 shadow-sm text-center">
         <a
           href="/downloads/first-time-homebuyer-checklist.pdf"
           download="first-time-homebuyer-checklist.pdf"
-          class="inline-block w-full sm:w-auto max-w-full px-5 sm:px-8 py-4 bg-gold text-navy font-heading font-bold tracking-wide text-base sm:text-lg rounded-md hover:brightness-110 transition-all duration-200 shadow-lg break-words"
+          class="inline-block w-full sm:w-auto max-w-full px-5 sm:px-8 py-3 md:py-4 bg-gold text-navy font-heading font-bold tracking-wide text-base sm:text-lg rounded-md hover:brightness-110 transition-all duration-200 shadow-lg break-words"
         >
           Download the Free First-Time Homebuyer Checklist (PDF)
         </a>
-        <p class="font-body text-sm text-navy/60 mt-4">
+        <p class="font-body text-sm text-navy/80 mt-3">
           Two-page checklist covering credit, paperwork, Utah programs, and where to start.
         </p>
       </div>
@@ -117,7 +115,7 @@ const webPageSchema = {
       </div>
 
       <p class="font-body text-navy/85 leading-relaxed mb-4">
-        From today until the day you close, hold off on anything that changes your credit or income:
+        Keep your credit and income steady until you close:
       </p>
       <ul class="space-y-3 font-body text-navy/85 leading-relaxed list-disc pl-5">
         <li>Keep credit card balances under 30% of each card's limit — ideally under 10%.</li>
@@ -141,7 +139,7 @@ const webPageSchema = {
         <li>Gather 2 years of W-2s and federal tax returns.</li>
         <li>Gather 30 days of recent pay stubs.</li>
         <li>Gather 2 months of complete bank statements — every page, including blank ones.</li>
-        <li>No unverified cash deposits ("mattress money"). Lenders must paper-trail large deposits, so talk to your loan officer before moving or depositing cash.</li>
+        <li>No unverified cash deposits ("mattress money"). Lenders have to document where large deposits came from, so talk to your loan officer before moving or depositing cash.</li>
         <li>Budget for upfront out-of-pocket costs beyond the down payment: earnest money, home inspection, appraisal, and closing costs. Ask how seller concessions can help cover closing costs.</li>
       </ul>
     </div>
@@ -190,7 +188,7 @@ const webPageSchema = {
       <p class="font-body text-navy/80 leading-relaxed">
         Program rules, income caps, funding, and eligibility vary and change — confirm exact qualification with a licensed Utah loan officer.
       </p>
-      <p class="font-body text-sm text-navy/60 mt-2">
+      <p class="font-body text-sm text-navy/80 mt-2">
         Program details checked December 27, 2026.
       </p>
     </div>
@@ -199,7 +197,7 @@ const webPageSchema = {
   <section class="py-12 md:py-16 px-4 sm:px-6 lg:px-8">
     <div class="max-w-3xl mx-auto">
       <h2 class="font-heading text-2xl md:text-3xl text-navy tracking-wide mb-4">
-        4. Your Simple "Where to Start" Roadmap
+        Where to Start: 4 Simple Steps
       </h2>
       <div class="w-16 h-1 bg-gold mb-6"></div>
       <ol class="space-y-4">
