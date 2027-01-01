@@ -219,7 +219,7 @@ const faqs = [
     const net = price - comm - title - loans - other;
     const band = price * CONFIG.bandPct;
 
-    document.getElementById("sn-net")!.textContent = net < 0 ? `-${money(-net)}` : money(net);
+    document.getElementById("sn-net")!.textContent = money(net);
     document.getElementById("sn-band")!.textContent =
       `Allowing ±2% of price for unknowns: about ${money(Math.max(0, net - band))} – ${money(Math.max(0, net + band))}.` +
       (net < 0 ? " At these numbers you'd need to bring money to closing." : "");
@@ -235,12 +235,12 @@ const faqs = [
     rows.forEach(([l, v]) => {
       const tr = document.createElement("tr");
       const a = document.createElement("td"); a.textContent = l;
-      const b = document.createElement("td"); b.textContent = v < 0 ? `−${money(-v)}` : money(v);
+      const b = document.createElement("td"); b.textContent = money(v);
       tr.append(a, b); tb.appendChild(tr);
     });
     const tr = document.createElement("tr"); tr.className = "t-total";
     const a = document.createElement("td"); a.textContent = "Estimated net";
-    const b = document.createElement("td"); b.textContent = net < 0 ? `−${money(-net)}` : money(net);
+    const b = document.createElement("td"); b.textContent = money(net);
     tr.append(a, b); tb.appendChild(tr);
 
     const parts: [string, number][] = [["Net to you", Math.max(0, net)], ["Loan payoffs", loans], ["Commission", comm], ["Title/closing", title], ["Other", other]];

@@ -150,7 +150,7 @@ const statusClass: Record<ListingStatus, string> = {
 
   <!-- Details -->
   <div class="lg:col-span-5 p-6 md:p-8 flex flex-col">
-    <p class="font-heading text-sm text-gold uppercase tracking-wider font-semibold mb-2">
+    <p class="font-heading text-sm text-navy uppercase tracking-wider font-semibold mb-2">
       {card.type} · {card.town}
     </p>
     <Heading class="font-heading text-2xl text-navy uppercase tracking-wide mb-3">
@@ -168,7 +168,7 @@ const statusClass: Record<ListingStatus, string> = {
         ))}
       </ul>
     )}
-    <p class="font-body text-sm text-navy/60 mb-4">{card.location}</p>
+    <p class="font-body text-sm text-navy/80 mb-4">{card.location}</p>
     <p class="font-body text-navy/80 leading-relaxed mb-6">{card.blurb}</p>
 
     <div class="mt-auto">
@@ -191,7 +191,7 @@ const statusClass: Record<ListingStatus, string> = {
         </a>
         <SellerAnalysisCta variant="button" />
       </div>
-      <p class="mt-4 font-body text-xs text-navy/50">
+      <p class="mt-4 font-body text-xs text-navy/80">
         {isSold
           ? "Sold · Listed with Heritage Realty Group, LLC"
           : `${card.mlsNumber ? `MLS #${card.mlsNumber} · ` : ""}Listed with Heritage Realty Group, LLC`}

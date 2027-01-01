@@ -18,7 +18,7 @@ const smsId = `${idPrefix}-sms-consent`;
       {sms && (
         <label class="t-check" for={smsId}>
           <input type="checkbox" id={smsId} name="sms_consent" value="yes" />
-          <span>Yes, you may text me about my request. Message and data rates may apply. Reply STOP to opt out.</span>
+          <span>(Optional) Yes, you may text me about my request. Message and data rates may apply. Reply STOP to opt out.</span>
         </label>
       )}
       <p class="t-help" style="margin-top:0.75rem">
@@ -36,7 +36,7 @@ const smsId = `${idPrefix}-sms-consent`;
             value="yes"
             class="mt-1 h-4 w-4 accent-navy"
           />
-          <span>Yes, you may text me about my request. Message and data rates may apply. Reply STOP to opt out.</span>
+          <span>(Optional) Yes, you may text me about my request. Message and data rates may apply. Reply STOP to opt out.</span>
         </label>
       )}
       <p class="text-sm text-navy/80">
