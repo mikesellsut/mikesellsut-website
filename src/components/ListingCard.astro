@@ -46,7 +46,7 @@ const plusIdx = plusCandidates.length ? Math.max(...plusCandidates) : lastVisibl
 const extra = more.length - visibleIdx.size;
 
 const statusClass: Record<ListingStatus, string> = {
-  Active: "bg-gold text-white",
+  Active: "bg-gold text-navy",
   "Under Contract": "bg-red text-white",
   Sold: "bg-navy text-white",
 };
@@ -185,7 +185,7 @@ const statusClass: Record<ListingStatus, string> = {
         )}
         <a
           href="/contact"
-          class="inline-block px-6 py-3 bg-gold text-white font-heading uppercase tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md text-center"
+          class="inline-block px-6 py-3 bg-gold text-navy font-heading uppercase tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md text-center"
         >
           {isSold ? "Selling Something Similar?" : "Contact Mike"}
         </a>

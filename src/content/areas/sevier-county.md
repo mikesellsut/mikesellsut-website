@@ -28,7 +28,7 @@ If you want small-town Utah living without giving up nearby hospitals, schools, 
 
 ## Town-by-Town Notes
 
-**Richfield** is the largest city in the region, with a regional hospital, established retail corridors, and the widest range of housing stock. **Salina** sits at the I-70/US-89 crossroads — a natural jumping-off point for Capitol Reef, Fishlake, and some of the best fly-fishing in the state, and popular with second-home and cabin buyers for that reason. **Monroe** is quieter and family-oriented, known for its hot springs. **Aurora** offers rural, agricultural-rooted living with mountain views and some of the county's more affordable acreage.
+**Richfield** is the largest city in the region, with a regional hospital, established retail corridors, and the widest range of housing stock. **Salina** sits at the I-70/US-89 crossroads — a natural jumping-off point for Capitol Reef, Fishlake, and some of the best fly-fishing in the state, and popular with second-home and cabin buyers for that reason. **Monroe** is quieter, known for its hot springs. **Aurora** offers rural, agricultural-rooted living with mountain views and some of the county's more affordable acreage.
 
 ## Land & Rural Buying in Sevier County
 

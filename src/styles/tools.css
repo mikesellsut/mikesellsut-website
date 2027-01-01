@@ -50,7 +50,7 @@
 .msut-tool .t-grid2 { display: grid; grid-template-columns: 1fr; gap: 0 1rem; }
 @media (min-width: 640px) { .msut-tool .t-grid2 { grid-template-columns: 1fr 1fr; } }
 .msut-tool .t-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .75rem 1.5rem; border-radius: 6px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; font-size: .95rem; border: 2px solid transparent; cursor: pointer; text-decoration: none; text-align: center; }
-.msut-tool .t-btn-primary { background: var(--msut-accent); color: #fff; }
+.msut-tool .t-btn-primary { background: var(--msut-accent); color: #1B2E5A; }
 .msut-tool .t-btn-primary:hover { filter: brightness(1.08); }
 .msut-tool .t-btn-secondary { background: transparent; color: var(--msut-primary); border-color: var(--msut-primary); }
 .msut-tool .t-btn-secondary:hover { background: var(--msut-primary); color: #fff; }

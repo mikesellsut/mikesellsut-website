@@ -167,7 +167,7 @@ Having water and having water rights are not the same thing. A mountain cabin ca
 <p class="not-prose text-sm text-navy/70 mt-10 mb-6">Last reviewed: December 2026</p>
 
 <div class="not-prose my-10">
-  <a href="/tools/home-price/" class="inline-block px-6 py-3 bg-gold text-white font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">What could your land or home sell for?</a>
+  <a href="/tools/home-price/" class="inline-block px-6 py-3 bg-gold text-navy font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">What could your land or home sell for?</a>
   <p class="mt-3 text-sm text-navy/70 leading-relaxed m-0">This is a real estate agent's market analysis of likely sale price. It is not an appraisal.</p>
 </div>
 

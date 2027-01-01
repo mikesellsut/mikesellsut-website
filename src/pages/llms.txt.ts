@@ -53,6 +53,7 @@ const TOWN_ORDER = [
 const EXCLUDED_PATHS = new Set([
   "/privacy/",
   "/terms/",
+  "/accessibility/",
   "/photo-credits/",
   "/404/",
   "/drip-status.json",

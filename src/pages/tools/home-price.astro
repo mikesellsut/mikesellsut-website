@@ -2,6 +2,7 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import FAQAccordion from "../../components/FAQAccordion.astro";
+import FormConsent from "../../components/FormConsent.astro";
 import "../../styles/tools.css";
 
 const counties = ["Juab", "Sanpete", "Millard", "Sevier", "Other Utah"];
@@ -299,6 +300,7 @@ const realtorSchema = {
             </label>
             <p class="t-err" id="hp-ack-err"></p>
           </div>
+          <FormConsent idPrefix="home-price" sms={true} variant="tool" />
           <div class="t-actions">
             <button type="button" class="t-btn t-btn-secondary" data-back="2">Back</button>
             <button type="submit" class="t-btn t-btn-primary" id="hp-submit">Request my seller market analysis</button>

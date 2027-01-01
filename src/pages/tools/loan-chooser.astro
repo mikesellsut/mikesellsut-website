@@ -2,6 +2,7 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import FAQAccordion from "../../components/FAQAccordion.astro";
+import FormConsent from "../../components/FormConsent.astro";
 import "../../styles/tools.css";
 
 const disclaimer =
@@ -144,6 +145,7 @@ const faqs = [
             </select>
           </div>
         </div>
+        <FormConsent idPrefix="loan-chooser" sms={true} variant="tool" />
         <button type="submit" class="t-btn t-btn-primary" id="lch-submit">Connect me with Mike + a local lender</button>
         <p class="t-success" id="lch-thanks" hidden style="margin-top:1rem">Thanks — Mike got your answers and will follow up personally.</p>
       </form>

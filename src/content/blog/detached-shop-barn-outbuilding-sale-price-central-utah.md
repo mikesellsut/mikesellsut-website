@@ -16,7 +16,7 @@ Here is how that plays out on a country place in Juab, Sanpete, Millard, or Sevi
   <p class="font-heading tracking-wider text-sm text-gold mb-2">Quick answer</p>
   <p class="text-navy/90 leading-relaxed m-0">A good shop or barn helps a country place sell, but it rarely adds its full build cost to the sale price. Buyers pay what similar places with shops have actually sold for. Online estimates mostly count house square footage, so they often miss the shop, the barn and the land entirely.</p>
   <div class="mt-4">
-    <a href="/tools/home-price/" class="inline-block px-6 py-3 bg-gold text-white font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">What could your land or home sell for?</a>
+    <a href="/tools/home-price/" class="inline-block px-6 py-3 bg-gold text-navy font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">What could your land or home sell for?</a>
     <p class="mt-3 text-sm text-navy/70 leading-relaxed m-0">Mike Price has spent over two decades working in Central Utah real estate.</p>
     <p class="mt-2 text-sm text-navy/70 leading-relaxed m-0">This is a real estate agent's market analysis of likely sale price. It is not an appraisal.</p>
     <p class="mt-2 font-semibold text-navy m-0">Mike Price · REALTOR®, Heritage Realty Group, LLC · 435-660-0401</p>

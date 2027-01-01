@@ -13,6 +13,52 @@
     color: #1B2E5A;
   }
 
+  :focus-visible {
+    outline: 3px solid #1B2E5A;
+    outline-offset: 2px;
+  }
+
+  header :focus-visible,
+  footer :focus-visible,
+  .bg-navy :focus-visible {
+    outline-color: #FFFFFF;
+  }
+
+  /* Gold (#D4A629) text on white/cream fails contrast. Darken it on light
+     surfaces; keep brand gold on navy headers, heroes, and the footer. */
+  .text-gold {
+    color: #6B4E09;
+  }
+
+  header .text-gold,
+  footer .text-gold,
+  .bg-navy .text-gold,
+  .bg-navy\/60 .text-gold {
+    color: #D4A629;
+  }
+
+  .hover\:text-gold:hover {
+    color: #6B4E09;
+  }
+
+  header .hover\:text-gold:hover,
+  footer .hover\:text-gold:hover,
+  .bg-navy .hover\:text-gold:hover {
+    color: #D4A629;
+  }
+
+  a.text-gold {
+    color: #1B2E5A;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .bg-navy a.text-gold,
+  header a.text-gold,
+  footer a.text-gold {
+    color: #D4A629;
+  }
+
   /* Custom scrollbar */
   ::-webkit-scrollbar {
     width: 10px;

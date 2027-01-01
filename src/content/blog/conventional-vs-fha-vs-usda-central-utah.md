@@ -61,7 +61,7 @@ The income limits are household-based and county-specific, but they are more gen
 
 **Important limitation:** USDA loans are for primary residences only. You cannot use USDA to buy a [cabin](/cabins), a second home, [land without a home](/land), or an investment property.
 
-Not every lender is experienced with USDA loans. The program has specific requirements and processing steps that some lenders are not set up to handle efficiently. I work with lenders who close USDA loans regularly in this area and know the process inside and out.
+Not every lender is experienced with USDA loans. The program has specific requirements and processing steps that some lenders are not set up to handle efficiently. I work with lenders who close USDA loans regularly in this area.
 
 ## Quick Decision Guide
 
@@ -81,7 +81,7 @@ Regardless of which loan type you choose, the property will need to appraise at 
 
 For FHA and USDA loans, the appraisal also serves as a property condition inspection with minimum standards the home must meet. For conventional loans, the condition requirements are less strict, but the value still needs to be supported by comparable sales.
 
-In rural Central Utah, where [comparable sales can be limited](/selling), the appraisal process is more nuanced than in a suburban market. Having an agent who understands appraisal methodology from the inside is a genuine advantage — I can help you avoid overpaying and anticipate potential appraisal issues before they derail a transaction.
+In rural Central Utah, where [comparable sales can be limited](/selling), the appraisal process is more nuanced than in a suburban market. I also work as an appraiser, so I can help you look at a price and anticipate appraisal issues that can affect a transaction.
 
 ## Frequently Asked Questions
 

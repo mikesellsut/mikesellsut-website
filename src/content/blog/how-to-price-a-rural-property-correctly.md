@@ -68,6 +68,6 @@ That's a fair ask. An appraisal and a listing price answer two different questio
 <aside class="not-prose my-8 rounded-md border border-navy/10 bg-white px-5 py-5 shadow-sm" aria-label="Educational contact">
   <p class="font-heading tracking-wider text-sm text-gold mb-2">Need an appraisal or a listing conversation?</p>
   <p class="text-navy/90 leading-relaxed mb-4">If you have not decided to list, and you want to talk through whether you need an independent appraisal or a pricing conversation, reach out. Mike Price is a Certified Residential Appraiser with MK Appraisals. This is educational contact only.</p>
-  <a href="/contact/" class="inline-block px-6 py-3 bg-gold text-white font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">Contact Mike</a>
+  <a href="/contact/" class="inline-block px-6 py-3 bg-gold text-navy font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">Contact Mike</a>
   <p class="mt-4 text-sm text-navy/70 leading-relaxed m-0">For how prices are set in small rural markets, read <a href="/blog/how-home-values-determined-small-rural-markets/" class="text-gold font-semibold hover:underline">how home prices are really set in small rural markets</a>.</p>
 </aside>

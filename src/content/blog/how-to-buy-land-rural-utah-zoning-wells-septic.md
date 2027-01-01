@@ -14,7 +14,7 @@ Buying land in rural Central Utah comes down to four things that determine wheth
   <p class="font-heading tracking-wider text-sm text-gold mb-2">Quick answer</p>
   <p class="text-navy/90 leading-relaxed m-0">Before you buy land in Central Utah, check four things: water, legal access, septic and zoning. A well permit is not a water right, and a road you can see isn't always a recorded easement. A perc test tells you whether the soil can handle a septic system. Get those answers before you fall in love with the view.</p>
   <div class="mt-4 flex flex-wrap gap-3">
-    <a href="/land/" class="inline-block px-6 py-3 bg-gold text-white font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">Browse land</a>
+    <a href="/land/" class="inline-block px-6 py-3 bg-gold text-navy font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">Browse land</a>
     <a href="/tools/land-checklist/" class="inline-block px-6 py-3 border-2 border-navy text-navy font-heading tracking-wider text-sm rounded-md hover:bg-navy hover:text-white transition-colors duration-200">Get the free Rural Land Checklist</a>
   </div>
   <p class="mt-4 font-semibold text-navy m-0">Mike Price · REALTOR®, Heritage Realty Group, LLC · 435-660-0401</p>

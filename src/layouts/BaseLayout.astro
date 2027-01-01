@@ -153,7 +153,9 @@ const realEstateAgentSchema = {
         dataLayer.push(arguments);
       }
       gtag("js", new Date());
-      gtag("config", "G-QMXYY3Z3FT");
+      // GA4 does not log or store IP addresses. anonymize_ip is the Universal
+      // Analytics flag; it is set here as the equivalent default for this property.
+      gtag("config", "G-QMXYY3Z3FT", { anonymize_ip: true });
     </script>
 
 

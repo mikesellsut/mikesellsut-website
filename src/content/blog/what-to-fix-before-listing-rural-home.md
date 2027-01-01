@@ -66,7 +66,7 @@ If you want the fuller pricing picture alongside this prep checklist, see [how t
 I walk every property I list in person before giving pricing or prep advice — not a generic checklist applied from a distance. If you're getting ready to [sell in Central Utah](/selling), [reach out](/contact) and I'll tell you specifically what's worth doing on your property and what isn't.
 
 <div class="not-prose my-10">
-  <a href="/tools/home-price/" class="inline-block px-6 py-3 bg-gold text-white font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">What could your land or home sell for?</a>
+  <a href="/tools/home-price/" class="inline-block px-6 py-3 bg-gold text-navy font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">What could your land or home sell for?</a>
   <p class="mt-3 text-sm text-navy/70 leading-relaxed m-0">Mike Price has spent over two decades working in Central Utah real estate.</p>
   <p class="mt-2 text-sm text-navy/70 leading-relaxed m-0">This is a real estate agent's market analysis of likely sale price. It is not an appraisal.</p>
   <p class="mt-2 font-semibold text-navy m-0">Mike Price · REALTOR®, Heritage Realty Group, LLC · Licensed in Utah · 435-660-0401</p>

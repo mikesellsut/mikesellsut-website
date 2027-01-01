@@ -2,6 +2,7 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import FAQAccordion from "../../components/FAQAccordion.astro";
+import FormConsent from "../../components/FormConsent.astro";
 import "../../styles/tools.css";
 
 type Who = "buyer" | "seller" | "both";
@@ -226,6 +227,7 @@ const howToSchema = {
             <label class="t-choice"><input type="radio" name="role" value="Both" /> Both</label>
           </div>
         </fieldset>
+        <FormConsent idPrefix="land-checklist" sms={true} variant="tool" />
         <button type="submit" class="t-btn t-btn-primary" id="lc-submit">See the full checklist</button>
         <p class="t-help">No spam. Mike may follow up once — that's it.</p>
       </form>

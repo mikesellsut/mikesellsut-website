@@ -112,7 +112,7 @@ Buyers [relocating from Salt Lake City](/blog/moving-from-salt-lake-city-to-cent
 
 This program can be the difference between renting for another two years while you save a down payment and buying now. For first-time buyers especially, USDA removes the biggest barrier to homeownership — the down payment.
 
-**Not every lender is experienced with USDA loans.** The program has specific requirements and an additional state-office review that some lenders are not set up to handle efficiently. Processing delays at the lender level can add weeks to an already longer timeline. I work with lenders who close USDA loans regularly in Central Utah and know the process inside and out. For a full comparison of [loan types and how they work here](/blog/conventional-vs-fha-vs-usda-central-utah), see my financing guide.
+**Not every lender is experienced with USDA loans.** The program has specific requirements and an additional state-office review that some lenders are not set up to handle efficiently. Processing delays at the lender level can add weeks to an already longer timeline. I work with lenders who close USDA loans regularly in Central Utah. For a full comparison of [loan types and how they work here](/blog/conventional-vs-fha-vs-usda-central-utah), see my financing guide.
 
 ## Frequently Asked Questions
 
