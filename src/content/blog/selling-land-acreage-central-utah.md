@@ -137,7 +137,7 @@ Land sales in this market typically take longer than home sales, and that's norm
 If you're thinking about selling land or acreage anywhere in Sanpete, Sevier, Millard, or Juab County, I'd be glad to walk the property and talk through what it might sell for and who's likely to buy it. [Get in touch](/contact) — no obligation.
 
 <div class="not-prose my-10">
-  <a href="/tools/home-price/" class="inline-block px-6 py-3 bg-gold text-white font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">What could your land or home sell for?</a>
+  <a href="/tools/home-price/" class="inline-block px-6 py-3 bg-gold text-navy font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">What could your land or home sell for?</a>
   <p class="mt-3 text-sm text-navy/70 leading-relaxed m-0">Mike Price has spent over two decades working in Central Utah real estate.</p>
   <p class="mt-2 text-sm text-navy/70 leading-relaxed m-0">This is a real estate agent's market analysis of likely sale price. It is not an appraisal.</p>
   <p class="mt-2 font-semibold text-navy m-0">Mike Price · REALTOR®, Heritage Realty Group, LLC · 435-660-0401</p>

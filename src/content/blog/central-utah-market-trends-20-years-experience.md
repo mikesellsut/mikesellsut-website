@@ -16,7 +16,7 @@ Here is what two decades of hands-on experience — appraising, listing, selling
 
 Buyers priced out of Salt Lake and Utah County looking toward Central Utah is not a new phenomenon. I have watched it happen for the entire time I have been in this business. But the pace has picked up meaningfully, driven by three structural forces that compound each other:
 
-**Wasatch Front affordability pressure.** As home prices in Salt Lake City, Provo, Orem, and Lehi have climbed beyond what many middle-class families can manage, the search area expands. [Central Utah represents the next affordable tier](/blog/utah-county-vs-central-utah-cost-comparison) south of Utah County, and the price difference is dramatic enough to motivate a lifestyle change.
+**Wasatch Front affordability pressure.** As home prices in Salt Lake City, Provo, Orem, and Lehi have climbed beyond what many middle-class budgets can manage, the search area expands. [Central Utah represents the next affordable tier](/blog/utah-county-vs-central-utah-cost-comparison) south of Utah County, and the price difference is dramatic enough to motivate a lifestyle change.
 
 **Remote work.** The shift toward remote and hybrid work, accelerated during and after 2020, removed the commute barrier that kept most professionals tethered to the Wasatch Front. Suddenly, a [remote worker in Ephraim](/blog/best-small-towns-remote-workers-central-utah) with a good internet connection could earn a Salt Lake salary while paying Sanpete County housing costs. This dynamic is not reversing — if anything, it is deepening as more companies settle into permanent flexible arrangements.
 
@@ -31,7 +31,7 @@ These three forces feed each other. Remote work makes affordability accessible. 
 This is the most dramatic transformation I have witnessed. Twenty years ago, Sanpete County was often the last place buyers considered in Central Utah. Today it is consistently the most active of the four counties, with the tightest inventory and the fastest-moving market.
 
 **What drove the shift:**
-- **Snow College** in Ephraim has been a steady anchor — providing jobs, cultural events, and a youthful energy that keeps the town from stagnating
+- **Snow College** in Ephraim has been a steady anchor — providing jobs, cultural events, and campus events that keep the town active
 - **Spring City's artist community** established itself over the past two decades, drawing creative professionals and giving the county a cultural identity that goes beyond agriculture
 - **Word-of-mouth** — relocated buyers who love the area tell friends and family, creating a self-reinforcing cycle
 - **Scenic beauty** — the Sanpete Valley is genuinely stunning, and as more people discover it (partly through social media), demand grows
@@ -49,7 +49,7 @@ Juab County has always had one structural advantage none of the other three coun
 
 **The trend:** This commute advantage has driven consistent demand, particularly from:
 - Hybrid workers who need to be in a Wasatch Front office one to three days a week
-- Families who want rural affordability with occasional urban access
+- Buyers who want lower prices and more land, with occasional trips to Provo or Salt Lake City
 - Buyers who are priced out of Payson, Santaquin, and other southern Utah County towns and are willing to go one more step south
 
 **The result:** Juab County commands a price premium relative to the other three counties. It is still dramatically more affordable than Utah County, but the gap is narrower than Sanpete, Sevier, or Millard. New construction is more active here than in any other Central Utah county, which means more modern housing options but also a community that is changing character faster.
@@ -75,7 +75,7 @@ Given the general trend of rural Utah affordability shrinking over the past two 
 - **Agricultural economic base** — Delta's economy is rooted in agriculture (alfalfa, grain, cattle), which keeps the market grounded in productive value rather than speculative demand
 - **Less recreation-driven demand** — unlike Sanpete (Skyline Drive) or Sevier (Fishlake), Millard does not have a major recreation draw that pulls cabin and vacation-property buyers
 
-**What this means:** For buyers whose priority is maximum [land and property](/land) per dollar — [homesteaders](/blog/buying-acreage-homesteading-central-utah), retirees stretching a fixed income, or first-time buyers who need the lowest possible entry point — Millard County is the best value in Central Utah and has been for the entire time I have been in this business.
+**What this means:** For buyers whose priority is maximum [land and property](/land) per dollar — [homesteaders](/blog/buying-acreage-homesteading-central-utah), buyers working from a fixed budget, or first-time buyers who need the lowest possible entry point — Millard County is the best value in Central Utah and has been for the entire time I have been in this business.
 
 ## Land Prices Have Outpaced Home Prices
 

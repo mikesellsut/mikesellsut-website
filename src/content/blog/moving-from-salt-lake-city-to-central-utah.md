@@ -60,8 +60,8 @@ Be honest about these tradeoffs, because they are real:
 
 - **Fewer restaurants, retail options, and entertainment** — Richfield in Sevier County has the most commercial infrastructure (Walmart, Home Depot, fast food chains, movie theater). Other towns have fewer options. You will find yourself planning trips to stock up on things you used to grab on the way home.
 - **Longer drives for specialty medical care** — Richfield has Sevier Valley Hospital, and Nephi has a small hospital. For specialty care — cardiology, orthopedics, or complex procedures — you are driving to Provo or Salt Lake City. Routine primary care is available locally in each county.
-- **A more limited local job market** — the local economies are based on agriculture, government, education (Snow College in Ephraim), and healthcare. Professional jobs are limited, which is why so many relocators are remote workers, retirees, or self-employed. If you lose your remote job, finding equivalent local employment is not straightforward.
-- **Cultural adjustment** — these are not suburbs. They are small, predominantly LDS agricultural communities with their own rhythms. If you come from a diverse urban setting, the homogeneity and pace can be an adjustment. People are generally friendly and welcoming, but the social landscape is different from city life.
+- **A more limited local job market** — the local economies are based on agriculture, government, education (Snow College in Ephraim), and healthcare. Professional jobs are limited, which is why many relocators bring remote or self-employed income rather than relying on a large local professional job market. If you lose your remote job, finding equivalent local employment is not straightforward.
+- **Cultural adjustment** — these are not suburbs. They are small agricultural towns with their own rhythms. If you come from a bigger city, fewer restaurants, less retail variety, and a slower daily pace can be an adjustment. People are generally friendly and welcoming, but the social landscape is different from city life.
 - **Winter** — Central Utah gets real winter. Mountain passes get snow. Rural roads may not be plowed as quickly as city streets. Heating costs matter. If you have never lived in a genuinely cold, snowy area, factor this in.
 - **Limited dining and nightlife** — if going out to eat or having a variety of restaurants matters to you, this will be a significant adjustment. Home cooking becomes more central to daily life.
 
@@ -73,14 +73,14 @@ Many Salt Lake City buyers are surprised to learn that [financing options in Cen
 - **Conventional and FHA loans** work the same as anywhere, but your money goes further — a $300,000 budget that buys a fixer-upper in Salt Lake County buys a solid, updated home with land in Central Utah
 - **Land purchases** for buyers who want to [buy acreage and build](/land) are more accessible here, though land financing works differently from home financing
 
-## Who This Move Works Best For
+## What tends to fit this move
 
 After years of helping Salt Lake City residents relocate, these are the profiles that work best:
 
 - **Remote workers** who need reliable internet but do not need to commute daily — the move frees up housing budget that can go toward quality of life
-- **Retirees** looking to stretch retirement savings further while enjoying outdoor recreation and a quieter pace
+- **Buyers who want more square footage or acreage** for the housing budget, plus outdoor recreation and a quieter pace
 - **First-time buyers** who feel completely priced out of the Wasatch Front and want to own rather than rent indefinitely
-- **Families prioritizing space and outdoor access** over proximity to urban amenities
+- **Buyers who want a larger yard, pasture, or acreage** and hunting, fishing, or trail access close to home
 - **[Homesteading-minded buyers](/blog/buying-acreage-homesteading-central-utah)** who want acreage for animals, gardens, and self-sufficiency
 - **Commuters specifically willing to live in Nephi** for the reasonable drive to Provo or Salt Lake City
 
@@ -96,7 +96,7 @@ If you are selling a home in Salt Lake County and buying in Central Utah, the ti
 ## Frequently Asked Questions
 
 ### Which Central Utah county is best for someone moving from Salt Lake City?
-It depends on your commute needs and priorities. If you need occasional Salt Lake access, Juab County (Nephi) is the only realistic daily-commute option at about an hour. If you're fully remote or retiring, Sanpete offers charming small-town character, Sevier offers the most local infrastructure, and Millard offers the most land and affordability at the cost of being the most remote.
+It depends on your commute needs and priorities. If you need occasional Salt Lake access, Juab County (Nephi) is the only realistic daily-commute option at about an hour. If you're fully remote, Sanpete offers charming small-town character, Sevier offers the most local infrastructure, and Millard offers the most land and affordability at the cost of being the most remote.
 
 ### How much cheaper is Central Utah than Salt Lake City?
 Home prices vary by property and location, but buyers relocating from Salt Lake City consistently find significantly more home and land for their budget in all four counties. The savings are most dramatic for buyers looking for acreage or larger properties, where Salt Lake County prices make these essentially impossible for most budgets.
@@ -108,6 +108,6 @@ For some buyers, yes. These are smaller, more agricultural communities where you
 Yes, though internet availability varies by specific address. Town centers generally have adequate broadband. Rural properties may rely on Starlink, fixed wireless, or DSL. Verify internet speed and reliability at the specific property before buying if remote work is essential.
 
 ### What about schools in Central Utah?
-Each county has its own school district with elementary, middle, and high schools in the main towns. Class sizes tend to be smaller than Salt Lake City schools, and communities are closely tied to their schools. Snow College in Ephraim provides local higher education. For families, the school quality question is best answered by visiting and talking to local parents.
+Each county has its own school district with elementary, middle, and high schools in the main towns. Class sizes tend to be smaller than Salt Lake City schools, and communities are closely tied to their schools. Snow College in Ephraim provides local higher education. School fit is best checked by visiting the schools that serve the towns you are considering and reviewing district information for that address.
 
 Thinking about making the move? I've helped Salt Lake and Utah County buyers relocate into all four of these counties — [let's talk specifics](/contact) and I'll give you a straight read on which county actually fits what you need.

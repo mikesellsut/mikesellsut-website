@@ -107,7 +107,7 @@ While exact acre-foot duties vary slightly by groundwater management plan, a sta
 2. **Home lawn and garden irrigation:** Typically covers **0.25 acres (about 10,890 square feet)** of irrigated yard or garden around the house (often around 0.50 acre-feet, depending on the basin's irrigation duty).
 3. **Stock watering:** A small allocation for a handful of horses, cattle, or family livestock (for example, enough for several horses or cows at roughly 0.028 acre-feet per animal unit).
 
-Add those together and a standard domestic well allocation is roughly **1.0 acre-foot per year**. That is plenty of water for a family home, a quarter-acre yard, and a few horses drinking from a stock tank. **It will not irrigate four or five acres of pasture or alfalfa.** In Central Utah valleys, full-season pasture or alfalfa irrigation generally requires roughly 3 to 4 acre-feet of water *per irrigated acre*. If you want green pasture across five acres, you need irrigation company shares (or a much larger irrigation water right) on top of your household well.
+Add those together and a standard domestic well allocation is roughly **1.0 acre-foot per year**. That is plenty of water for a typical house, a quarter-acre yard, and a few horses drinking from a stock tank. **It will not irrigate four or five acres of pasture or alfalfa.** In Central Utah valleys, full-season pasture or alfalfa irrigation generally requires roughly 3 to 4 acre-feet of water *per irrigated acre*. If you want green pasture across five acres, you need irrigation company shares (or a much larger irrigation water right) on top of your household well.
 
 A well permit is also not a substitute for a water right. In Sanpete, Juab, and Sevier counties, you generally cannot drill a new domestic well just because you own the dirt. You need an approved underground water right, a licensed Utah well driller, and county health rules that allow the well and septic layout on that parcel.
 
@@ -167,7 +167,7 @@ Having water and having water rights are not the same thing. A mountain cabin ca
 <p class="not-prose text-sm text-navy/70 mt-10 mb-6">Last reviewed: December 2026</p>
 
 <div class="not-prose my-10">
-  <a href="/tools/home-price/" class="inline-block px-6 py-3 bg-gold text-white font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">What could your land or home sell for?</a>
+  <a href="/tools/home-price/" class="inline-block px-6 py-3 bg-gold text-navy font-heading tracking-wider text-sm rounded-md hover:brightness-110 transition-all duration-200 shadow-md">What could your land or home sell for?</a>
   <p class="mt-3 text-sm text-navy/70 leading-relaxed m-0">This is a real estate agent's market analysis of likely sale price. It is not an appraisal.</p>
 </div>
 

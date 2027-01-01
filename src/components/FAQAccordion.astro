@@ -43,6 +43,7 @@ const faqSchema = {
         <div class="border-2 border-navy/10 rounded-lg overflow-hidden bg-white">
           <button
             type="button"
+            id={`faq-trigger-${index}`}
             class="faq-trigger w-full flex items-center justify-between px-6 py-5 text-left font-body font-semibold text-navy text-lg hover:bg-navy/5 transition-colors duration-200"
             aria-expanded="false"
             aria-controls={`faq-panel-${index}`}
@@ -53,6 +54,7 @@ const faqSchema = {
               fill="none"
               stroke="currentColor"
               viewBox="0 0 24 24"
+              aria-hidden="true"
             >
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
             </svg>
@@ -61,6 +63,7 @@ const faqSchema = {
             id={`faq-panel-${index}`}
             class="faq-panel hidden px-6 pb-5"
             role="region"
+            aria-labelledby={`faq-trigger-${index}`}
           >
             <p class="font-body text-navy/80 leading-relaxed" set:html={item.answer} />
           </div>

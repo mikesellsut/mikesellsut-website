@@ -18,7 +18,7 @@ I know — you want to browse Zillow and tour homes right away. And I get it. Bu
 
 Getting pre-qualified with a lender takes a day or two and costs nothing. It tells you exactly how much home you can afford, what your monthly payment will look like, and what loan programs you qualify for. It also shows sellers that you're serious, which matters when you're competing for a property.
 
-I work with several trusted local lenders who know Central Utah inside and out. They'll walk you through the process without any pressure or jargon. Want a recommendation? Just [ask me](/contact).
+I work with local lenders who close loans in Central Utah. They'll walk you through the process without any pressure or jargon. Want a recommendation? Just [ask me](/contact).
 
 ## 2. USDA Loans Are a Game-Changer in Central Utah
 
@@ -62,11 +62,11 @@ I always help my buyers look at the full picture, not just the purchase price. M
 In Central Utah, you have incredible variety within a short driving distance. But the differences between communities can be significant:
 
 - **Commute times** vary widely. If you work along the Wasatch Front, Nephi (Juab County) puts you about 45 minutes from Provo. Richfield (Sevier County) is closer to 90 minutes. See my [cost comparison between Utah County and Central Utah](/blog/utah-county-vs-central-utah-cost-comparison) for a detailed breakdown.
-- **School districts** differ in quality and culture. If you have kids, research the local schools.
+- **School districts** differ by town. Check the schools that serve the addresses on your short list.
 - **Home prices** can vary significantly from one town to the next, even within the same county. Check out the [best small towns for remote workers](/blog/best-small-towns-remote-workers-central-utah) for a town-by-town comparison.
 - **Land use and zoning** rules vary. If you want to have animals, run a home business, or build a shop, you need to check local regulations. If [land and acreage](/land) is part of your plan, read my buying guide first.
 
-This is where my 20 years of local market knowledge comes in. I know these communities inside and out — not just the real estate data, but the feel of each town, the school environments, the commute realities, and the future growth potential.
+This is where more than two decades of local market work comes in. I follow the sales in these communities, and I can talk through the feel of each town, commute realities, and how the towns differ.
 
 ## Ready to Take the First Step?
 

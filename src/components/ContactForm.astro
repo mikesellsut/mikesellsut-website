@@ -1,4 +1,6 @@
 ---
+import FormConsent from "./FormConsent.astro";
+
 interface Props {
   heading?: string;
   subheading?: string;
@@ -118,6 +120,8 @@ const {
         placeholder="Tell me about what you're looking for..."
       ></textarea>
     </div>
+
+    <FormConsent idPrefix="contact" sms={true} />
 
     <!-- Submit -->
     <div class="pt-2">

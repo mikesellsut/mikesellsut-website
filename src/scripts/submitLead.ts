@@ -27,5 +27,9 @@ export function trackSellerCmaSubmit(formName: string) {
   w.gtag("event", "seller_cma_submit", { form_name: formName });
 }
 
-export const money = (n: number) =>
-  "$" + Math.round(n).toLocaleString("en-US");
+export const money = (n: number) => {
+  const rounded = Math.round(n);
+  if (rounded === 0) return "$0";
+  const abs = Math.abs(rounded).toLocaleString("en-US");
+  return rounded < 0 ? `-$${abs}` : `$${abs}`;
+};

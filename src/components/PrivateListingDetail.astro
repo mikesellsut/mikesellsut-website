@@ -17,10 +17,10 @@ const { listing, photos } = Astro.props;
 const base = `${portfolioBase}/${listing.mls}`;
 const hero = photos[0];
 const total = photos.length;
-const address = `${listing.street}, ${listing.town}, ${listing.stateZip}`;
+const address = `${listing.street}, ${listing.county} County`;
 const mapQuery = listing.mapQuery;
-const aerialEmbed = `https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&hl=en&t=k&z=16&output=embed`;
-const aerialLink = `https://www.google.com/maps?q=${encodeURIComponent(mapQuery)}&t=k&z=16`;
+const aerialEmbed = `https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&hl=en&t=k&z=11&output=embed`;
+const aerialLink = `https://www.google.com/maps?q=${encodeURIComponent(mapQuery)}&t=k&z=11`;
 const mailSubject = encodeURIComponent(`${listing.title} (MLS #${listing.mls})`);
 
 const jumps = [
@@ -37,7 +37,7 @@ const jumps = [
 <BaseLayout
   title={listing.title}
   exactTitle={true}
-  description={`${listing.statusLabel} listing for ${address}, presented by Mike Price, REALTOR®, Heritage Realty Group. MLS #${listing.mls} asks $${listing.price.toLocaleString("en-US")} for the ${listing.sqft.toLocaleString("en-US")} sq ft ${listing.kind.toLowerCase()} on ${listing.acres} acres.`}
+  description={`${listing.statusLabel} listing in ${address}, presented by Mike Price, REALTOR®, Heritage Realty Group. MLS #${listing.mls} asks $${listing.price.toLocaleString("en-US")} for the ${listing.sqft.toLocaleString("en-US")} sq ft ${listing.kind.toLowerCase()} on ${listing.acres} acres.`}
   image={`${base}/photos/${hero[0]}`}
   noindex={true}
 >
@@ -252,7 +252,7 @@ const jumps = [
     <div class="max-w-6xl mx-auto text-xs text-navy/60 leading-relaxed space-y-2">
       <p>Listing photos and listing data: UtahRealEstate.com, MLS #{listing.mls}. Copyright © UtahRealEstate.com. All rights reserved. Watermarks on the photos are the source marks.</p>
       {listing.notes.map((note) => <p>{note}</p>)}
-      <p>Acreage, water, septic, access, and zoning are subject to the documents.</p>
+      <p>Information deemed reliable but not guaranteed. Acreage, water, septic, access, and zoning are subject to the documents.</p>
       <p>Listing courtesy of {listing.brokerage}.</p>
     </div>
   </section>

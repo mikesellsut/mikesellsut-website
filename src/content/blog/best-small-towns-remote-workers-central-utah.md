@@ -16,11 +16,11 @@ I have helped a growing number of remote workers relocate from the Wasatch Front
 
 **The best overall pick for most remote workers.**
 
-Ephraim is consistently my first recommendation for remote workers who want community without isolation. Snow College — one of Utah's most affordable and well-regarded two-year colleges — keeps the town younger, more diverse, and more culturally active than most rural Utah towns.
+Ephraim is consistently my first recommendation for remote workers who want community without isolation. Snow College — one of Utah's most affordable and well-regarded two-year colleges — brings lectures, performances, and steadier rental demand than most rural Utah towns.
 
 **What makes it work for remote workers:**
 - A real (if small) downtown with coffee shops, restaurants, and local businesses — you can walk to get coffee, which matters more than people expect when you work from home
-- Snow College brings events, lectures, performances, and a younger demographic that keeps the town from feeling sleepy
+- Snow College brings events, lectures, performances, and campus events that keep the town from feeling sleepy
 - Strong sense of community without the insular feeling of smaller, more isolated towns
 - Mountain access within 30 minutes — [Skyline Drive](/cabins) and the Wasatch Plateau are the backdrop to daily life
 - A growing community of remote workers and creative professionals, so you are not the only person in town who works from a laptop
@@ -73,7 +73,7 @@ Nephi is the only town in my territory where you can realistically commute to Pr
 **What makes it work for remote workers:**
 - **Commute option:** The I-15 access to Utah County and Salt Lake City is genuine. Many Nephi residents work hybrid schedules — remote most days, in the office one or two days a week
 - **Newest housing stock:** Nephi has more new construction than any other town I cover. If you want a modern home without a renovation project, this is the best selection
-- **Growing, younger population:** The commute advantage has attracted a wave of younger families and professionals, giving the town more energy and growth than some of the quieter Central Utah communities
+- **Growing town:** The commute advantage has brought more hybrid workers and new construction than some quieter Central Utah towns, so Nephi feels busier and is growing faster
 - **Mt. Nebo access:** The Nebo Loop scenic byway and the surrounding mountains offer spectacular recreation within minutes of town
 
 **Housing:** The strongest selection of newer homes, including recent subdivisions. The commute premium means prices are higher than other Central Utah towns but still dramatically below Utah County. [USDA financing](/blog/usda-rural-development-loans-central-utah) may be available in parts of the Nephi area.
@@ -155,7 +155,7 @@ One thing remote workers underestimate is the social isolation of working from h
 - **Richfield** has some restaurant and café options where you can work
 - **Most other towns** have very limited public spaces for working — you will be working from home, and your social connections will need to be intentional
 
-Consider how important daily social interaction is to you. Some remote workers thrive in rural isolation; others need more regular human contact. Building community takes effort in a new small town, and it happens through church, school, community events, and neighbor relationships rather than chance encounters at a coworking space.
+Consider how important daily social interaction is to you. Some remote workers thrive in rural isolation; others need more regular human contact. Building community takes effort in a new small town, and it happens through school events, town gatherings, clubs, and neighbors rather than chance encounters at a coworking space.
 
 ### Healthcare Access
 - **Richfield** has the best healthcare access with Sevier Valley Hospital
@@ -186,6 +186,6 @@ From Nephi, about an hour — workable for weekly or occasional trips. From Sanp
 The savings are substantial — for most buyers, significantly more home and land for the same budget, and often enough savings to reduce or eliminate a mortgage entirely. The specific numbers depend on what you're comparing, but the [cost comparison with Utah County](/blog/utah-county-vs-central-utah-cost-comparison) makes the gap clear.
 
 ### What about the social side of living in a small town as a remote worker?
-This is an adjustment. Small towns do not have the casual social infrastructure (coworking spaces, varied coffee shops, meetup groups) that cities offer. Community building is more intentional — through church, school involvement, community events, and neighbor relationships. Some remote workers love the quiet; others find it isolating. Be honest with yourself about what you need.
+This is an adjustment. Small towns do not have the casual social infrastructure (coworking spaces, varied coffee shops, meetup groups) that cities offer. Community building is more intentional — through school involvement, town events, local clubs, and neighbors. Some remote workers love the quiet; others find it isolating. Be honest with yourself about what you need.
 
 If remote work is what makes this move possible, [let's talk about what you actually need day-to-day](/contact) — I can tell you honestly which of these towns fits your lifestyle and which properties within them are worth looking at.

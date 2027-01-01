@@ -2,6 +2,7 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import FAQAccordion from "../../components/FAQAccordion.astro";
+import FormConsent from "../../components/FormConsent.astro";
 import "../../styles/tools.css";
 
 const caveat =
@@ -263,6 +264,7 @@ const schema = {
           <label class="t-label" for="cc-msg">Message</label>
           <textarea id="cc-msg" name="message" rows="3">Send me land/cabins that fit this budget</textarea>
         </div>
+        <FormConsent idPrefix="cabin-cost" sms={true} variant="tool" />
         <button type="submit" class="t-btn t-btn-primary" id="cc-submit">Send me properties in this budget</button>
         <p class="t-success" id="cc-thanks" hidden style="margin-top:1rem">Got it — Mike will send a few that fit.</p>
       </form>

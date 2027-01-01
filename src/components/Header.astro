@@ -68,6 +68,7 @@ const isActive = (href: string) => {
         class="lg:hidden relative z-50 flex flex-col items-center justify-center w-10 h-10 space-y-1.5 group"
         aria-label="Toggle navigation menu"
         aria-expanded="false"
+        aria-controls="mobile-menu"
       >
         <span
           class="block w-6 h-0.5 bg-white transition-all duration-300 origin-center"
@@ -89,6 +90,7 @@ const isActive = (href: string) => {
   <div
     id="mobile-menu"
     class="fixed inset-0 z-40 bg-navy/[0.98] overflow-y-auto transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden"
+    hidden
   >
     <!-- min-h-full + justify-center keeps the menu centered, but lets it
          scroll from the top on short screens instead of clipping. -->
@@ -127,31 +129,47 @@ const isActive = (href: string) => {
   const bot = document.getElementById("hamburger-bot");
   let isOpen = false;
 
-  btn?.addEventListener("click", () => {
-    isOpen = !isOpen;
-    btn.setAttribute("aria-expanded", String(isOpen));
+  const setOpen = (open: boolean) => {
+    isOpen = open;
+    btn?.setAttribute("aria-expanded", String(isOpen));
+    btn?.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Toggle navigation menu");
 
     if (isOpen) {
+      menu?.removeAttribute("hidden");
       menu?.classList.remove("translate-x-full");
       menu?.classList.add("translate-x-0");
       top?.classList.add("rotate-45", "translate-y-2");
       mid?.classList.add("opacity-0");
       bot?.classList.add("-rotate-45", "-translate-y-2");
       document.body.style.overflow = "hidden";
+      const firstLink = menu?.querySelector<HTMLElement>("a");
+      firstLink?.focus();
     } else {
       menu?.classList.add("translate-x-full");
       menu?.classList.remove("translate-x-0");
+      menu?.setAttribute("hidden", "");
       top?.classList.remove("rotate-45", "translate-y-2");
       mid?.classList.remove("opacity-0");
       bot?.classList.remove("-rotate-45", "-translate-y-2");
       document.body.style.overflow = "";
+    }
+  };
+
+  btn?.addEventListener("click", () => {
+    setOpen(!isOpen);
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && isOpen) {
+      setOpen(false);
+      btn?.focus();
     }
   });
 
   // Close menu when clicking a link
   menu?.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
-      if (isOpen) btn?.click();
+      if (isOpen) setOpen(false);
     });
   });
 </script>

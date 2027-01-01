@@ -28,7 +28,7 @@ Whether you're standing on Main Street in Manti looking up at the historic templ
 
 ## Affordable Living — For Real
 
-While the median home price along the Wasatch Front has climbed well beyond what many families can afford, Sanpete County remains remarkably accessible. Here's what that looks like practically:
+While the median home price along the Wasatch Front has climbed well beyond what many budgets can manage, Sanpete County remains remarkably accessible. Here's what that looks like practically:
 
 **Housing:** A solid three-bedroom, two-bathroom home in Ephraim, Manti, or Mt. Pleasant costs a fraction of what you'd pay for a comparable home in Provo, Orem, or Salt Lake City. The difference is not marginal — it is significant enough to fundamentally change your financial picture.
 
@@ -48,9 +48,9 @@ The county seat and the heart of Sanpete County. The Manti Temple sits on the hi
 **For buyers:** A mix of historic homes (some dating to the 1800s) and newer construction. Properties near downtown offer walkability; properties on the edges offer more land. The temple and the historic character give Manti a visual identity that attracts buyers who value aesthetics and history.
 
 ### Ephraim
-A college town with the energy to match. Snow College — one of Utah's most affordable and well-regarded colleges — keeps Ephraim younger, more diverse, and more culturally active than most rural Utah towns. There is a real coffee-shop-and-downtown culture, community events throughout the year, and a social energy that makes this the [top recommendation for remote workers](/blog/best-small-towns-remote-workers-central-utah) moving to the area.
+A college town with the energy to match. Snow College — one of Utah's most affordable and well-regarded colleges — brings campus events, a downtown, and steadier rental demand than most rural Utah towns. There is a real coffee-shop-and-downtown culture, community events throughout the year, and a social energy that makes this the [top recommendation for remote workers](/blog/best-small-towns-remote-workers-central-utah) moving to the area.
 
-**For buyers:** The most active real estate market in Sanpete County. Properties near Snow College appeal to investors (student rentals) and families alike. The downtown core has walkability, and properties with acreage are available on the outskirts. Well-priced homes move quickly here.
+**For buyers:** The most active real estate market in Sanpete County. Properties near Snow College appeal to investors looking at student rentals, and to buyers who want a downtown lot or acreage on the edge of town. The downtown core has walkability, and properties with acreage are available on the outskirts. Well-priced homes move quickly here.
 
 ### Spring City
 One of Utah's best-preserved pioneer towns, and a genuine hidden gem within the hidden gem. Artists and creative professionals have been drawn here for decades, and the annual Spring City Arts Tour is a highlight of the local calendar. The streetscapes, historic architecture, and quiet beauty create a sense of place that is hard to find anywhere in Utah.
@@ -94,7 +94,7 @@ The best part? You will not be fighting crowds. Unlike the Wasatch Front, where 
 
 Here's the thing about best-kept secrets: they don't stay secret forever.
 
-Over the past several years, Sanpete County has seen growing interest from buyers who are priced out of the Wasatch Front, [remote workers](/blog/best-small-towns-remote-workers-central-utah) who can live anywhere, retirees looking for a peaceful place to settle down, and [out-of-state buyers](/blog/buying-land-home-utah-sight-unseen-out-of-state) discovering what locals have known for generations.
+Over the past several years, Sanpete County has seen growing interest from buyers who are priced out of the Wasatch Front, [remote workers](/blog/best-small-towns-remote-workers-central-utah) who can live anywhere, buyers looking for lower housing costs and quieter towns, and [out-of-state buyers](/blog/buying-land-home-utah-sight-unseen-out-of-state) discovering what locals have known for generations.
 
 **What this means for buyers:**
 - Well-priced homes — especially under $300,000 — move quickly. Be prepared with [pre-approval](/blog/conventional-vs-fha-vs-usda-central-utah) before you start looking.
@@ -117,7 +117,7 @@ If you value community, affordability, natural beauty, and a pace of life that l
 - You are priced out of the Wasatch Front and want to own rather than rent
 - You value outdoor recreation, space, and quiet over proximity to urban amenities
 - You want a genuine small-town community where people know each other
-- You are retiring and want your savings to stretch further in a beautiful place
+- You want lower housing costs and more outdoor access without a Wasatch Front price tag
 - You are interested in [homesteading, gardening, or keeping animals](/blog/buying-acreage-homesteading-central-utah)
 
 **Think twice if:**
@@ -132,8 +132,8 @@ I've been working in Central Utah real estate for 20 years, and I've watched thi
 
 ## Frequently Asked Questions
 
-### Is Sanpete County a good place to live for families?
-Yes. Towns like Manti, Ephraim, Mt. Pleasant, and Spring City are close-knit communities with real downtowns, smaller school class sizes, strong community ties, and a slower pace of life than the Wasatch Front — while still being within a couple hours of Salt Lake City or Provo for occasional trips.
+### What is day-to-day living like in Sanpete County towns?
+Manti, Ephraim, Mt. Pleasant, and Spring City have real downtowns, local schools, and a slower pace than the Wasatch Front, while still being within a couple hours of Salt Lake City or Provo.
 
 ### How much does a home cost in Sanpete County compared to Salt Lake or Utah County?
 Sanpete County homes typically sell for a significant fraction less than comparable Wasatch Front properties. The gap is most dramatic for homes with land — what costs $500,000+ in Utah County might be $250,000 to $350,000 in Sanpete for equivalent square footage with more acreage.

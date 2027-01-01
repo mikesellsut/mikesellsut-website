@@ -96,7 +96,7 @@ After working with homesteading buyers for years, here's what I look for in a pr
 - **Reasonable proximity to supplies** — feed stores, hardware, veterinary services
 - **Southern or southeastern exposure** for gardening and solar potential
 - **Existing infrastructure** (well, septic, fencing, outbuildings) that saves you development costs
-- **Realistic acreage** for your goals — many homesteaders find that 5 to 20 acres is the sweet spot for a family operation
+- **Realistic acreage** for your goals — many homesteaders find that 5 to 20 acres is enough for a house, a garden, and a small livestock setup without becoming a full commercial farm
 
 ## Frequently Asked Questions
 

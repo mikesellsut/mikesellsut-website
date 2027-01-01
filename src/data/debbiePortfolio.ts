@@ -1,6 +1,6 @@
 // Private portfolio for Debbie Hennessy. Facts are from the public
 // UtahRealEstate.com listing pages fetched November 12, 2026, plus the
-// county notes already published on the Clements Lane page for MLS 2184160.
+// county notes already published on the North Fairview area page for MLS 2184160.
 // Not linked from the public site.
 import photoManifest from "./debbiePhotos.json";
 
@@ -59,8 +59,8 @@ export const listings: PortfolioListing[] = [
   {
     mls: "2159371",
     statusLabel: "Active",
-    title: "Corral Road, Scofield",
-    street: "1933 N Corral Rd",
+    title: "Scofield Mountain Home area, Carbon County",
+    street: "Scofield Mountain Home area",
     town: "Scofield",
     stateZip: "UT 84526",
     county: "Carbon",
@@ -72,7 +72,7 @@ export const listings: PortfolioListing[] = [
     kind: "Cabin",
     hook: "1999 log cabin on 0.44 acres in Scofield Mountain Home, west of Scofield Reservoir. Snow-packed access is by ATV or tracked vehicle.",
     summary: [
-      "MLS #2159371 asks $699,900 for a 1999 cabin at 1933 N Corral Rd in Scofield, Carbon County. The listing places it in Scofield Mountain Home, west of Scofield Reservoir.",
+      "MLS #2159371 asks $699,900 for a 1999 cabin in the Scofield Mountain Home area of Scofield, Carbon County. The listing places it in Scofield Mountain Home, west of Scofield Reservoir.",
       "The public header counts 4 bedrooms and 4 baths, and 3,048 sq ft. The floor breakdown is 2 bedrooms on the main floor and 2 in the basement, with a loft on the upper floor. Baths on that breakdown are 1 half on the upper floor, 1 full and 1 three-quarter on the main floor, and 1 full in the basement. The remarks say 3.5 baths. The remarks also say the square footage is a courtesy estimate and the buyer should measure it.",
       "Access on snow-packed roads is by ATV or tracked vehicle. The lot field marks the road unpaved. The remarks say the cabin is about 90 minutes from Utah County and about 2 hours from Salt Lake City.",
     ],
@@ -122,7 +122,7 @@ export const listings: PortfolioListing[] = [
       {
         title: "Land, zoning, and access",
         rows: [
-          ["Address", "1933 N Corral Rd, Scofield, UT 84526"],
+          ["Area", "Scofield Mountain Home area, Carbon County"],
           ["County", "Carbon"],
           ["Subdivision", "Scofield Mountain Home, west of Scofield Reservoir"],
           ["Lot size", "0.44 acres"],
@@ -207,7 +207,7 @@ export const listings: PortfolioListing[] = [
       "Get the share, spring, and well documents, and the HOA water arrangement. Confirm the septic, the $550 yearly HOA, and the $100 change fee.",
     ],
     brokerage: "Equity Real Estate (Prosper Group)",
-    mapQuery: "1933 N Corral Rd, Scofield, UT 84526",
+    mapQuery: "Scofield Mountain Home area, Carbon County",
     sources: [ure("2159371")],
     notes: [
       "The remarks say square footage is a courtesy estimate only, and that the buyer should get an independent measurement.",
@@ -217,7 +217,7 @@ export const listings: PortfolioListing[] = [
     mls: "2173563",
     statusLabel: "Active",
     title: "Whispering Pines III, Mt. Pleasant",
-    street: "14350 N 11550 E",
+    street: "Whispering Pines III area",
     town: "Mt. Pleasant",
     stateZip: "UT 84647",
     county: "Sanpete",
@@ -229,7 +229,7 @@ export const listings: PortfolioListing[] = [
     kind: "Cabin",
     hook: "2001 log cabin on 2 acres in Whispering Pines III. The remarks say year-round access. The road is unpaved, and the community is gated.",
     summary: [
-      "MLS #2173563 asks $695,000 for a 2001 log cabin at 14350 N 11550 E, Mt. Pleasant, Sanpete County. The remarks place it in Whispering Pines III and say access is year-round.",
+      "MLS #2173563 asks $695,000 for a 2001 log cabin at Whispering Pines III area, Mt. Pleasant, Sanpete County. The remarks place it in Whispering Pines III and say access is year-round.",
       "The public header counts 4 bedrooms, 3 baths, and 2,960 sq ft. The floor list is 2 bedrooms upstairs, 1 on the main floor, and 1 in the basement. Baths are 1 three-quarter upstairs, and 1 full and 1 half on the main floor. The remarks say 2.5 baths.",
       "The remarks list a ramp, a wide stairway, 3-foot interior doors, an accessible primary bath, and sidewalks to the bowery and fire pit. They also list a storage shed, a woodshed, and two 1,000-gallon propane tanks.",
     ],
@@ -279,7 +279,7 @@ export const listings: PortfolioListing[] = [
       {
         title: "Land, zoning, and access",
         rows: [
-          ["Address", "14350 N 11550 E, Mt. Pleasant, UT 84647"],
+          ["Area", "Whispering Pines III area, Sanpete County"],
           ["County", "Sanpete"],
           ["Community", "Whispering Pines III, in the remarks"],
           ["Lot size", "2.00 acres"],
@@ -358,20 +358,20 @@ export const listings: PortfolioListing[] = [
       },
     ],
     steps: [
-      "Confirm year-round access on 11550 East, and what the gate does in winter.",
+      "Confirm year-round access on the Whispering Pines road, and what the gate does in winter.",
       "Read the water-right and spring documents. Natural gas is listed as not available. Confirm the two propane tanks and the septic.",
       "Walk the ramp, door widths, and primary bath if access is part of the decision. Match the 3-bath header to the 2.5-bath remark.",
     ],
     brokerage: "Century 21 Essentials Realty",
-    mapQuery: "14350 N 11550 E, Mt Pleasant, UT 84647",
+    mapQuery: "Whispering Pines III area, Sanpete County",
     sources: [ure("2173563")],
     notes: [],
   },
   {
     mls: "2184160",
     statusLabel: "Active",
-    title: "Clements Lane, Fairview",
-    street: "25800 N Clements Ln",
+    title: "North Fairview area, Sanpete County",
+    street: "North Fairview area",
     town: "Fairview",
     stateZip: "UT 84629",
     county: "Sanpete",
@@ -381,9 +381,9 @@ export const listings: PortfolioListing[] = [
     sqft: 4490,
     acres: "3.02",
     kind: "Single family",
-    hook: "1986 house on 3.02 acres at the end of Clements Lane. The listing states a well, a spring, and three Gooseberry irrigation shares.",
+    hook: "1986 house on 3.02 acres at the end of the north Fairview road. The listing states a well, a spring, and three Gooseberry irrigation shares.",
     summary: [
-      "The house sits at the end of Clements Lane, north of Fairview, in Sanpete County. MLS #2184160 asks $849,000. The price was $899,000 when it came on the market September 9, 2026, and dropped to $849,000 on September 28.",
+      "The house sits at the end of the north Fairview road, north of Fairview, in Sanpete County. MLS #2184160 asks $849,000. The price was $899,000 when it came on the market September 9, 2026, and dropped to $849,000 on September 28.",
       "Built in 1986. Brick and cedar. Three bedrooms and two full baths on the finished floors, and a full unfinished basement. The listing total is 4,490 sq ft. Finished area above grade is 3,017 sq ft. Garage capacity is three, with a separate one-car garage in the remarks.",
       "Read the water before the finishes. The remarks state a new well and three shares of Gooseberry irrigation. The feature list also marks a spring. Power, gas, and water are listed as connected. Sewer is a septic tank.",
     ],
@@ -391,7 +391,7 @@ export const listings: PortfolioListing[] = [
       ["Asking price", "$849,000. Reduced from $899,000 on September 28, 2026."],
       ["Acreage", "3.02 acres. Parcel 00021021X4."],
       ["Water", "Well, spring, and 3 Gooseberry shares, as the listing states them."],
-      ["Access", "End of Clements Lane. The listing marks the road unpaved."],
+      ["Access", "End of the north Fairview road. The listing marks the road unpaved."],
     ],
     pillars: [
       {
@@ -404,7 +404,7 @@ export const listings: PortfolioListing[] = [
       },
       {
         title: "Utilities and access",
-        copy: "Power and gas are listed as connected. Sewer is a septic tank. Heat is electric, forced air, heat pump, propane, and wood. Cooling is central air. The public road centerline for Clements Lane ends at this parcel. The road is unpaved.",
+        copy: "Power and gas are listed as connected. Sewer is a septic tank. Heat is electric, forced air, heat pump, propane, and wood. Cooling is central air. The public road centerline for the north Fairview road ends at this parcel. The road is unpaved.",
       },
     ],
     improvements: [
@@ -434,7 +434,7 @@ export const listings: PortfolioListing[] = [
       {
         title: "Land, zoning, and access",
         rows: [
-          ["Address", "25800 N Clements Ln, Fairview, UT 84629"],
+          ["Area", "North Fairview area, Sanpete County"],
           ["County", "Sanpete"],
           ["MLS area", "Fairview; Thistle; Mt. Pleasant"],
           ["Neighborhood", "MORROW"],
@@ -444,7 +444,7 @@ export const listings: PortfolioListing[] = [
           ["Lot", "Partial fence, unpaved road, partial auto sprinkler, gradual slope, mountain view, valley view, wooded"],
           ["Landscape", "Partial landscaping, mature trees"],
           ["Use", "Horse property. Animal rights are stated in the remarks."],
-          ["Road", "Clements Lane, unpaved. The mapped centerline ends at this parcel."],
+          ["Road", "Unpaved road in the North Fairview area. The mapped centerline ends at this parcel."],
         ],
       },
       {
@@ -530,7 +530,7 @@ export const listings: PortfolioListing[] = [
       "Match parcel 00021021X4 to the project. The listing acreage is 3.02. Listing zoning carried on the existing page is single-family and agricultural. Terms are cash or conventional.",
     ],
     brokerage: "Equity Real Estate (Utah)",
-    mapQuery: "25800 N Clements Ln, Fairview, UT 84629",
+    mapQuery: "North Fairview area, Sanpete County",
     sources: [
       ure("2184160"),
       {
@@ -546,7 +546,7 @@ export const listings: PortfolioListing[] = [
     mls: "2189454",
     statusLabel: "Active",
     title: "Legacy Mountain #7, Fairview",
-    street: "22432 N 13010 E #7",
+    street: "Legacy Mountain area",
     town: "Fairview",
     stateZip: "UT 84629",
     county: "Sanpete",
@@ -558,7 +558,7 @@ export const listings: PortfolioListing[] = [
     kind: "Cabin",
     hook: "2005 log cabin on 5 acres in gated Legacy Mountain. The remarks say winter access may take a snow machine.",
     summary: [
-      "MLS #2189454 asks $850,000 for a 2005 log cabin at 22432 N 13010 E #7, Fairview, Sanpete County. The remarks place it at the end of a mountain in gated Legacy Mountain, above Mt. Pleasant.",
+      "MLS #2189454 asks $850,000 for a 2005 log cabin in the Legacy Mountain area, Fairview, Sanpete County. The remarks place it at the end of a mountain in gated Legacy Mountain, above Mt. Pleasant.",
       "The public header counts 5 bedrooms, 4 baths, and 4,336 sq ft on three levels. The floor list is 2 bedrooms on the top floor, 2 on the middle floor, and 1 on the lowest floor, with 3 full baths and 1 half bath. The remarks say 3.5 baths. Two kitchens are listed.",
       "The utility, lot, and landscape fields on the public page are blank. The remarks say water is connected, power is connected through Mt. Pleasant City, and propane is the fuel. They also say winter access may require a snow machine, and that the cabin is furnished.",
     ],
@@ -608,7 +608,7 @@ export const listings: PortfolioListing[] = [
       {
         title: "Land, zoning, and access",
         rows: [
-          ["Address", "22432 N 13010 E #7, Fairview, UT 84629"],
+          ["Area", "Legacy Mountain area, Sanpete County"],
           ["County", "Sanpete"],
           ["Community", "Legacy Mountain, gated, in the remarks"],
           ["Lot size", "5.00 acres"],
@@ -692,7 +692,7 @@ export const listings: PortfolioListing[] = [
       "Walk both kitchens and the bunk room. Match the 4-bath header to the 3 full and 1 half on the floor list.",
     ],
     brokerage: "The Agency Salt Lake City (Nephi)",
-    mapQuery: "22432 N 13010 E, Fairview, UT 84629",
+    mapQuery: "Legacy Mountain area, Sanpete County",
     sources: [ure("2189454")],
     notes: [
       "Lot, landscape, water, and utility fields are blank on the public listing page. Water, power, and propane above are from the remarks only.",
@@ -701,8 +701,8 @@ export const listings: PortfolioListing[] = [
   {
     mls: "2186733",
     statusLabel: "Active",
-    title: "14125 East, Fairview",
-    street: "23000 N 14125 E",
+    title: "Legacy Mountain area, Sanpete County",
+    street: "Legacy Mountain area",
     town: "Fairview",
     stateZip: "UT 84629",
     county: "Sanpete",
@@ -714,7 +714,7 @@ export const listings: PortfolioListing[] = [
     kind: "Cabin",
     hook: "2003 log cabin on 4.63 wooded acres in Legacy Mountain. Garage capacity on the listing is 0. The remarks mention two 1,000-gallon backup water tanks.",
     summary: [
-      "MLS #2186733 asks $600,000 for a 2003 log cabin at 23000 N 14125 E, Fairview, Sanpete County. The remarks place it in Legacy Mountain, on 4.63 wooded acres.",
+      "MLS #2186733 asks $600,000 for a 2003 log cabin in the Legacy Mountain area, Fairview, Sanpete County. The remarks place it in Legacy Mountain, on 4.63 wooded acres.",
       "The public header counts 3 bedrooms, 2 baths, and 2,600 sq ft. The floor list is 1 bedroom on the main floor and 2 in the basement, with 1 full bath on each of those floors. Main floor and basement are each 1,300 sq ft.",
       "The public interior-feature list is blank, and the included-items list is blank. The remarks mention a pellet stove and a wood stove, a wraparound deck, a gated driveway, and two 1,000-gallon underground backup water tanks. Garage capacity is 0.",
     ],
@@ -763,7 +763,7 @@ export const listings: PortfolioListing[] = [
       {
         title: "Land, zoning, and access",
         rows: [
-          ["Address", "23000 N 14125 E, Fairview, UT 84629"],
+          ["Area", "Legacy Mountain area, Sanpete County"],
           ["County", "Sanpete"],
           ["Community", "Legacy Mountain, in the remarks"],
           ["Lot size", "4.63 acres"],
@@ -841,7 +841,7 @@ export const listings: PortfolioListing[] = [
       "The interior-feature list is blank. Confirm heat, the pellet stove, the wood stove, and what is included.",
     ],
     brokerage: "Realtypath LLC (Innovate)",
-    mapQuery: "23000 N 14125 E, Fairview, UT 84629",
+    mapQuery: "Legacy Mountain area, Sanpete County",
     sources: [ure("2186733")],
     notes: [
       "The public interior-feature list and the included-items list are blank. Stoves and backup tanks above are from the remarks.",
@@ -851,7 +851,7 @@ export const listings: PortfolioListing[] = [
     mls: "2192213",
     statusLabel: "Active",
     title: "Fairview Heights, Fairview",
-    street: "24560 N 11929 E",
+    street: "Fairview Heights area",
     town: "Fairview",
     stateZip: "UT 84629",
     county: "Sanpete",
@@ -863,7 +863,7 @@ export const listings: PortfolioListing[] = [
     kind: "Single family",
     hook: "1995 house on 0.93 acres in Fairview Heights, with a heated pool. Gas, power, sewer, and water are listed as connected.",
     summary: [
-      "MLS #2192213 asks $650,000 for a 1995 house at 24560 N 11929 E, Fairview, Sanpete County. The remarks place it in Fairview Heights.",
+      "MLS #2192213 asks $650,000 for a 1995 house in the Fairview Heights area, Fairview, Sanpete County. The remarks place it in Fairview Heights.",
       "The public header counts 4 bedrooms, 4 baths, and 3,740 sq ft. The floor list is 3 bedrooms upstairs and 1 in the basement, with 2 full baths upstairs, 1 half bath on the main floor, and 1 three-quarter bath in the basement. The basement is 90% finished. A second kitchen and a basement apartment are on the feature list.",
       "The public page does not include an exterior-feature list or an HOA section. The remarks mention a heated pool with a Kick A cover, an attached two-car garage, and RV parking. Utilities are gas, power, sewer, and water, all connected.",
     ],
@@ -911,7 +911,7 @@ export const listings: PortfolioListing[] = [
       {
         title: "Land, zoning, and access",
         rows: [
-          ["Address", "24560 N 11929 E, Fairview, UT 84629"],
+          ["Area", "Fairview Heights area, Sanpete County"],
           ["County", "Sanpete"],
           ["Area in the remarks", "Fairview Heights"],
           ["Lot size", "0.93 acres"],
@@ -988,7 +988,7 @@ export const listings: PortfolioListing[] = [
       "Ask how the basement kitchen and the basement-apartment feature are permitted, and confirm the irrigation shares transfer.",
     ],
     brokerage: "Coldwell Banker Realty (Park City-Newpark)",
-    mapQuery: "24560 N 11929 E, Fairview, UT 84629",
+    mapQuery: "Fairview Heights area, Sanpete County",
     sources: [ure("2192213")],
     notes: [
       "The public listing page has no exterior-feature list and no HOA section. Pool, garage, and RV parking above are from the remarks.",
@@ -999,8 +999,8 @@ export const listings: PortfolioListing[] = [
     statusLabel: "Active T/C",
     statusNote:
       "Active T/C means the listing is under contract with a time clause, and it stays on the market so other offers can be made. It is still an on-market status.",
-    title: "14330 North, Mt. Pleasant",
-    street: "11741 E 14330 N",
+    title: "Mt. Pleasant mountain area, Sanpete County",
+    street: "Mt. Pleasant mountain area",
     town: "Mt. Pleasant",
     stateZip: "UT 84647",
     county: "Sanpete",
@@ -1012,7 +1012,7 @@ export const listings: PortfolioListing[] = [
     kind: "Single family",
     hook: "2019 house on 1 acre in a gated community. The road is unpaved. Public status is Active T/C, so a contract is already in place.",
     summary: [
-      "MLS #2186050 asks $678,000 for a 2019 house at 11741 E 14330 N, Mt. Pleasant, Sanpete County. The public status is Active T/C. That means an offer has been accepted with a time clause, and the property stays on the market so other offers can be made.",
+      "MLS #2186050 asks $678,000 for a 2019 house in the Mt. Pleasant mountain area, Sanpete County. The public status is Active T/C. That means an offer has been accepted with a time clause, and the property stays on the market so other offers can be made.",
       "The public header counts 4 bedrooms, 3 baths, and 3,819 sq ft. The floor list is 3 bedrooms on the main floor and 1 upstairs, with 1 full bath on the main floor and 1 three-quarter and 1 half upstairs. A 212 sq ft loft is the third floor. The basement field says none, or a crawl space, 0% finished.",
       "The remarks mention new carpet, new LVP, a new water heater, a 1,000-gallon propane tank, a concrete septic tank, and a community pond. The lot road is unpaved. The community is gated. The remarks say the buyer should verify all of it.",
     ],
@@ -1062,7 +1062,7 @@ export const listings: PortfolioListing[] = [
       {
         title: "Land, zoning, and access",
         rows: [
-          ["Address", "11741 E 14330 N, Mt. Pleasant, UT 84647"],
+          ["Area", "Mt. Pleasant mountain area, Sanpete County"],
           ["County", "Sanpete"],
           ["Community", "Gated. The name is not on the public page."],
           ["Lot size", "1.00 acre"],
@@ -1145,7 +1145,7 @@ export const listings: PortfolioListing[] = [
       "Confirm the septic, the spring, the propane tank, and what the gated community maintains. The remarks say to verify all of it.",
     ],
     brokerage: "Rocky Mountain Realty",
-    mapQuery: "11741 E 14330 N, Mt Pleasant, UT 84647",
+    mapQuery: "Mt. Pleasant mountain area, Sanpete County",
     sources: [ure("2186050")],
     notes: [
       "Public status is Active T/C: under contract with a time clause, and still on the market for other offers.",
@@ -1154,8 +1154,8 @@ export const listings: PortfolioListing[] = [
   {
     mls: "2173571",
     statusLabel: "Active",
-    title: "11550 East #153, Mt. Pleasant",
-    street: "14355 N 11550 E #153",
+    title: "Mt. Pleasant mountain area, Sanpete County",
+    street: "Mt. Pleasant mountain area",
     town: "Mt. Pleasant",
     stateZip: "UT 84647",
     county: "Sanpete",
@@ -1167,7 +1167,7 @@ export const listings: PortfolioListing[] = [
     kind: "Single family",
     hook: "2022 house on 1 acre. The style field says Other. Gated, unpaved road, with culinary water and a well.",
     summary: [
-      "MLS #2173571 asks $890,000 for a 2022 house at 14355 N 11550 E #153, Mt. Pleasant, Sanpete County. The style field says Other. The public page does not name the community.",
+      "MLS #2173571 asks $890,000 for a 2022 house in the Mt. Pleasant mountain area, Sanpete County. The style field says Other. The public page does not name the community.",
       "The public header counts 6 bedrooms, 5 baths, and 3,990 sq ft. All 6 bedrooms are on the main floor. Baths on the floor list are 2 full, 1 three-quarter, and 1 half on the main floor, plus 1 full in the basement. The basement is partial and 100% finished, at 934 sq ft.",
       "The road is unpaved and the community is gated. Natural gas is not available. Heat is wood and in-floor radiant. Water is culinary and a well. The remarks mention a community reservoir.",
     ],
@@ -1217,7 +1217,7 @@ export const listings: PortfolioListing[] = [
       {
         title: "Land, zoning, and access",
         rows: [
-          ["Address", "14355 N 11550 E #153, Mt. Pleasant, UT 84647"],
+          ["Area", "Mt. Pleasant mountain area, Sanpete County"],
           ["County", "Sanpete"],
           ["Community", "Not named on the public page. The remarks mention a community reservoir."],
           ["Lot size", "1.00 acre"],
@@ -1298,7 +1298,7 @@ export const listings: PortfolioListing[] = [
       "Ask for the HOA documents. Dues are $650 a year, and the change fee is $1,000. The community is not named on the public page.",
     ],
     brokerage: "Century 21 Essentials Realty",
-    mapQuery: "14355 N 11550 E, Mt Pleasant, UT 84647",
+    mapQuery: "Mt. Pleasant mountain area, Sanpete County",
     sources: [ure("2173571")],
     notes: [],
   },
@@ -1306,7 +1306,7 @@ export const listings: PortfolioListing[] = [
     mls: "2178113",
     statusLabel: "Active",
     title: "Freedom Ranch, Mt. Pleasant",
-    street: "20015 N 12500 E #6",
+    street: "Freedom Ranch area",
     town: "Mt. Pleasant",
     stateZip: "UT 84647",
     county: "Sanpete",
@@ -1318,7 +1318,7 @@ export const listings: PortfolioListing[] = [
     kind: "Single family",
     hook: "1994 house on 5.86 acres in Freedom Ranch, a 16-lot gated community. The listing includes a shop, a barn, a well, and water right 65-4017.",
     summary: [
-      "MLS #2178113 asks $955,000 for a 1994 house at 20015 N 12500 E #6, Mt. Pleasant, Sanpete County. The remarks name it Freedom Ranch, a gated community of 16 lots.",
+      "MLS #2178113 asks $955,000 for a 1994 house in the Freedom Ranch area, Mt. Pleasant, Sanpete County. The remarks name it Freedom Ranch, a gated community of 16 lots.",
       "The public header counts 6 bedrooms, 4 baths, and 3,963 sq ft. The floor list is 1 bedroom on the main floor, 4 upstairs, and 1 in the basement. Baths are 2 full on the main floor, 1 full upstairs, and 1 three-quarter in the basement. The remarks say each of the four upstairs bedrooms has a loft. The basement is 95% finished, with its own entrance. The remarks say it could be used as an apartment.",
       "Horse property. The remarks mention a barn, a corral (the listing spells it coral), fields, and a shop of nearly 2,000 sq ft with three bay doors. Water right 65-4017 for 2 acre-feet is included, plus 1 share of North Creek water through the HOA, as the remarks state it. The field to the north is HOA open space, per the remarks.",
     ],
@@ -1368,7 +1368,7 @@ export const listings: PortfolioListing[] = [
       {
         title: "Land, zoning, and access",
         rows: [
-          ["Address", "20015 N 12500 E #6, Mt. Pleasant, UT 84647"],
+          ["Area", "Freedom Ranch area, Sanpete County"],
           ["County", "Sanpete"],
           ["Community", "Freedom Ranch. The remarks say 16 lots, gated."],
           ["Lot size", "5.86 acres"],
@@ -1457,7 +1457,7 @@ export const listings: PortfolioListing[] = [
       "Read the HOA documents for 16 lots. Dues are $50 a month. The field to the north is described as HOA open space.",
     ],
     brokerage: "Unity Group Real Estate LLC",
-    mapQuery: "20015 N 12500 E, Mt Pleasant, UT 84647",
+    mapQuery: "Freedom Ranch area, Sanpete County",
     sources: [ure("2178113")],
     notes: [
       "The remarks spell the corral as coral. Shop size, the water-right number, and the 16-lot count are from the remarks.",

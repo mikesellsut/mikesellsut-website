@@ -20,8 +20,8 @@ export interface SiteImage {
 export const siteImages: SiteImage[] = [
   {
     src: "/images/areas/ephraim-main-street-roys.jpg",
-    alt: "Main Street in Ephraim, Utah at night, with the neon sign of Roy's Pizza on a historic brick storefront",
-    credit: { title: "Ephraim Main Street at night", author: "Photo by Jackson", license: "All rights reserved", modified: "resized" },
+    alt: "Main Street in Ephraim, Utah, with brick storefronts, parked cars, and a mountain behind the downtown buildings",
+    credit: { title: "Ephraim utah 09-18-2010", author: "Ken Lund", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Ephraim_utah_09-18-2010.jpg", modified: "resized" },
   },
   {
     src: "/images/areas/manti-valley-temple-hill.jpg",
@@ -164,6 +164,46 @@ export const siteImages: SiteImage[] = [
     credit: { title: "Mt. Pleasant creek corridor and rural acreage", author: "Mike Price", license: "All rights reserved", modified: "resized" },
   },
   {
+    src: "/images/site/hero-horseshoe-mountain.jpg",
+    alt: "Green pasture and farm fields outside Moroni in the Sanpete Valley, Utah, with mountains on the horizon",
+    credit: { title: "Moroni pano", author: "Talshiarr (English Wikipedia)", license: "Public domain", sourceUrl: "https://commons.wikimedia.org/wiki/File:Moroni_pano.jpg", modified: "resized" },
+  },
+  {
+    src: "/images/areas/sanpete-county-sign.jpg",
+    alt: "Open sagebrush rangeland below juniper-covered foothills in western Sanpete County, Utah",
+    credit: { title: "Sanpete County foothills", author: "Mike Price", license: "All rights reserved", modified: "resized" },
+  },
+  {
+    src: "/images/areas/juab-mt-nebo.jpg",
+    alt: "Mount Nebo rising above the Juab Valley, seen from Interstate 15 near Nephi, Utah",
+    credit: { title: "Mount Nebo from Interstate 15 Near Nephi, Utah", author: "Ken Lund", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Mount_Nebo_from_Interstate_15_Near_Nephi,_Utah.jpg", modified: "resized" },
+  },
+  {
+    src: "/images/areas/juab-nebo-2.jpg",
+    alt: "Mount Nebo peak seen from Salem, Utah",
+    credit: { title: "Mount Nebo peak from Salem", author: "An Errant Knight", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Mount_Nebo_peak_from_Salem.JPG", modified: "resized" },
+  },
+  {
+    src: "/images/areas/juab-nebo-3.jpg",
+    alt: "Aerial view of Mount Nebo and Utah Lake from the south",
+    credit: { title: "Mount Nebo and Utah Lake aerial", author: "Dicklyon", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Mount_Nebo_and_Utah_Lake_aerial.jpg", modified: "resized" },
+  },
+  {
+    src: "/images/areas/millard-meadow-hotsprings.jpg",
+    alt: "A clear hot-spring pool at Meadow Hot Springs in Millard County, Utah, with open fields and mountains behind",
+    credit: { title: "Meadow Hot Springs, DyeClan.com - panoramio", author: "The Dye Clan", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Meadow_Hot_Springs,_DyeClan.com_-_panoramio.jpg", modified: "resized" },
+  },
+  {
+    src: "/images/areas/millard-lynndyl-feedmill.jpg",
+    alt: "Utah State Route 132 running through open desert and mountain country between Nephi and Lynndyl",
+    credit: { title: "Utah State Route 132 between Nephi and Lynndyl", author: "Ken Lund", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Utah_State_Route_132_between_Nephi_and_Lynndyl.jpg", modified: "resized" },
+  },
+  {
+    src: "/images/areas/sevier-river.jpg",
+    alt: "The Sevier River flowing through a rocky canyon in Utah",
+    credit: { title: "Sevier River", author: "Ken Lund", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", sourceUrl: "https://commons.wikimedia.org/wiki/File:Sevier_River.jpg", modified: "resized" },
+  },
+  {
     src: "/images/areas/juab-mona-outbuilding-nebo.jpg",
     alt: "Detached wooden outbuilding and fenced pasture on rural acreage in Mona, Juab County, Utah, with Mount Nebo rising in the background",
     credit: { title: "Rural outbuilding and pasture in Mona with Mt. Nebo", author: "Mike Price", license: "All rights reserved", modified: "resized" },
@@ -175,3 +215,6 @@ const bySrc = new Map(siteImages.map((i) => [i.src, i]));
 /** Descriptive alt text for a known site photo, or the fallback. */
 export const imageAlt = (src: string | undefined, fallback: string): string =>
   (src && bySrc.get(src)?.alt) || fallback;
+
+export const imageCredit = (src: string | undefined) =>
+  (src && bySrc.get(src)?.credit) || undefined;

@@ -81,7 +81,7 @@ Central Utah schools are smaller, with smaller class sizes and communities that 
 
 **Snow College** in Ephraim (Sanpete County) offers associate degrees and some bachelor's programs, and is one of the most affordable colleges in the state. It's also a meaningful employer and community anchor.
 
-For families, smaller schools can be an advantage (more individual attention, tighter community) or a disadvantage (fewer specialized programs, fewer extracurricular options) depending on your priorities. I recommend visiting schools as part of your property search.
+Smaller schools can be an advantage (more individual attention, tighter community) or a disadvantage (fewer specialized programs, fewer extracurricular options) depending on your priorities. I recommend visiting schools as part of your property search.
 
 ## Healthcare
 
@@ -118,15 +118,15 @@ One of the most important differences that Utah County buyers often don't know a
 
 For a buyer who qualifies, USDA financing can mean buying a home in Central Utah with no down payment at all — compared to the 3.5% to 20% needed for an equivalent Utah County purchase. On a $300,000 home, that's $10,500 to $60,000 in down payment savings. For more on [how loan types compare in Central Utah](/blog/conventional-vs-fha-vs-usda-central-utah), see my financing guide.
 
-## Who This Move Makes Sense For
+## What tends to fit this move
 
 After helping many Utah County buyers make this transition, these profiles work best:
 
 - **Remote workers** who need internet but not a daily office commute — the housing savings can be dramatic and life-changing
 - **First-time buyers** who feel completely priced out of Utah County and want to own rather than rent indefinitely — especially those who qualify for [USDA 0% down financing](/blog/usda-rural-development-loans-central-utah)
 - **Buyers who value land and outdoor access** over proximity to retail and entertainment — if your weekends are about [hunting, fishing, and ATVs](/cabins) rather than malls and restaurants, Central Utah is a direct upgrade
-- **Retirees** looking to stretch retirement savings while enjoying a quieter pace of life
-- **Families prioritizing space** — yard for kids, room for animals, distance from traffic
+- **Buyers who want more house and land** for the same budget, and a quieter pace
+- **Buyers who want a larger yard, pasture for animals, and less traffic** than Utah County
 - **Commuters specifically willing to settle in Nephi** for the 45-minute drive to Provo — this is the one commutable option and it's a legitimate one
 - **[Homesteading-minded buyers](/blog/buying-acreage-homesteading-central-utah)** who want acreage for self-sufficiency at affordable prices
 
@@ -135,7 +135,7 @@ After helping many Utah County buyers make this transition, these profiles work 
 Being honest:
 - Buyers who need daily commute access to anywhere in Utah County beyond Nephi
 - People who would miss restaurant variety, nightlife, and urban amenities — if dining out is a significant part of your lifestyle, the adjustment is real
-- Families who need access to specialty medical care on a regular basis
+- Buyers who need regular specialty medical care in Provo or Salt Lake City
 - Buyers who are moving only because of price and don't genuinely want a rural lifestyle — the cheapest house is not a bargain if you are unhappy in it
 
 ## Frequently Asked Questions

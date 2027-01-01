@@ -10,9 +10,9 @@ import heritageLogo from "../../../assets/heritage-logo.png";
 
 const pageTitle = "Spring City - Wind Walker Ranch Properties";
 const base = "/p/tjudkc3l2lmeyu1f548ukd";
-const mapQuery = "11550 Pigeon Hollow Rd, Spring City, UT 84662";
-const aerialEmbed = `https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&hl=en&t=k&z=15&output=embed`;
-const aerialLink = `https://www.google.com/maps?q=${encodeURIComponent(mapQuery)}&t=k&z=15`;
+const mapQuery = "Pigeon Hollow area, Sanpete County";
+const aerialEmbed = `https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&hl=en&t=k&z=11&output=embed`;
+const aerialLink = `https://www.google.com/maps?q=${encodeURIComponent(mapQuery)}&t=k&z=11`;
 
 const photos: [string, number, number][] = [
   ["01.jpg", 1024, 681],
@@ -137,11 +137,7 @@ const improvements = [
 const sources = [
   {
     label: "UtahRealEstate.com MLS #2184902",
-    href: "https://www.utahrealestate.com/2184902/direction/11550++PIGEON+HOLLOW+RD/location/Spring+City+UT+84662",
-  },
-  {
-    label: "Compass listing",
-    href: "https://www.compass.com/homedetails/11550-Pigeon-Hollow-Rd-Spring-City-UT-84662/2851O9_pid/",
+    href: "https://www.utahrealestate.com/2184902",
   },
   {
     label: "SLC Homes listing",
@@ -162,7 +158,7 @@ const sources = [
       src={`${base}/photos/${hero[0]}`}
       width={hero[1]}
       height={hero[2]}
-      alt="Wind Walker Homestead, 11550 Pigeon Hollow Rd, Spring City, Utah"
+      alt="Wind Walker Homestead, Pigeon Hollow area, Sanpete County"
       class="w-full h-[68vh] min-h-[320px] max-h-[760px] object-cover"
       fetchpriority="high"
       decoding="async"
@@ -172,7 +168,7 @@ const sources = [
       <div class="max-w-6xl mx-auto">
         <p class="font-heading text-xs sm:text-sm uppercase tracking-[0.2em] text-gold mb-2">Unlisted property brief</p>
         <h1 class="font-display text-3xl sm:text-4xl md:text-5xl text-white leading-tight max-w-4xl">{pageTitle}</h1>
-        <p class="mt-3 text-base sm:text-lg text-cream/95">11550 Pigeon Hollow Rd, Spring City, UT 84662</p>
+        <p class="mt-3 text-base sm:text-lg text-cream/95">Pigeon Hollow area, Sanpete County</p>
         <p class="mt-1 text-sm sm:text-base text-cream/80">Wind Walker Homestead · MLS #2184902 · Listed at $3,975,000</p>
         <p class="mt-4 max-w-2xl text-base sm:text-lg text-white leading-snug">Acquire the 169.06-acre holding. Keep the land and water. Sell the acreage and buildings you do not want.</p>
         <p class="mt-5 pointer-events-auto">
@@ -271,11 +267,11 @@ const sources = [
   <section id="aerial" class="px-4 sm:px-6 lg:px-8 pb-10 md:pb-14 scroll-mt-32" aria-labelledby="aerial-heading">
     <div class="max-w-6xl mx-auto">
       <h2 id="aerial-heading" class="font-display text-3xl text-navy mb-2">Aerial overview</h2>
-      <p class="text-navy/70 mb-4 max-w-3xl">Aerial view of 11550 Pigeon Hollow Rd, Spring City. Location context, not a boundary survey.</p>
+      <p class="text-navy/70 mb-4 max-w-3xl">Aerial view of the Pigeon Hollow area, Sanpete County. Location context, not a boundary survey.</p>
       <div class="rounded-lg overflow-hidden border border-navy/10 bg-white h-80 sm:h-96 lg:h-[420px]">
         <iframe
           src={aerialEmbed}
-          title="Aerial view of 11550 Pigeon Hollow Rd, Spring City, Utah. Location context only, not sale boundaries."
+          title="Aerial view of the Pigeon Hollow area, Sanpete County. Location context only, not sale boundaries."
           class="w-full h-full"
           style="border:0;"
           loading="lazy"
@@ -284,7 +280,7 @@ const sources = [
         ></iframe>
       </div>
       <p class="mt-3">
-        <a href={aerialLink} class="text-navy font-semibold underline decoration-gold decoration-2 underline-offset-4 hover:text-gold" target="_blank" rel="noopener noreferrer">Open 11550 Pigeon Hollow Rd in Google Maps</a>
+        <a href={aerialLink} class="text-navy font-semibold underline decoration-gold decoration-2 underline-offset-4 hover:text-gold" target="_blank" rel="noopener noreferrer">Open the Pigeon Hollow area in Google Maps</a>
       </p>
       <p class="mt-1 text-xs text-navy/55">Aerial imagery: Google Maps. Provider credits are on the map.</p>
     </div>
@@ -357,7 +353,7 @@ const sources = [
     <div class="max-w-6xl mx-auto text-xs text-navy/60 leading-relaxed space-y-2">
       <p>Listing photos and listing data: UtahRealEstate.com, MLS #2184902. Copyright © UtahRealEstate.com. All rights reserved. Watermarks on the photos are the source marks. Listing courtesy of Berkshire Hathaway HomeServices Utah Properties (St George) / Lance May.</p>
       <p>The MLS listing notes 3.00 water shares and two wells, separate from the reported larger share position. Courtesy bed, bath, and square-footage counts are the listing’s combined figures.</p>
-      <p>Acreage, water rights, permitted development, and transaction terms are subject to document verification.</p>
+      <p>Information deemed reliable but not guaranteed. Acreage, water rights, permitted development, and transaction terms are subject to document verification.</p>
       <p>Mike Price, REALTOR&reg; | Heritage Realty Group, LLC | P.O. Box 431, Spring City, UT 84662 | Agent License 5957476-LA00 | Brokerage License 6232680-CN00</p>
     </div>
   </section>
