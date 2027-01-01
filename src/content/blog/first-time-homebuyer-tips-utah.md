@@ -62,7 +62,7 @@ I always help my buyers look at the full picture, not just the purchase price. M
 In Central Utah, you have incredible variety within a short driving distance. But the differences between communities can be significant:
 
 - **Commute times** vary widely. If you work along the Wasatch Front, Nephi (Juab County) puts you about 45 minutes from Provo. Richfield (Sevier County) is closer to 90 minutes. See my [cost comparison between Utah County and Central Utah](/blog/utah-county-vs-central-utah-cost-comparison) for a detailed breakdown.
-- **School districts** differ in quality and culture. If you have kids, research the local schools.
+- **School districts** differ by town. Check the schools that serve the addresses on your short list.
 - **Home prices** can vary significantly from one town to the next, even within the same county. Check out the [best small towns for remote workers](/blog/best-small-towns-remote-workers-central-utah) for a town-by-town comparison.
 - **Land use and zoning** rules vary. If you want to have animals, run a home business, or build a shop, you need to check local regulations. If [land and acreage](/land) is part of your plan, read my buying guide first.
 

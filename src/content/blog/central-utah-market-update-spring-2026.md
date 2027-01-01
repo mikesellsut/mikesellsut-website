@@ -44,7 +44,7 @@ Sevier County offers some of the best value in Central Utah right now. If you've
 
 ## Millard County
 
-Millard remains one of the most affordable markets in Utah, and that's drawing attention from a wider audience. Remote workers, retirees, and investors are all taking a closer look.
+Millard remains one of the most affordable markets in Utah, and that's drawing attention from a wider audience. Remote workers, relocating buyers, and investors are all taking a closer look.
 
 **Key observations:**
 - Fillmore is seeing increased interest from Wasatch Front commuters (it's about 2 hours to Provo)

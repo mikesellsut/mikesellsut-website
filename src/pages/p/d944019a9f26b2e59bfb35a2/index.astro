@@ -75,7 +75,7 @@ const cards = listings.map((listing) => {
                 src={`${portfolioBase}/${card.listing.mls}/photos/${card.hero[0]}`}
                 width={card.hero[1]}
                 height={card.hero[2]}
-                alt={`${card.listing.street}, ${card.listing.town}, from the public listing photos`}
+                alt={`${card.listing.street}, ${card.listing.county} County, from the public listing photos`}
                 class="w-full h-full object-cover"
                 loading={cardIndex === 0 ? "eager" : "lazy"}
                 fetchpriority={cardIndex === 0 ? "high" : undefined}
@@ -106,7 +106,7 @@ const cards = listings.map((listing) => {
                 </li>
               ))}
             </ul>
-            <p class="font-body text-sm text-navy/60 mb-4">{card.listing.street}, {card.listing.town}, UT</p>
+            <p class="font-body text-sm text-navy/80 mb-4">{card.listing.street}, {card.listing.county} County</p>
             <p class="font-body text-navy/80 leading-relaxed mb-6">{card.listing.hook}</p>
             <div class="mt-auto">
               <a

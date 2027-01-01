@@ -18,7 +18,7 @@ The buyers I work with who purchase remotely fall into a few common categories:
 
 - **Out-of-state buyers** who have identified Central Utah as the right market for affordability, acreage, or recreation but cannot easily fly in for multiple visits
 - **Wasatch Front residents** buying [mountain cabin or recreational property](/cabins) in areas they have visited recreationally but not scouted as buyers
-- **Investors and future retirees** securing property now for a planned move in one to five years
+- **Investors and buyers** securing property now for a planned move in one to five years
 - **[Homesteading-minded buyers](/blog/buying-acreage-homesteading-central-utah)** who have researched Central Utah extensively online and want to lock in a property before prices shift
 
 All of these are legitimate approaches. The key is replacing the in-person visit with equally thorough alternative verification — not skipping verification altogether.

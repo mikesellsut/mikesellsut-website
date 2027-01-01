@@ -36,7 +36,7 @@ I work in conventional, FHA, USDA, manufactured home, and land financing — her
 
 ## Town-by-Town Notes
 
-**Ephraim** is home to Snow College, which keeps the town younger and creates steady rental demand — a factor worth knowing if you're weighing a future exit or rental strategy. **Manti** carries historic character and some of the county's most distinctive older homes. **Spring City** is a designated historic district with strict preservation guidelines on some properties — worth knowing before you fall in love with a fixer-upper there. **Mt. Pleasant** has the most active new construction. **Fairview, Moroni, and Gunnison** are where you'll find the most land and the most room to negotiate.
+**Ephraim** is home to Snow College, which creates steady rental demand — a factor worth knowing if you're weighing a future exit or rental strategy. **Manti** carries historic character and some of the county's most distinctive older homes. **Spring City** is a designated historic district with strict preservation guidelines on some properties — worth knowing before you fall in love with a fixer-upper there. **Mt. Pleasant** has the most active new construction. **Fairview, Moroni, and Gunnison** are where you'll find the most land and the most room to negotiate.
 
 ## Land & Rural Buying in Sanpete County
 

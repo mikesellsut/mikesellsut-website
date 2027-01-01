@@ -148,8 +148,8 @@ The hero currently uses `hero-horseshoe-mountain.jpg`. To change it:
 Area photos are in `public/images/areas/`. Current files:
 - `sanpete-county-sign.jpg`, `sanpete-mountain.jpg`
 - `sevier-river.jpg`, `sevier-ute-stampede.jpg`
-- `millard-veterans-memorial.jpg`, `millard-meadow-hotsprings.jpg`, `millard-lynndyl-feedmill.jpg`
-- `juab-mt-nebo.jpg`, `juab-nebo-2.jpg`, `juab-nebo-3.jpg`, `juab-yuba.jpg`
+- `millard-meadow-hotsprings.jpg`, `millard-lynndyl-feedmill.jpg`
+- `juab-mt-nebo.jpg`, `juab-nebo-2.jpg`, `juab-nebo-3.jpg`
 
 To replace: just put a new file with the same name in the same folder. Keep landscape orientation.
 
