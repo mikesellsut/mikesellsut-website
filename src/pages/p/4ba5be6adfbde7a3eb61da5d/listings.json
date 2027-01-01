@@ -990,8 +990,8 @@
       "area": "Wales / Pete's Canyon area",
       "county": "Sanpete County",
       "acres": 160.0,
-      "price": 500000,
-      "price_per_acre": 3125,
+      "price": 300000,
+      "price_per_acre": 1875,
       "tier": "Strong",
       "water_note": "Peach Canyon Creek runs through the property.",
       "has_water": true,
@@ -1005,7 +1005,7 @@
         "HRG-04_03.jpg",
         "HRG-04_04.jpg"
       ],
-      "badge": null,
+      "badge": "PRICE DROP",
       "featured": false,
       "sort_priority": 2,
       "courtesy_brokerage": "KW Success Keller Williams Realty"
